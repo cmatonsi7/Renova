@@ -1,0 +1,12 @@
+lead_id,lead_name,segment,province,indicative_units,stage,probability,first_contact_date,expected_close_date,indicative_value_zar,signed_po,owner
+WC-LEAD-001,Western Cape Education Partner A,school_education,Western Cape,900,proposal_submitted,0.55,2026-06-18,2027-03-31,3766483.85,FALSE,Founder
+WC-LEAD-002,Western Cape Education Partner B,school_education,Western Cape,350,qualified,0.35,2026-07-02,2027-05-31,1327643.05,FALSE,Founder
+WC-LEAD-003,National NGO Digital Access Programme,ngo_community,Western Cape,1500,verbal_interest,0.3,2026-05-27,2027-06-30,5898847.24,FALSE,Founder
+WC-LEAD-004,Cape Flats Skills Forum,ngo_community,Western Cape,117,enquiry,0.1,2026-08-15,2027-07-06,450344.29,FALSE,Founder
+WC-LEAD-005,Stellenbosch Learning Trust,school_education,Western Cape,44,enquiry,0.1,2026-04-21,2027-03-26,190388.43,FALSE,Founder
+WC-LEAD-006,Khayelitsha Youth Hub,ngo_community,Western Cape,190,enquiry,0.1,2026-08-17,2027-04-21,821149.49,FALSE,Founder
+WC-LEAD-007,Boland District Schools Cluster,ngo_community,Western Cape,188,qualified,0.3,2026-08-25,2027-08-18,685498.65,FALSE,Sales Lead
+WC-LEAD-008,Garden Route NGO Alliance,micro_business,Western Cape,74,enquiry,0.1,2026-06-20,2027-02-17,318035.49,FALSE,Sales Lead
+WC-LEAD-009,Mitchells Plain Business Forum,ngo_community,Western Cape,172,lapsed,0.02,2026-10-02,2027-08-16,730887.58,FALSE,Sales Lead
+WC-LEAD-010,Paarl Community College,micro_business,Western Cape,132,qualified,0.3,2026-05-31,2027-08-25,494816.61,FALSE,Founder
+WC-LEAD-011,Atlantis Industrial Park SMEs,ngo_community,Western Cape,43,enquiry,0.1,2026-08-22,2027-04-17,178979.92,FALSE,Founder

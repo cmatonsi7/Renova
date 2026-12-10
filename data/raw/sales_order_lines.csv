@@ -1,0 +1,1036 @@
+order_line_id,order_number,sku,product_category,product_label,quantity,unit_price_zar,unit_cost_zar,revenue_stream
+L000001,SO-50001,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2519.19,device_sale
+L000002,SO-50002,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00,2446.85,device_sale
+L000003,SO-50003,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,R 5 200.00,3690.09,device_sale
+L000004,SO-50004,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,R 1 075.96,device_sale
+L000005,SO-50005,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,"R3,937.54",device_sale
+L000006,SO-50006,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2694.07,device_sale
+L000007,SO-50007,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2094.20,device_sale
+L000008,SO-50008,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00,2379.13,device_sale
+L000009,SO-50009,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,"7,400.00",5080.15,device_sale
+L000010,SO-50010,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3979.56,device_sale
+L000011,SO-50011,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1642.22,device_sale
+L000012,SO-50012,TAB-08,tablet,Refurb 8in Tablet,1,R 1 480.00,1151.37,device_sale
+L000013,SO-50013,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2732.19,device_sale
+L000014,SO-50014,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"3,900.00",2779.82,device_sale
+L000015,SO-50015,DSK-SFF,desktop,Refurb Small Form Desktop,8,3600.00,2374.38,device_sale
+L000016,SO-50015,TAB-10,tablet,Refurb 10in Tablet,21,1999.50,"1,530.58",device_sale
+L000017,SO-50015,LAP-I3-14,laptop,Refurb 14in i3 Laptop,16,3744.00,2700.16,device_sale
+L000018,SO-50016,SOL-600,solar_backup,600W Solar Backup Unit,6,5450.00,4027.94,device_sale
+L000019,SO-50016,LAP-I7-15,laptop,Refurb 15in i7 Laptop,13,"R7,104.00","5,121.15",device_sale
+L000020,SO-50017,SOL-600,solar_backup,600W Solar Backup Unit,26,5068.50,4032.73,device_sale
+L000021,SO-50017,TAB-08,tablet,Refurb 8in Tablet,10,"R1,420.80",1082.83,device_sale
+L000022,SO-50018,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,45761.85,R 30 485.90,training_partnership
+L000023,SO-50019,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,91540.04,"56,426.77",training_partnership
+L000024,SO-50020,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2839.99,device_sale
+L000025,SO-50021,LAP-I5-14,laptop,Refurb 14in i5 Laptop,3,5200.00,"3,486.14",device_sale
+L000026,SO-50022,SOL-300,solar_backup,300W Solar Backup Unit,2,R 3 100.00,"2,181.93",device_sale
+L000027,SO-50023,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,"R3,943.01",device_sale
+L000028,SO-50024,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1141.51,device_sale
+L000029,SO-50025,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3580.88,device_sale
+L000030,SO-50026,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,"R3,722.57",device_sale
+L000031,SO-50027,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1534.70,device_sale
+L000032,SO-50028,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00 ZAR,3742.84,device_sale
+L000033,SO-50029,TAB-08,tablet,Refurb 8in Tablet,4,1480.00,1084.81,device_sale
+L000034,SO-50030,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00 ZAR,2481.70,device_sale
+L000035,SO-50031,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2512.05,device_sale
+L000036,SO-50032,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00 ZAR,4952.90,device_sale
+L000037,SO-50033,SOL-300,solar_backup,300W Solar Backup Unit,2,R 3 100.00,2247.35 ZAR,device_sale
+L000038,SO-50034,LAP-I5-14,laptop,Refurb 14in i5 Laptop,8,5200.00,3713.07,device_sale
+L000039,SO-50035,SOL-300,solar_backup,300W Solar Backup Unit,15,2976.00,"R2,132.77",device_sale
+L000040,SO-50035,LAP-I3-14,laptop,Refurb 14in i3 Laptop,5,3900.00,2824.10,device_sale
+L000041,SO-50035,TAB-08,tablet,Refurb 8in Tablet,5,1480.00,1131.32,device_sale
+L000042,SO-50036,DSK-SFF,desktop,Refurb Small Form Desktop,11,3456.00,2397.57,device_sale
+L000043,SO-50036,TAB-08,tablet,Refurb 8in Tablet,4,1480.00,"R1,128.42",device_sale
+L000044,SO-50036,LAP-I7-15,laptop,Refurb 15in i7 Laptop,22,6882.00,"5,186.70",device_sale
+L000045,SO-50037,LAP-I7-15,laptop,Refurb 15in i7 Laptop,8,7400.00,5123.97 ZAR,device_sale
+L000046,SO-50037,SOL-300,solar_backup,300W Solar Backup Unit,4,3100.00,2103.42,device_sale
+L000047,SO-50037,LAP-I3-14,laptop,Refurb 14in i3 Laptop,13,3744.00,2733.07,device_sale
+L000048,SO-50038,LAP-I5-14,laptop,Refurb 14in i5 Laptop,28,4836.00,3428.97,device_sale
+L000049,SO-50039,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,55571.71,36593.71,training_partnership
+L000050,SO-50040,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,"55,241.01",36381.03,training_partnership
+L000051,SO-50041,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2340.51,device_sale
+L000052,SO-50042,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,"2,898.14",device_sale
+L000053,SO-50043,TAB-10,tablet,Refurb 10in Tablet,3,"R2,150.00",1504.15 ZAR,device_sale
+L000054,SO-50044,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 718.83,device_sale
+L000055,SO-50045,LAP-I7-15,LAPTOP,Refurb 15in i7 Laptop,2,7400.00,R 4 822.05,device_sale
+L000056,SO-50046,DSK-SFF,desktop,Refurb Small Form Desktop,3,3600.00,"R2,376.21",device_sale
+L000057,SO-50047,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2073.63,device_sale
+L000058,SO-50048,LAP-I5-14,laptop,Refurb 14in i5 Laptop,3,5200.00,3696.23,device_sale
+L000059,SO-50049,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1606.34,device_sale
+L000060,SO-50050,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2664.61,device_sale
+L000061,SO-50051,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"3,900.00",2903.33,device_sale
+L000062,SO-50052,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,"1,059.36",device_sale
+L000063,SO-50053,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2154.61,device_sale
+L000064,SO-50054,TAB-10,tablet,Refurb 10in Tablet,8,2150.00,1577.16,device_sale
+L000065,SO-50054,LAP-I3-14,laptop,Refurb 14in i3 Laptop,6,3900.00,2704.27,device_sale
+L000066,SO-50055,TAB-10,tablet,Refurb 10in Tablet,17,2064.00,1645.85,device_sale
+L000067,SO-50055,SOL-300,solar_backup,300W Solar Backup Unit,10,2976.00,"2,240.00",device_sale
+L000068,SO-50056,LAP-I7-15,laptop,Refurb 15in i7 Laptop,6,7400.00,4986.46,device_sale
+L000069,SO-50056,LAP-I7-15,laptop,Refurb 15in i7 Laptop,28,6882.00,5082.67,device_sale
+L000070,SO-50056,LAP-I7-15,laptop,Refurb 15in i7 Laptop,26,"6,882.00",4801.12,device_sale
+L000071,SO-50057,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,"37,325.92","25,885.52",training_partnership
+L000072,SO-50058,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,R 74 450.23,R 49 390.37,training_partnership
+L000073,SO-50059,SOL-600,solar_backup,600W Solar Backup Unit,1,"5,450.00",3791.58,device_sale
+L000074,SO-50060,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00 ZAR,2694.52,device_sale
+L000075,SO-50061,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2279.00,device_sale
+L000076,SO-50062,SOL-600,solar_backup,600W Solar Backup Unit,4,5450.00 ZAR,3944.96,device_sale
+L000077,SO-50063,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2656.53,device_sale
+L000078,SO-50064,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 459.57,device_sale
+L000079,SO-50065,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2396.31 ZAR,device_sale
+L000080,SO-50066,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,R 2 348.58,device_sale
+L000081,SO-50067,TAB-10,tablet,Refurb 10in Tablet,4,R 2 150.00,1642.66,device_sale
+L000082,SO-50068,TAB-08,tablet,Refurb 8in Tablet,2,1480.00 ZAR,1079.19 ZAR,device_sale
+L000083,SO-50069,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2232.27 ZAR,device_sale
+L000084,SO-50070,TAB-10,tablet,Refurb 10in Tablet,1,R 2 150.00,1513.73,device_sale
+L000085,SO-50071,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3764.88,device_sale
+L000086,SO-50072,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1142.63,device_sale
+L000087,SO-50073,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5217.00,device_sale
+L000088,SO-50074,LAP-I3-14,laptop,Refurb 14in i3 Laptop,8,3900.00,2681.71,device_sale
+L000089,SO-50075,SOL-600,solar_backup,600W Solar Backup Unit,11,"5,232.00",3829.13,device_sale
+L000090,SO-50075,TAB-08,tablet,Refurb 8in Tablet,15,1420.80,1054.42,device_sale
+L000091,SO-50076,DSK-SFF,desktop,Refurb Small Form Desktop,13,3456.00,2499.23,device_sale
+L000092,SO-50076,TAB-08,tablet,Refurb 8in Tablet,8,"1,480.00",1136.93,device_sale
+L000093,SO-50076,SOL-300,solar_backup,300W Solar Backup Unit,12,"2,976.00",2245.80,device_sale
+L000094,SO-50077,SOL-600,solar_backup,600W Solar Backup Unit,16,5232.00,"R3,831.23",device_sale
+L000095,SO-50077,TAB-08,tablet,Refurb 8in Tablet,18,1420.80,1062.87,device_sale
+L000096,SO-50078,LAP-I5-14,laptop,Refurb 14in i5 Laptop,15,4992.00,3619.98,device_sale
+L000097,SO-50078,DSK-SFF,desktop,Refurb Small Form Desktop,20,R 3 348.00,"R2,335.08",device_sale
+L000098,SO-50079,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,R 89 424.51,58197.89,training_partnership
+L000099,SO-50080,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,4994.57,device_sale
+L000100,SO-50081,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2119.78,device_sale
+L000101,SO-50082,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,R 1 519.05,device_sale
+L000102,SO-50083,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4917.59 ZAR,device_sale
+L000103,SO-50084,SOL-300,solar_backup,300W Solar Backup Unit,2,"R3,100.00",2081.78,device_sale
+L000104,SO-50085,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3619.30,device_sale
+L000105,SO-50086,SOL-600,solar_backup,600W Solar Backup Unit,2,R 5 450.00,R 3 898.00,device_sale
+L000106,SO-50087,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2632.41,device_sale
+L000107,SO-50088,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 476.80,device_sale
+L000108,SO-50089,SOL-600,solar_backup,600W Solar Backup Unit,1,"R5,450.00","4,040.63",device_sale
+L000109,SO-50090,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1073.75,device_sale
+L000110,SO-50091,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,5149.20,device_sale
+L000111,SO-50092,SOL-300,solar_backup,300W Solar Backup Unit,12,2976.00 ZAR,2110.09,device_sale
+L000112,SO-50092,TAB-10,tablet,Refurb 10in Tablet,7,2150.00 ZAR,1558.81 ZAR,device_sale
+L000113,SO-50093,LAP-I3-14,laptop,Refurb 14in i3 Laptop,15,3744.00,2861.59,device_sale
+L000114,SO-50093,TAB-10,tablet,Refurb 10in Tablet,13,2064.00,1538.03,device_sale
+L000115,SO-50094,LAP-I7-15,laptop,Refurb 15in i7 Laptop,6,"R7,400.00",R 4 988.61,device_sale
+L000116,SO-50094,LAP-I5-14,laptop,Refurb 14in i5 Laptop,10,4992.00,3491.32,device_sale
+L000117,SO-50095,LAP-I7-15,laptop,Refurb 15in i7 Laptop,9,R 7 400.00,4955.64 ZAR,device_sale
+L000118,SO-50095,LAP-I3-14,laptop,Refurb 14in i3 Laptop,11,3744.00,2776.27,device_sale
+L000119,SO-50096,LAP-I3-14,laptop,Refurb 14in i3 Laptop,17,3744.00,2814.63,device_sale
+L000120,SO-50096,LAP-I7-15,laptop,Refurb 15in i7 Laptop,26,"R6,882.00",5096.71,device_sale
+L000121,SO-50097,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,R 33 063.75,21146.27,training_partnership
+L000122,SO-50098,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,57397.06,R 35 205.87,training_partnership
+L000123,SO-50099,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2437.99,device_sale
+L000124,SO-50100,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 441.44,device_sale
+L000125,SO-50101,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,"R2,246.74",device_sale
+L000126,SO-50102,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,3951.64,device_sale
+L000127,SO-50103,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2852.71,device_sale
+L000128,SO-50104,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3735.56,device_sale
+L000129,SO-50105,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2264.16,device_sale
+L000130,SO-50106,DSK-SFF,desktop,Refurb Small Form Desktop,2,"R3,600.00",2562.93,device_sale
+L000131,SO-50107,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3963.30 ZAR,device_sale
+L000132,SO-50108,LAP-I7-15,laptop,Refurb 15in i7 Laptop,3,7400.00,4868.74,device_sale
+L000133,SO-50109,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,"R3,900.00",2709.04,device_sale
+L000134,SO-50110,TAB-10,tablet,Refurb 10in Tablet,4,2150.00 ZAR,1589.31 ZAR,device_sale
+L000135,SO-50111,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,R 2 434.96,device_sale
+L000136,SO-50112,TAB-08,tablet,Refurb 8in Tablet,20,1376.40,1054.38,device_sale
+L000137,SO-50112,TAB-08,tablet,Refurb 8in Tablet,20,1376.40,1058.10,device_sale
+L000138,SO-50113,LAP-I7-15,laptop,Refurb 15in i7 Laptop,30,6882.00,4887.26,device_sale
+L000139,SO-50113,TAB-08,tablet,Refurb 8in Tablet,16,"R1,420.80",1161.84,device_sale
+L000140,SO-50114,TAB-08,tablet,Refurb 8in Tablet,6,1480.00,R 1 124.59,device_sale
+L000141,SO-50115,TAB-08,tablet,Refurb 8in Tablet,9,"R1,480.00",1099.03,device_sale
+L000142,SO-50115,SOL-300,solar_backup,300W Solar Backup Unit,21,2883.00,2207.42,device_sale
+L000143,SO-50116,TAB-08,tablet,Refurb 8in Tablet,11,1420.80,1129.95,device_sale
+L000144,SO-50117,SOL-300,solar_backup,300W Solar Backup Unit,22,2883.00,2080.16,device_sale
+L000145,SO-50117,LAP-I5-14,laptop,Refurb 14in i5 Laptop,13,4992.00,3679.84,device_sale
+L000146,SO-50117,TAB-08,tablet,Refurb 8in Tablet,6,1480.00 ZAR,1110.70,device_sale
+L000147,SO-50118,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,44707.09,30411.75,training_partnership
+L000148,SO-50119,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,76880.55,47792.47,training_partnership
+L000149,SO-50120,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,R 2 511.70,device_sale
+L000150,SO-50121,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00 ZAR,4031.59,device_sale
+L000151,SO-50122,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1072.00,device_sale
+L000152,SO-50123,TAB-08,tablet,Refurb 8in Tablet,3,1480.00 ZAR,1067.32,device_sale
+L000153,SO-50124,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2519.83,device_sale
+L000154,SO-50125,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,3897.19,device_sale
+L000155,SO-50126,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,3798.49,device_sale
+L000156,SO-50127,TAB-08,tablet,Refurb 8in Tablet,1,"1,480.00",1154.18,device_sale
+L000157,SO-50128,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2349.54,device_sale
+L000158,SO-50129,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2755.92,device_sale
+L000159,SO-50130,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00 ZAR,3463.45,device_sale
+L000160,SO-50131,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3689.12,device_sale
+L000161,SO-50132,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3872.08,device_sale
+L000162,SO-50133,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,"5,200.00",3764.34,device_sale
+L000163,SO-50134,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,R 1 513.09,device_sale
+L000164,SO-50135,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2689.14,device_sale
+L000165,SO-50136,SOL-600,solar_backup,600W Solar Backup Unit,12,5232.00,3832.42,device_sale
+L000166,SO-50136,SOL-600,solar_backup,600W Solar Backup Unit,30,5068.50,3986.15,device_sale
+L000167,SO-50136,TAB-08,tablet,Refurb 8in Tablet,21,1376.40,R 1 061.48,device_sale
+L000168,SO-50137,DSK-SFF,desktop,Refurb Small Form Desktop,8,3600.00,2574.44,device_sale
+L000169,SO-50137,SOL-600,solar_backup,600W Solar Backup Unit,19,5232.00,3720.50,device_sale
+L000170,SO-50138,LAP-I5-14,laptop,Refurb 14in i5 Laptop,22,R 4 836.00,3693.56,device_sale
+L000171,SO-50139,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,32358.00,20443.22,training_partnership
+L000172,SO-50140,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,31941.82 ZAR,R 21 607.21,training_partnership
+L000173,SO-50141,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,34775.48,22972.90,training_partnership
+L000174,SO-50142,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,71388.06,45052.19,training_partnership
+L000175,SO-50143,SOL-300,solar_backup,300W Solar Backup Unit,4,"R3,100.00",2101.24,device_sale
+L000176,SO-50144,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5125.12,device_sale
+L000177,SO-50145,LAP-I3-14,LAPTOP,Refurb 14in i3 Laptop,2,3900.00,2680.37,device_sale
+L000178,SO-50146,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3583.28,device_sale
+L000179,SO-50147,SOL-300,solar_backup,300W Solar Backup Unit,3,"3,100.00",2225.50,device_sale
+L000180,SO-50148,TAB-10,tablet,Refurb 10in Tablet,1,"2,150.00","R1,493.79",device_sale
+L000181,SO-50149,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2442.80,device_sale
+L000182,SO-50150,TAB-10,TABLET,Refurb 10in Tablet,1,"R2,150.00",1637.83 ZAR,device_sale
+L000183,SO-50151,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3492.55,device_sale
+L000184,SO-50152,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,"5,200.00",3454.63,device_sale
+L000185,SO-50153,TAB-10,tablet,Refurb 10in Tablet,3,"2,150.00",1539.89 ZAR,device_sale
+L000186,SO-50154,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,R 2 480.02,device_sale
+L000187,SO-50155,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2513.10 ZAR,device_sale
+L000188,SO-50156,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3969.50,device_sale
+L000189,SO-50157,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3680.33,device_sale
+L000190,SO-50158,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3591.07,device_sale
+L000191,SO-50159,TAB-10,tablet,Refurb 10in Tablet,4,2150.00,1554.74,device_sale
+L000192,SO-50160,LAP-I7-15,laptop,Refurb 15in i7 Laptop,16,7104.00,4959.43 ZAR,device_sale
+L000193,SO-50160,TAB-10,tablet,Refurb 10in Tablet,20,1999.50 ZAR,1496.63,device_sale
+L000194,SO-50160,SOL-600,solar_backup,600W Solar Backup Unit,12,R 5 232.00,3686.31,device_sale
+L000195,SO-50161,TAB-10,tablet,Refurb 10in Tablet,10,R 2 064.00,1557.11,device_sale
+L000196,SO-50161,TAB-08,tablet,Refurb 8in Tablet,16,1420.80,"1,070.71",device_sale
+L000197,SO-50162,TAB-08,tablet,Refurb 8in Tablet,10,R 1 420.80,1066.33,device_sale
+L000198,SO-50163,TAB-08,tablet,Refurb 8in Tablet,8,1480.00,R 1 071.73,device_sale
+L000199,SO-50164,DSK-SFF,desktop,Refurb Small Form Desktop,19,34560.00,2430.38,device_sale
+L000200,SO-50164,DSK-SFF,desktop,Refurb Small Form Desktop,8,3600.00,"R2,567.69",device_sale
+L000201,SO-50164,LAP-I5-14,laptop,Refurb 14in i5 Laptop,15,"4,992.00",3615.51,device_sale
+L000202,SO-50165,TAB-10,tablet,Refurb 10in Tablet,20,1999.50,,device_sale
+L000203,SO-50165,LAP-I7-15,laptop,Refurb 15in i7 Laptop,22,6882.00,5020.62,device_sale
+L000204,SO-50165,LAP-I5-14,laptop,Refurb 14in i5 Laptop,18,R 4 992.00,R 3 584.45,device_sale
+L000205,SO-50166,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,41349.60,28691.44,training_partnership
+L000206,SO-50167,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,103382.14 ZAR,70784.97,training_partnership
+L000207,SO-50168,TAB-08,tablet,Refurb 8in Tablet,4,1480.00,1119.01,device_sale
+L000208,SO-50169,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,"2,834.39",device_sale
+L000209,SO-50170,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,4917.61,device_sale
+L000210,SO-50171,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2268.15,device_sale
+L000211,SO-50172,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1105.87,device_sale
+L000212,SO-50173,TAB-10,tablet,Refurb 10in Tablet,-2,2150.00,1640.80,device_sale
+L000213,SO-50174,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1096.82,device_sale
+L000214,SO-50175,TAB-10,tablet,Refurb 10in Tablet,1,"2,150.00",1506.48 ZAR,device_sale
+L000215,SO-50176,TAB-08,tablet,Refurb 8in Tablet,1,"R1,480.00",1094.39,device_sale
+L000216,SO-50177,SOL-600,solar_backup,600W Solar Backup Unit,3,R 5 450.00,3777.47,device_sale
+L000217,SO-50178,TAB-10,tablet,Refurb 10in Tablet,4,2150.00,1609.72,device_sale
+L000218,SO-50179,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4898.12,device_sale
+L000219,SO-50180,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,3967.23,device_sale
+L000220,SO-50181,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,"R5,050.70",device_sale
+L000221,SO-50182,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3837.95 ZAR,device_sale
+L000222,SO-50183,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2230.41,device_sale
+L000223,SO-50184,TAB-08,tablet,Refurb 8in Tablet,1,"1,480.00",R 1 121.63,device_sale
+L000224,SO-50185,SOL-600,solar_backup,600W Solar Backup Unit,3,R 5 450.00,3912.41,device_sale
+L000225,SO-50186,SOL-600,solar_backup,600W Solar Backup Unit,7,5450.00,4048.52,device_sale
+L000226,SO-50186,TAB-08,tablet,Refurb 8in Tablet,21,"1,376.40",1056.43,device_sale
+L000227,SO-50187,LAP-I5-14,laptop,Refurb 14in i5 Laptop,15,49920.00,3491.10,device_sale
+L000228,SO-50187,SOL-600,solar_backup,600W Solar Backup Unit,14,5232.00,3791.04,device_sale
+L000229,SO-50188,SOL-300,solar_backup,300W Solar Backup Unit,11,2976.00,2180.69 ZAR,device_sale
+L000230,SO-50188,SOL-300,solar_backup,300W Solar Backup Unit,14,2976.00,2111.27,device_sale
+L000231,SO-50189,SOL-600,solar_backup,600W Solar Backup Unit,10,"5,232.00",3994.08,device_sale
+L000232,SO-50190,LAP-I3-14,laptop,Refurb 14in i3 Laptop,16,3744.00,2677.19,device_sale
+L000233,SO-50190,LAP-I7-15,laptop,Refurb 15in i7 Laptop,16,7104.00,5072.68,device_sale
+L000234,SO-50190,TAB-08,tablet,Refurb 8in Tablet,22,1376.40,1073.32,device_sale
+L000235,SO-50191,SOL-600,solar_backup,600W Solar Backup Unit,13,5232.00,3806.85,device_sale
+L000236,SO-50191,TAB-08,tablet,Refurb 8in Tablet,22,1376.40,R 1 127.78,device_sale
+L000237,SO-50191,LAP-I7-15,laptop,Refurb 15in i7 Laptop,21,6882.00,5052.84,device_sale
+L000238,SO-50192,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,35533.20,21561.83,training_partnership
+L000239,SO-50193,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,75338.31,49496.33,training_partnership
+L000240,SO-50194,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,91647.09,"R60,019.74",training_partnership
+L000241,SO-50195,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,2879.21,device_sale
+L000242,SO-50196,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,R 3 900.00,"R2,899.75",device_sale
+L000243,SO-50197,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,"R1,618.99",device_sale
+L000244,SO-50198,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3429.31,device_sale
+L000245,SO-50199,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00,2407.87 ZAR,device_sale
+L000246,SO-50200,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,R 5 200.00,3429.42,device_sale
+L000247,SO-50201,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3548.18,device_sale
+L000248,SO-50202,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2877.40,device_sale
+L000249,SO-50203,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3690.12,device_sale
+L000250,SO-50204,SOL-300,solar_backup,300W Solar Backup Unit,5,3100.00,R 2 179.45,device_sale
+L000251,SO-50205,SOL-300,solar_backup,300W Solar Backup Unit,6,"3,100.00","R2,071.38",device_sale
+L000252,SO-50205,LAP-I3-14,laptop,Refurb 14in i3 Laptop,11,3744.00,2653.42,device_sale
+L000253,SO-50206,LAP-I5-14,laptop,Refurb 14in i5 Laptop,14,4992.00,3769.80 ZAR,device_sale
+L000254,SO-50207,DSK-SFF,desktop,Refurb Small Form Desktop,17,3456.00,2337.66,device_sale
+L000255,SO-50208,LAP-I7-15,laptop,Refurb 15in i7 Laptop,17,7104.00,"R4,900.90",device_sale
+L000256,SO-50209,TAB-08,tablet,Refurb 8in Tablet,16,1420.80,1126.12,device_sale
+L000257,SO-50210,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,41439.52,"R25,971.13",training_partnership
+L000258,SO-50211,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,44816.97,30132.61,training_partnership
+L000259,SO-50212,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4778.26,device_sale
+L000260,SO-50213,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1070.83,device_sale
+L000261,SO-50214,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2511.62,device_sale
+L000262,SO-50215,TAB-10,tablet,Refurb 10in Tablet,3,2150.00 ZAR,"1,561.72",device_sale
+L000263,SO-50216,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2684.19,device_sale
+L000264,SO-50217,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,R 2 846.20,device_sale
+L000265,SO-50218,DSK-SFF,desktop,Refurb Small Form Desktop,3,3600.00,"R2,341.06",device_sale
+L000266,SO-50219,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2080.36 ZAR,device_sale
+L000267,SO-50220,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2126.11,device_sale
+L000268,SO-50221,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2765.81,device_sale
+L000269,SO-50222,TAB-10,tablet,Refurb 10in Tablet,2,2150.00 ZAR,1525.62,device_sale
+L000270,SO-50223,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2765.98,device_sale
+L000271,SO-50224,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5194.00,device_sale
+L000272,SO-50225,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2725.87,device_sale
+L000273,SO-50226,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,2717.90,device_sale
+L000274,SO-50227,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1053.34,device_sale
+L000275,SO-50228,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,"3,900.00",R 2 665.67,device_sale
+L000276,SO-50229,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1542.74,device_sale
+L000277,SO-50230,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,"R2,635.98",device_sale
+L000278,SO-50231,LAP-I5-14,laptop,Refurb 14in i5 Laptop,7,R 5 200.00,3537.34,device_sale
+L000279,SO-50232,SOL-600,solar_backup,600W Solar Backup Unit,6,5450.00,"R4,023.62",device_sale
+L000280,SO-50233,TAB-08,tablet,Refurb 8in Tablet,22,"1,376.40",R 1 149.91,device_sale
+L000281,SO-50233,LAP-I5-14,laptop,Refurb 14in i5 Laptop,12,4992.00,3547.96,device_sale
+L000282,SO-50234,LAP-I5-14,laptop,Refurb 14in i5 Laptop,6,5200.00 ZAR,3661.53 ZAR,device_sale
+L000283,SO-50235,LAP-I3-14,laptop,Refurb 14in i3 Laptop,22,3627.00,2747.85,device_sale
+L000284,SO-50235,DSK-SFF,desktop,Refurb Small Form Desktop,26,"R3,348.00",2383.11,device_sale
+L000285,SO-50235,LAP-I5-14,laptop,Refurb 14in i5 Laptop,18,4992.00,3722.08,device_sale
+L000286,SO-50236,SOL-300,solar_backup,300W Solar Backup Unit,14,"2,976.00",2210.46,device_sale
+L000287,SO-50236,SOL-600,solar_backup,600W Solar Backup Unit,13,5232.00,3901.54,device_sale
+L000288,SO-50237,LAP-I3-14,laptop,Refurb 14in i3 Laptop,5,R 3 900.00,2768.68 ZAR,device_sale
+L000289,SO-50238,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,37575.39,25436.14,training_partnership
+L000290,SO-50239,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,"R56,624.15",37061.69,training_partnership
+L000291,SO-50240,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,46044.24,28751.73,training_partnership
+L000292,SO-50241,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2452.96,device_sale
+L000293,SO-50242,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,"R5,200.00",3457.70,device_sale
+L000294,SO-50243,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2682.63,device_sale
+L000295,SO-50244,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5161.64,device_sale
+L000296,SO-50245,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00 ZAR,2115.86,device_sale
+L000297,SO-50246,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,R 2 210.32,device_sale
+L000298,SO-50247,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3718.37,device_sale
+L000299,SO-50248,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2758.10,device_sale
+L000300,SO-50249,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,R 2 645.68,device_sale
+L000301,SO-50250,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2106.47 ZAR,device_sale
+L000302,SO-50251,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2402.52,device_sale
+L000303,SO-50252,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2231.75,device_sale
+L000304,SO-50253,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3489.58,device_sale
+L000305,SO-50254,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"R3,900.00",2659.17,device_sale
+L000306,SO-50255,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1081.65,device_sale
+L000307,SO-50256,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2529.94,device_sale
+L000308,SO-50257,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,R 2 559.22,device_sale
+L000309,SO-50258,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2800.79,device_sale
+L000310,SO-50259,SOL-600,solar_backup,600W Solar Backup Unit,19,5232.00,4007.61,device_sale
+L000311,SO-50260,TAB-08,tablet,Refurb 8in Tablet,17,"R1,420.80","R1,063.92",device_sale
+L000312,SO-50260,TAB-08,tablet,Refurb 8in Tablet,10,1420.80,"R1,130.37",device_sale
+L000313,SO-50261,SOL-300,solar_backup,300W Solar Backup Unit,16,2976.00,2276.75,device_sale
+L000314,SO-50261,SOL-300,solar_backup,300W Solar Backup Unit,10,R 2 976.00,R 2 265.05,device_sale
+L000315,SO-50261,LAP-I5-14,laptop,Refurb 14in i5 Laptop,17,4992.00,3530.14,device_sale
+L000316,SO-50262,LAP-I7-15,laptop,Refurb 15in i7 Laptop,8,7400.00,4833.42,device_sale
+L000317,SO-50262,SOL-300,solar_backup,300W Solar Backup Unit,7,3100.00,2154.08,device_sale
+L000318,SO-50263,DSK-SFF,desktop,Refurb Small Form Desktop,30,3348.00,R 2 335.19,device_sale
+L000319,SO-50263,SOL-600,solar_backup,600W Solar Backup Unit,30,5068.50,3705.62,device_sale
+L000320,SO-50264,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,72469.09,46476.32,training_partnership
+L000321,SO-50265,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,"R115,015.83",78547.47,training_partnership
+L000322,SO-50266,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,R 3 924.97,device_sale
+L000323,SO-50267,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2211.58 ZAR,device_sale
+L000324,SO-50268,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1121.45,device_sale
+L000325,SO-50269,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,5007.21,device_sale
+L000326,SO-50270,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4738.30 ZAR,device_sale
+L000327,SO-50271,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,R 3 431.08,device_sale
+L000328,SO-50272,SOL-300,solar_backup,300W Solar Backup Unit,1,"3,100.00",2169.99,device_sale
+L000329,SO-50273,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1572.98 ZAR,device_sale
+L000330,SO-50274,LAP-I3-14,laptop,Refurb 14in i3 Laptop,-3,3900.00,2719.61,device_sale
+L000331,SO-50275,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,"R7,400.00",5119.40,device_sale
+L000332,SO-50276,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1112.01,device_sale
+L000333,SO-50277,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1112.21 ZAR,device_sale
+L000334,SO-50278,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2501.16,device_sale
+L000335,SO-50279,TAB-08,tablet,Refurb 8in Tablet,4,1480.00,1136.43,device_sale
+L000336,SO-50280,SOL-300,solar_backup,300W Solar Backup Unit,2,R 3 100.00,"2,276.94",device_sale
+L000337,SO-50281,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,"R2,113.94",device_sale
+L000338,SO-50282,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,3711.66,device_sale
+L000339,SO-50283,SOL-300,solar_backup,300W Solar Backup Unit,14,2976.00 ZAR,2277.88,device_sale
+L000340,SO-50283,TAB-08,tablet,Refurb 8in Tablet,16,1420.80,1062.20 ZAR,device_sale
+L000341,SO-50283,DSK-SFF,desktop,Refurb Small Form Desktop,19,3456.00,2381.21,device_sale
+L000342,SO-50284,TAB-10,tablet,Refurb 10in Tablet,21,1999.50,1508.99,device_sale
+L000343,SO-50284,LAP-I7-15,laptop,Refurb 15in i7 Laptop,16,7104.00,5173.94,device_sale
+L000344,SO-50285,TAB-08,tablet,Refurb 8in Tablet,7,"1,480.00",1132.73,device_sale
+L000345,SO-50286,LAP-I3-14,laptop,Refurb 14in i3 Laptop,14,3744.00 ZAR,2680.82,device_sale
+L000346,SO-50286,LAP-I3-14,laptop,Refurb 14in i3 Laptop,9,R 3 900.00,2840.64,device_sale
+L000347,SO-50286,SOL-600,solar_backup,600W Solar Backup Unit,8,5450.00 ZAR,3770.22,device_sale
+L000348,SO-50287,LAP-I7-15,laptop,Refurb 15in i7 Laptop,21,R 6 882.00,"R4,751.48",device_sale
+L000349,SO-50288,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,71011.99,48373.00,training_partnership
+L000350,SO-50289,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,86982.31,59272.59,training_partnership
+L000351,SO-50290,SOL-300,solar_backup,300W Solar Backup Unit,4,3100.00 ZAR,2166.33 ZAR,device_sale
+L000352,SO-50291,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3817.78,device_sale
+L000353,SO-50292,DSK-SFF,desktop,Refurb Small Form Desktop,1,"3,600.00",2454.20,device_sale
+L000354,SO-50293,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2686.85,device_sale
+L000355,SO-50294,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3587.65,device_sale
+L000356,SO-50295,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,R 2 183.83,device_sale
+L000357,SO-50296,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3505.00,device_sale
+L000358,SO-50297,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2348.60,device_sale
+L000359,SO-50298,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1076.33,device_sale
+L000360,SO-50299,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00 ZAR,3840.75,device_sale
+L000361,SO-50300,TAB-08,tablet,Refurb 8in Tablet,2,1480.00 ZAR,1100.18,device_sale
+L000362,SO-50301,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00 ZAR,2485.84,device_sale
+L000363,SO-50302,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2863.02,device_sale
+L000364,SO-50303,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2224.02,device_sale
+L000365,SO-50304,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,5113.53,device_sale
+L000366,SO-50305,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,"2,280.16",device_sale
+L000367,SO-50306,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00 ZAR,"R2,355.62",device_sale
+L000368,SO-50307,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,39000.00,2792.73,device_sale
+L000369,SO-50308,SOL-300,solar_backup,300W Solar Backup Unit,14,2976.00,2106.39,device_sale
+L000370,SO-50308,TAB-10,tablet,Refurb 10in Tablet,20,"R1,999.50",1636.88,device_sale
+L000371,SO-50309,SOL-600,solar_backup,600W Solar Backup Unit,21,5068.50,3792.20 ZAR,device_sale
+L000372,SO-50310,LAP-I7-15,laptop,Refurb 15in i7 Laptop,6,R 7 400.00,4807.46,device_sale
+L000373,SO-50310,TAB-08,tablet,Refurb 8in Tablet,13,R 1 420.80,1114.47,device_sale
+L000374,SO-50310,SOL-600,solar_backup,600W Solar Backup Unit,16,5232.00,3930.64,device_sale
+L000375,SO-50311,LAP-I5-14,laptop,Refurb 14in i5 Laptop,10,4992.00,3536.57,device_sale
+L000376,SO-50312,LAP-I5-14,laptop,Refurb 14in i5 Laptop,21,4836.00,"3,523.40",device_sale
+L000377,SO-50312,TAB-08,tablet,Refurb 8in Tablet,11,1420.80,1076.75,device_sale
+L000378,SO-50312,TAB-10,tablet,Refurb 10in Tablet,22,"1,999.50",R 1 614.00,device_sale
+L000379,SO-50313,LAP-I3-14,laptop,Refurb 14in i3 Laptop,10,3744.00,2889.79,device_sale
+L000380,SO-50313,LAP-I5-14,laptop,Refurb 14in i5 Laptop,18,4992.00,3567.58,device_sale
+L000381,SO-50314,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,100452.41,67104.40,training_partnership
+L000382,SO-50315,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,41533.09,28881.66 ZAR,training_partnership
+L000383,SO-50316,SOL-300,solar_backup,300W Solar Backup Unit,1,"3,100.00",2264.82,device_sale
+L000384,SO-50317,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,R 3 810.57,device_sale
+L000385,SO-50318,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2361.97 ZAR,device_sale
+L000386,SO-50319,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,R 2 689.12,device_sale
+L000387,SO-50320,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1133.60,device_sale
+L000388,SO-50321,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,"R1,161.12",device_sale
+L000389,SO-50322,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1071.41,device_sale
+L000390,SO-50323,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,"R1,491.78",device_sale
+L000391,SO-50324,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,R 5 200.00,3487.30,device_sale
+L000392,SO-50325,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2349.83,device_sale
+L000393,SO-50326,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2273.14,device_sale
+L000394,SO-50327,TAB-08,tablet,Refurb 8in Tablet,1,"1,480.00",1105.30,device_sale
+L000395,SO-50328,TAB-08,tablet,Refurb 8in Tablet,2,"1,480.00","R1,055.66",device_sale
+L000396,SO-50329,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,2727.61,device_sale
+L000397,SO-50330,SOL-300,solar_backup,300W Solar Backup Unit,2,"3,100.00",2204.86,device_sale
+L000398,SO-50331,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2677.59,device_sale
+L000399,SO-50332,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2694.80,device_sale
+L000400,SO-50333,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,"1,646.21",device_sale
+L000401,SO-50334,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3624.78,device_sale
+L000402,SO-50335,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00,2535.50,device_sale
+L000403,SO-50336,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1643.77,device_sale
+L000404,SO-50337,TAB-08,tablet,Refurb 8in Tablet,4,R 1 480.00,1137.58,device_sale
+L000405,SO-50338,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2082.59,device_sale
+L000406,SO-50339,SOL-300,solar_backup,300W Solar Backup Unit,29,2883.00,2107.92,device_sale
+L000407,SO-50339,TAB-08,tablet,Refurb 8in Tablet,24,1376.40,1073.55,device_sale
+L000408,SO-50339,TAB-08,tablet,Refurb 8in Tablet,7,1480.00,1110.94,device_sale
+L000409,SO-50340,SOL-600,solar_backup,600W Solar Backup Unit,19,5232.00,3958.09,device_sale
+L000410,SO-50340,LAP-I7-15,laptop,Refurb 15in i7 Laptop,19,7104.00,5059.64,device_sale
+L000411,SO-50341,LAP-I5-14,laptop,Refurb 14in i5 Laptop,11,4992.00,"R3,734.18",device_sale
+L000412,SO-50342,DSK-SFF,desktop,Refurb Small Form Desktop,5,"R3,600.00",2338.28,device_sale
+L000413,SO-50342,LAP-I7-15,laptop,Refurb 15in i7 Laptop,12,7104.00,4845.97,device_sale
+L000414,SO-50342,DSK-SFF,desktop,Refurb Small Form Desktop,16,3456.00 ZAR,2472.78,device_sale
+L000415,SO-50343,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,38891.17,24579.58,training_partnership
+L000416,SO-50344,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,65199.78,40449.25,training_partnership
+L000417,SO-50345,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,38613.09 ZAR,R 26 087.05,training_partnership
+L000418,SO-50346,SOL-300,solar_backup,300W Solar Backup Unit,3,"3,100.00","2,100.30",device_sale
+L000419,SO-50347,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2896.78,device_sale
+L000420,SO-50348,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3711.35,device_sale
+L000421,SO-50349,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00,R 2 532.69,device_sale
+L000422,SO-50350,DSK-SFF,DESKTOP,Refurb Small Form Desktop,2,3600.00 ZAR,"2,377.65",device_sale
+L000423,SO-50351,TAB-08,tablet,Refurb 8in Tablet,3,R 1 480.00,1143.45,device_sale
+L000424,SO-50352,TAB-10,tablet,Refurb 10in Tablet,1,R 2 150.00,1647.38,device_sale
+L000425,SO-50353,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2394.25,device_sale
+L000426,SO-50354,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2237.46,device_sale
+L000427,SO-50355,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4837.76,device_sale
+L000428,SO-50356,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3464.82,device_sale
+L000429,SO-50357,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3800.15,device_sale
+L000430,SO-50358,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2860.54,device_sale
+L000431,SO-50359,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3904.63 ZAR,device_sale
+L000432,SO-50360,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3649.81,device_sale
+L000433,SO-50361,SOL-300,solar_backup,300W Solar Backup Unit,2,"3,100.00",2261.34,device_sale
+L000434,SO-50362,LAP-I7-15,laptop,Refurb 15in i7 Laptop,17,"7,104.00",4788.64 ZAR,device_sale
+L000435,SO-50362,LAP-I5-14,laptop,Refurb 14in i5 Laptop,19,R 4 992.00,3666.62,device_sale
+L000436,SO-50363,TAB-08,tablet,Refurb 8in Tablet,14,1420.80,R 1 076.90,device_sale
+L000437,SO-50363,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,"R2,731.53",device_sale
+L000438,SO-50363,LAP-I3-14,laptop,Refurb 14in i3 Laptop,10,R 3 744.00,"R2,709.95",device_sale
+L000439,SO-50364,TAB-08,tablet,Refurb 8in Tablet,13,"1,420.80",1146.96,device_sale
+L000440,SO-50365,DSK-SFF,desktop,Refurb Small Form Desktop,20,3348.00,R 2 429.04,device_sale
+L000441,SO-50366,SOL-600,solar_backup,600W Solar Backup Unit,4,5450.00,3733.48,device_sale
+L000442,SO-50366,DSK-SFF,desktop,Refurb Small Form Desktop,8,"3,600.00",2399.58,device_sale
+L000443,SO-50367,TAB-08,tablet,Refurb 8in Tablet,7,1480.00,1123.13,device_sale
+L000444,SO-50368,DSK-SFF,desktop,Refurb Small Form Desktop,12,3456.00,2437.96,device_sale
+L000445,SO-50369,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,31156.08,19491.54,training_partnership
+L000446,SO-50370,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,40270.16 ZAR,24854.42,training_partnership
+L000447,SO-50371,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,46328.40,28241.61,training_partnership
+L000448,SO-50372,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2685.15,device_sale
+L000449,SO-50373,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00 ZAR,"R2,362.25",device_sale
+L000450,SO-50374,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,"R5,200.00",3507.28,device_sale
+L000451,SO-50375,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2090.18,device_sale
+L000452,SO-50376,TAB-10,tablet,Refurb 10in Tablet,4,2150.00 ZAR,1538.18,device_sale
+L000453,SO-50377,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3918.74,device_sale
+L000454,SO-50378,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3974.77,device_sale
+L000455,SO-50379,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,R 2 423.44,device_sale
+L000456,SO-50380,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00 ZAR,"2,252.47",device_sale
+L000457,SO-50381,DSK-SFF,desktop,Refurb Small Form Desktop,1,"R3,600.00",2418.42,device_sale
+L000458,SO-50382,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4953.26,device_sale
+L000459,SO-50383,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,R 5 022.11,device_sale
+L000460,SO-50384,LAP-I5-14,laptop,Refurb 14in i5 Laptop,3,R 5 200.00,3582.98,device_sale
+L000461,SO-50385,TAB-10,tablet,Refurb 10in Tablet,15,2064.00,"R1,545.93",device_sale
+L000462,SO-50385,TAB-10,tablet,Refurb 10in Tablet,13,R 2 064.00,1525.25,device_sale
+L000463,SO-50385,LAP-I7-15,laptop,Refurb 15in i7 Laptop,15,7104.00,4889.17,device_sale
+L000464,SO-50386,SOL-600,solar_backup,600W Solar Backup Unit,19,"5,232.00",R 3 934.51,device_sale
+L000465,SO-50386,SOL-600,solar_backup,600W Solar Backup Unit,22,5068.50 ZAR,3850.12,device_sale
+L000466,SO-50386,DSK-SFF,desktop,Refurb Small Form Desktop,16,3456.00 ZAR,2545.00,device_sale
+L000467,SO-50387,DSK-SFF,desktop,Refurb Small Form Desktop,17,3456.00,2507.76,device_sale
+L000468,SO-50387,LAP-I7-15,laptop,Refurb 15in i7 Laptop,6,7400.00,4982.95,device_sale
+L000469,SO-50387,SOL-600,solar_backup,600W Solar Backup Unit,4,5450.00,"3,702.05",device_sale
+L000470,SO-50388,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,55090.40,R 34 300.30,training_partnership
+L000471,SO-50389,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,R 62 098.81,40060.67,training_partnership
+L000472,SO-50390,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2344.86,device_sale
+L000473,SO-50391,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,"2,787.83",device_sale
+L000474,SO-50392,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,"2,695.83",device_sale
+L000475,SO-50393,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,R 3 818.12,device_sale
+L000476,SO-50394,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,R 7 400.00,4847.57,device_sale
+L000477,SO-50395,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3693.66,device_sale
+L000478,SO-50396,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3876.35,device_sale
+L000479,SO-50397,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3746.02,device_sale
+L000480,SO-50398,TAB-10,tablet,Refurb 10in Tablet,4,R 2 150.00,1523.88,device_sale
+L000481,SO-50399,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2705.65,device_sale
+L000482,SO-50400,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00 ZAR,R 2 122.77,device_sale
+L000483,SO-50401,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00 ZAR,3577.99,device_sale
+L000484,SO-50402,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1155.01,device_sale
+L000485,SO-50403,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"3,900.00","R2,657.01",device_sale
+L000486,SO-50404,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,R 4 917.58,device_sale
+L000487,SO-50405,SOL-300,solar_backup,300W Solar Backup Unit,2,R 3 100.00,"R2,119.39",device_sale
+L000488,SO-50406,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4743.99,device_sale
+L000489,SO-50407,LAP-I5-14,laptop,Refurb 14in i5 Laptop,10,"4,992.00",3621.22,device_sale
+L000490,SO-50407,SOL-600,solar_backup,600W Solar Backup Unit,8,5450.00,3773.89,device_sale
+L000491,SO-50407,SOL-300,solar_backup,300W Solar Backup Unit,10,2976.00,2163.36,device_sale
+L000492,SO-50408,TAB-10,tablet,Refurb 10in Tablet,4,"2,150.00",1531.70,device_sale
+L000493,SO-50408,LAP-I7-15,laptop,Refurb 15in i7 Laptop,19,"R7,104.00",4960.60,device_sale
+L000494,SO-50409,TAB-08,tablet,Refurb 8in Tablet,5,"1,480.00",1149.26,device_sale
+L000495,SO-50409,TAB-10,tablet,Refurb 10in Tablet,14,2064.00,1542.76,device_sale
+L000496,SO-50410,TAB-10,tablet,Refurb 10in Tablet,20,1999.50,1609.86,device_sale
+L000497,SO-50410,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,4994.93,device_sale
+L000498,SO-50411,LAP-I5-14,laptop,Refurb 14in i5 Laptop,17,"R4,992.00",3681.11,device_sale
+L000499,SO-50412,SOL-300,solar_backup,300W Solar Backup Unit,8,3100.00,R 2 093.80,device_sale
+L000500,SO-50413,DSK-SFF,desktop,Refurb Small Form Desktop,9,3600.00,2513.42,device_sale
+L000501,SO-50414,TAB-08,tablet,Refurb 8in Tablet,7,1480.00,1105.63,device_sale
+L000502,SO-50414,SOL-600,solar_backup,600W Solar Backup Unit,14,R 5 232.00,3729.62,device_sale
+L000503,SO-50414,SOL-300,solar_backup,300W Solar Backup Unit,9,3100.00,2159.63 ZAR,device_sale
+L000504,SO-50415,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,53607.89,32872.84,training_partnership
+L000505,SO-50416,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,84079.52,53321.97,training_partnership
+L000506,SO-50417,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1646.09,device_sale
+L000507,SO-50418,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2262.63,device_sale
+L000508,SO-50419,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3726.84,device_sale
+L000509,SO-50420,SOL-600,solar_backup,600W Solar Backup Unit,4,R 5 450.00,4030.38,device_sale
+L000510,SO-50421,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3502.32,device_sale
+L000511,SO-50422,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2677.76,device_sale
+L000512,SO-50423,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1647.12,device_sale
+L000513,SO-50424,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1608.86,device_sale
+L000514,SO-50425,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00 ZAR,3857.78,device_sale
+L000515,SO-50426,SOL-600,solar_backup,600W Solar Backup Unit,2,54500.00,3903.28,device_sale
+L000516,SO-50427,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1055.49,device_sale
+L000517,SO-50428,TAB-10,tablet,Refurb 10in Tablet,4,2150.00,1639.73,device_sale
+L000518,SO-50429,LAP-I5-14,LAPTOP,Refurb 14in i5 Laptop,1,R 5 200.00,3554.24,device_sale
+L000519,SO-50430,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,"3,695.25",device_sale
+L000520,SO-50431,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,"R5,200.00",3469.53,device_sale
+L000521,SO-50432,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2560.21,device_sale
+L000522,SO-50433,TAB-10,tablet,Refurb 10in Tablet,4,2150.00,"1,503.70",device_sale
+L000523,SO-50434,LAP-I5-14,laptop,Refurb 14in i5 Laptop,4,R 5 200.00,R 3 457.43,device_sale
+L000524,SO-50435,SOL-600,solar_backup,600W Solar Backup Unit,9,5450.00,3842.01,device_sale
+L000525,SO-50435,LAP-I5-14,laptop,Refurb 14in i5 Laptop,10,4992.00,R 3 629.27,device_sale
+L000526,SO-50436,LAP-I3-14,laptop,Refurb 14in i3 Laptop,26,3627.00,"R2,789.74",device_sale
+L000527,SO-50436,TAB-10,tablet,Refurb 10in Tablet,10,2064.00,,device_sale
+L000528,SO-50436,LAP-I7-15,laptop,Refurb 15in i7 Laptop,21,6882.00,5162.87,device_sale
+L000529,SO-50437,TAB-10,tablet,Refurb 10in Tablet,29,R 1 999.50,"R1,624.72",device_sale
+L000530,SO-50437,TAB-08,tablet,Refurb 8in Tablet,10,1420.80,R 1 138.95,device_sale
+L000531,SO-50437,SOL-300,solar_backup,300W Solar Backup Unit,20,R 2 883.00,"2,251.77",device_sale
+L000532,SO-50438,LAP-I5-14,laptop,Refurb 14in i5 Laptop,29,4836.00,3650.29,device_sale
+L000533,SO-50438,DSK-SFF,desktop,Refurb Small Form Desktop,28,"R3,348.00","R2,347.90",device_sale
+L000534,SO-50439,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,59157.16,"R40,156.86",training_partnership
+L000535,SO-50440,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,65867.08 ZAR,40511.76,training_partnership
+L000536,SO-50441,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,"R2,142.48",device_sale
+L000537,SO-50442,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00 ZAR,"3,560.02",device_sale
+L000538,SO-50443,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2824.40,device_sale
+L000539,SO-50444,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 482.63,device_sale
+L000540,SO-50445,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1559.54,device_sale
+L000541,SO-50446,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3851.70,device_sale
+L000542,SO-50447,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"R3,900.00",2641.23,device_sale
+L000543,SO-50448,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,R 1 162.55,device_sale
+L000544,SO-50449,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1623.58,device_sale
+L000545,SO-50450,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1084.06,device_sale
+L000546,SO-50451,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00 ZAR,"R4,996.47",device_sale
+L000547,SO-50452,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3653.79,device_sale
+L000548,SO-50453,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,"R2,130.44",device_sale
+L000549,SO-50454,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1564.26,device_sale
+L000550,SO-50455,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2204.61,device_sale
+L000551,SO-50456,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3712.61 ZAR,device_sale
+L000552,SO-50457,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2643.04,device_sale
+L000553,SO-50458,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2126.50,device_sale
+L000554,SO-50459,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,"R2,836.94",device_sale
+L000555,SO-50460,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 445.26,device_sale
+L000556,SO-50461,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2498.50,device_sale
+L000557,SO-50462,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2525.31,device_sale
+L000558,SO-50463,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00 ZAR,3916.77,device_sale
+L000559,SO-50464,DSK-SFF,desktop,Refurb Small Form Desktop,17,3456.00 ZAR,R 2 426.65,device_sale
+L000560,SO-50464,TAB-08,tablet,Refurb 8in Tablet,18,"R1,420.80","1,087.47",device_sale
+L000561,SO-50465,SOL-300,solar_backup,300W Solar Backup Unit,13,2976.00,2093.05 ZAR,device_sale
+L000562,SO-50465,DSK-SFF,desktop,Refurb Small Form Desktop,6,R 3 600.00,2404.61,device_sale
+L000563,SO-50466,DSK-SFF,desktop,Refurb Small Form Desktop,11,3456.00,2356.90,device_sale
+L000564,SO-50466,LAP-I5-14,laptop,Refurb 14in i5 Laptop,21,4836.00,3735.60,device_sale
+L000565,SO-50467,TAB-10,tablet,Refurb 10in Tablet,7,2150.00,1645.64,device_sale
+L000566,SO-50468,LAP-I3-14,laptop,Refurb 14in i3 Laptop,12,3744.00,2779.63,device_sale
+L000567,SO-50468,TAB-08,tablet,Refurb 8in Tablet,30,1376.40,1066.38,device_sale
+L000568,SO-50468,TAB-08,tablet,Refurb 8in Tablet,7,1480.00,1138.34,device_sale
+L000569,SO-50469,LAP-I3-14,laptop,Refurb 14in i3 Laptop,17,3744.00,2805.71,device_sale
+L000570,SO-50470,DSK-SFF,desktop,Refurb Small Form Desktop,4,"R3,600.00",2368.69 ZAR,device_sale
+L000571,SO-50470,LAP-I7-15,laptop,Refurb 15in i7 Laptop,14,7104.00,"R4,919.22",device_sale
+L000572,SO-50470,DSK-SFF,desktop,Refurb Small Form Desktop,12,3456.00,2575.42,device_sale
+L000573,SO-50471,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,"R109,796.04",68530.73,training_partnership
+L000574,SO-50472,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,74407.41,49660.56,training_partnership
+L000575,SO-50473,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00 ZAR,R 3 753.10,device_sale
+L000576,SO-50474,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,"R1,545.37",device_sale
+L000577,SO-50475,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,"R3,900.00",2728.01,device_sale
+L000578,SO-50476,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,"R1,573.74",device_sale
+L000579,SO-50477,SOL-600,solar_backup,600W Solar Backup Unit,4,R 5 450.00,4009.62,device_sale
+L000580,SO-50478,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3681.11 ZAR,device_sale
+L000581,SO-50479,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3463.92,device_sale
+L000582,SO-50480,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"3,900.00",2865.52,device_sale
+L000583,SO-50481,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1105.04,device_sale
+L000584,SO-50482,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1107.96,device_sale
+L000585,SO-50483,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00 ZAR,4802.82,device_sale
+L000586,SO-50484,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00 ZAR,3813.76,device_sale
+L000587,SO-50485,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3694.78,device_sale
+L000588,SO-50486,SOL-600,solar_backup,600W Solar Backup Unit,1,"R5,450.00",3820.51,device_sale
+L000589,SO-50487,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,R 3 900.00,2836.59,device_sale
+L000590,SO-50488,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1532.68,device_sale
+L000591,SO-50489,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,"R5,200.00","3,710.27",device_sale
+L000592,SO-50490,SOL-600,SOLAR_BACKUP,600W Solar Backup Unit,1,R 5 450.00,R 3 978.38,device_sale
+L000593,SO-50491,DSK-SFF,desktop,Refurb Small Form Desktop,3,"R3,600.00",2345.77 ZAR,device_sale
+L000594,SO-50492,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00 ZAR,R 2 668.39,device_sale
+L000595,SO-50493,TAB-08,tablet,Refurb 8in Tablet,1,R 1 480.00,1133.33,device_sale
+L000596,SO-50494,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2264.22,device_sale
+L000597,SO-50495,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1084.81,device_sale
+L000598,SO-50496,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2152.95,device_sale
+L000599,SO-50497,LAP-I3-14,laptop,Refurb 14in i3 Laptop,18,3744.00,R 2 680.57,device_sale
+L000600,SO-50497,SOL-300,solar_backup,300W Solar Backup Unit,6,3100.00,2172.34,device_sale
+L000601,SO-50497,LAP-I3-14,laptop,Refurb 14in i3 Laptop,18,3744.00,"R2,730.28",device_sale
+L000602,SO-50498,SOL-600,solar_backup,600W Solar Backup Unit,4,5450.00,3780.46,device_sale
+L000603,SO-50499,LAP-I5-14,laptop,Refurb 14in i5 Laptop,23,4836.00,R 3 502.07,device_sale
+L000604,SO-50499,LAP-I7-15,laptop,Refurb 15in i7 Laptop,10,7104.00,"R5,184.07",device_sale
+L000605,SO-50499,DSK-SFF,desktop,Refurb Small Form Desktop,11,"3,456.00",2505.80,device_sale
+L000606,SO-50500,LAP-I5-14,laptop,Refurb 14in i5 Laptop,7,5200.00,3710.88,device_sale
+L000607,SO-50500,SOL-600,solar_backup,600W Solar Backup Unit,6,5450.00,3678.63,device_sale
+L000608,SO-50501,TAB-08,tablet,Refurb 8in Tablet,26,R 1 376.40,1069.12,device_sale
+L000609,SO-50502,SOL-600,solar_backup,600W Solar Backup Unit,13,"5,232.00",3885.59,device_sale
+L000610,SO-50502,LAP-I5-14,laptop,Refurb 14in i5 Laptop,16,4992.00,3735.00,device_sale
+L000611,SO-50503,TAB-10,tablet,Refurb 10in Tablet,11,2064.00,1587.18,device_sale
+L000612,SO-50503,TAB-10,tablet,Refurb 10in Tablet,15,2064.00,1566.07 ZAR,device_sale
+L000613,SO-50503,LAP-I7-15,laptop,Refurb 15in i7 Laptop,11,7104.00,5213.08,device_sale
+L000614,SO-50504,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,105230.26,71118.13,training_partnership
+L000615,SO-50505,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,"97,035.18",64689.64 ZAR,training_partnership
+L000616,SO-50506,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,,device_sale
+L000617,SO-50507,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,"2,635.06",device_sale
+L000618,SO-50508,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,"R7,400.00",4990.90,device_sale
+L000619,SO-50509,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1569.28,device_sale
+L000620,SO-50510,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,"R3,511.47",device_sale
+L000621,SO-50511,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,R 2 705.84,device_sale
+L000622,SO-50512,LAP-I5-14,laptop,Refurb 14in i5 Laptop,4,5200.00,3467.04,device_sale
+L000623,SO-50513,LAP-I7-15,laptop,Refurb 15in i7 Laptop,3,7400.00,4797.09,device_sale
+L000624,SO-50514,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,"R3,900.00",2681.86,device_sale
+L000625,SO-50515,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,"2,457.99",device_sale
+L000626,SO-50516,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3993.37,device_sale
+L000627,SO-50517,LAP-I5-14,laptop,Refurb 14in i5 Laptop,6,5200.00 ZAR,3626.75,device_sale
+L000628,SO-50518,TAB-10,tablet,Refurb 10in Tablet,10,2064.00,1558.96,device_sale
+L000629,SO-50518,LAP-I5-14,laptop,Refurb 14in i5 Laptop,6,5200.00,R 3 711.53,device_sale
+L000630,SO-50518,TAB-10,tablet,Refurb 10in Tablet,8,2150.00 ZAR,"1,632.39",device_sale
+L000631,SO-50519,SOL-600,solar_backup,600W Solar Backup Unit,11,5232.00,3760.25 ZAR,device_sale
+L000632,SO-50519,SOL-300,solar_backup,300W Solar Backup Unit,10,2976.00,2088.88,device_sale
+L000633,SO-50519,SOL-600,solar_backup,600W Solar Backup Unit,10,5232.00,3851.41,device_sale
+L000634,SO-50520,DSK-SFF,desktop,Refurb Small Form Desktop,10,3456.00,2354.43,device_sale
+L000635,SO-50520,SOL-300,solar_backup,300W Solar Backup Unit,16,2976.00,R 2 073.08,device_sale
+L000636,SO-50521,SOL-600,solar_backup,600W Solar Backup Unit,9,R 5 450.00,3979.67,device_sale
+L000637,SO-50522,LAP-I7-15,laptop,Refurb 15in i7 Laptop,16,7104.00,R 5 031.35,device_sale
+L000638,SO-50523,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,83699.19,55189.18,training_partnership
+L000639,SO-50524,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,108962.83,71611.59,training_partnership
+L000640,SO-50525,LAP-I7-15,LAPTOP,Refurb 15in i7 Laptop,2,R 7 400.00,5140.31,device_sale
+L000641,SO-50526,SOL-600,solar_backup,600W Solar Backup Unit,1,R 5 450.00,R 3 986.83,device_sale
+L000642,SO-50527,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,4943.48,device_sale
+L000643,SO-50528,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3583.26,device_sale
+L000644,SO-50529,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2777.33,device_sale
+L000645,SO-50530,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,"R2,143.53",device_sale
+L000646,SO-50531,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,"5,200.00",3760.15,device_sale
+L000647,SO-50532,SOL-600,solar_backup,600W Solar Backup Unit,1,R 5 450.00,3722.61,device_sale
+L000648,SO-50533,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,R 5 200.00,3693.56,device_sale
+L000649,SO-50534,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,5151.51,device_sale
+L000650,SO-50535,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,5132.49,device_sale
+L000651,SO-50536,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3653.38,device_sale
+L000652,SO-50537,SOL-300,solar_backup,300W Solar Backup Unit,2,R 3 100.00,2254.51,device_sale
+L000653,SO-50538,TAB-10,tablet,Refurb 10in Tablet,3,2150.00,"R1,600.02",device_sale
+L000654,SO-50539,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,"R3,456.86",device_sale
+L000655,SO-50540,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1106.23,device_sale
+L000656,SO-50541,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,3900.00,"2,795.03",device_sale
+L000657,SO-50542,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1594.24 ZAR,device_sale
+L000658,SO-50543,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,"R3,632.39",device_sale
+L000659,SO-50544,LAP-I7-15,laptop,Refurb 15in i7 Laptop,-18,7104.00,5194.59,device_sale
+L000660,SO-50545,SOL-300,solar_backup,300W Solar Backup Unit,11,2976.00,2225.17 ZAR,device_sale
+L000661,SO-50545,LAP-I5-14,laptop,Refurb 14in i5 Laptop,6,5200.00,3476.28,device_sale
+L000662,SO-50546,DSK-SFF,desktop,Refurb Small Form Desktop,6,3600.00,2426.75,device_sale
+L000663,SO-50547,TAB-10,tablet,Refurb 10in Tablet,12,"R2,064.00",1559.49,device_sale
+L000664,SO-50547,LAP-I5-14,laptop,Refurb 14in i5 Laptop,18,4992.00 ZAR,3456.79,device_sale
+L000665,SO-50547,TAB-10,tablet,Refurb 10in Tablet,11,2064.00,1499.85,device_sale
+L000666,SO-50548,TAB-10,tablet,Refurb 10in Tablet,6,2150.00,1542.98,device_sale
+L000667,SO-50548,SOL-300,solar_backup,300W Solar Backup Unit,8,3100.00,2226.33,device_sale
+L000668,SO-50548,SOL-600,solar_backup,600W Solar Backup Unit,13,5232.00,"R4,038.14",device_sale
+L000669,SO-50549,TAB-08,tablet,Refurb 8in Tablet,6,"1,480.00","1,129.29",device_sale
+L000670,SO-50549,TAB-10,tablet,Refurb 10in Tablet,11,2064.00,1521.44,device_sale
+L000671,SO-50549,LAP-I5-14,laptop,Refurb 14in i5 Laptop,9,"5,200.00","3,602.40",device_sale
+L000672,SO-50550,SOL-300,solar_backup,300W Solar Backup Unit,19,"R2,976.00",2151.90 ZAR,device_sale
+L000673,SO-50550,SOL-300,solar_backup,300W Solar Backup Unit,26,R 2 883.00,"2,246.27",device_sale
+L000674,SO-50550,SOL-300,solar_backup,300W Solar Backup Unit,24,2883.00,2262.88,device_sale
+L000675,SO-50551,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,R 75 141.69,50771.74,training_partnership
+L000676,SO-50552,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,32265.60,"R21,159.53",training_partnership
+L000677,SO-50553,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,85944.62,53127.68,training_partnership
+L000678,SO-50554,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,5145.38,device_sale
+L000679,SO-50555,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2543.02,device_sale
+L000680,SO-50556,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,"R3,683.69",device_sale
+L000681,SO-50557,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2550.93,device_sale
+L000682,SO-50558,TAB-10,tablet,Refurb 10in Tablet,1,R 2 150.00,R 1 620.53,device_sale
+L000683,SO-50559,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5208.99,device_sale
+L000684,SO-50560,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1512.02,device_sale
+L000685,SO-50561,SOL-600,solar_backup,600W Solar Backup Unit,4,R 5 450.00,,device_sale
+L000686,SO-50562,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2734.58,device_sale
+L000687,SO-50563,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1617.94,device_sale
+L000688,SO-50564,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1156.71,device_sale
+L000689,SO-50565,TAB-10,tablet,Refurb 10in Tablet,1,"R2,150.00",R 1 620.77,device_sale
+L000690,SO-50566,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3836.65 ZAR,device_sale
+L000691,SO-50567,LAP-I3-14,laptop,Refurb 14in i3 Laptop,7,3900.00,2726.52,device_sale
+L000692,SO-50567,LAP-I7-15,laptop,Refurb 15in i7 Laptop,16,7104.00,4996.38 ZAR,device_sale
+L000693,SO-50567,LAP-I7-15,laptop,Refurb 15in i7 Laptop,10,R 7 104.00,5118.57,device_sale
+L000694,SO-50568,SOL-600,solar_backup,600W Solar Backup Unit,12,"R5,232.00",R 3 814.70,device_sale
+L000695,SO-50568,SOL-300,solar_backup,300W Solar Backup Unit,26,2883.00,"R2,091.83",device_sale
+L000696,SO-50568,TAB-10,tablet,Refurb 10in Tablet,16,"2,064.00",1612.03,device_sale
+L000697,SO-50569,SOL-300,solar_backup,300W Solar Backup Unit,15,2976.00,"2,168.54",device_sale
+L000698,SO-50569,TAB-10,tablet,Refurb 10in Tablet,7,2150.00 ZAR,1547.69,device_sale
+L000699,SO-50570,DSK-SFF,desktop,Refurb Small Form Desktop,22,3348.00,2416.47,device_sale
+L000700,SO-50570,SOL-600,solar_backup,600W Solar Backup Unit,13,5232.00 ZAR,R 3 908.82,device_sale
+L000701,SO-50570,TAB-10,tablet,Refurb 10in Tablet,6,2150.00,"1,638.55",device_sale
+L000702,SO-50571,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,90871.00,57635.87,training_partnership
+L000703,SO-50572,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,"R73,804.90",50230.12,training_partnership
+L000704,SO-50573,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,"R3,900.00",2814.40,device_sale
+L000705,SO-50574,DSK-SFF,DESKTOP,Refurb Small Form Desktop,1,3600.00,2470.20,device_sale
+L000706,SO-50575,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1584.55,device_sale
+L000707,SO-50576,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,52000.00,3545.74,device_sale
+L000708,SO-50577,TAB-08,tablet,Refurb 8in Tablet,3,1480.00,1143.51,device_sale
+L000709,SO-50578,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2245.34 ZAR,device_sale
+L000710,SO-50579,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2264.07,device_sale
+L000711,SO-50580,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,"R3,969.78",device_sale
+L000712,SO-50581,LAP-I5-14,laptop,Refurb 14in i5 Laptop,3,5200.00,"R3,533.97",device_sale
+L000713,SO-50582,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2146.50,device_sale
+L000714,SO-50583,SOL-600,solar_backup,600W Solar Backup Unit,3,5450.00,"R3,705.96",device_sale
+L000715,SO-50584,SOL-600,solar_backup,600W Solar Backup Unit,2,"R5,450.00",3982.52,device_sale
+L000716,SO-50585,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2865.68,device_sale
+L000717,SO-50586,TAB-08,tablet,Refurb 8in Tablet,2,"R1,480.00",1103.40,device_sale
+L000718,SO-50587,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,"R1,549.03",device_sale
+L000719,SO-50588,LAP-I7-15,laptop,Refurb 15in i7 Laptop,9,7400.00,R 5 169.43,device_sale
+L000720,SO-50588,LAP-I7-15,laptop,Refurb 15in i7 Laptop,6,7400.00,5091.75,device_sale
+L000721,SO-50589,LAP-I7-15,laptop,Refurb 15in i7 Laptop,11,7104.00,5053.38,device_sale
+L000722,SO-50589,LAP-I5-14,laptop,Refurb 14in i5 Laptop,10,4992.00,3614.52,device_sale
+L000723,SO-50589,SOL-300,solar_backup,300W Solar Backup Unit,8,3100.00,2165.49,device_sale
+L000724,SO-50590,TAB-10,tablet,Refurb 10in Tablet,12,2064.00,R 1 564.50,device_sale
+L000725,SO-50590,SOL-600,solar_backup,600W Solar Backup Unit,6,"R5,450.00",3734.26,device_sale
+L000726,SO-50591,LAP-I7-15,laptop,Refurb 15in i7 Laptop,10,R 7 104.00,5156.13,device_sale
+L000727,SO-50592,SOL-600,solar_backup,600W Solar Backup Unit,9,R 5 450.00,4042.45,device_sale
+L000728,SO-50593,LAP-I5-14,laptop,Refurb 14in i5 Laptop,19,4992.00,3738.67,device_sale
+L000729,SO-50593,SOL-300,solar_backup,300W Solar Backup Unit,30,2883.00,2267.16,device_sale
+L000730,SO-50594,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,100399.33,68750.15 ZAR,training_partnership
+L000731,SO-50595,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,"51,352.48",R 35 594.06,training_partnership
+L000732,SO-50596,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,4018.38,device_sale
+L000733,SO-50597,SOL-600,solar_backup,600W Solar Backup Unit,2,"R5,450.00",3690.47,device_sale
+L000734,SO-50598,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1615.44,device_sale
+L000735,SO-50599,LAP-I5-14,laptop,Refurb 14in i5 Laptop,4,"5,200.00",3722.18,device_sale
+L000736,SO-50600,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,R 3 900.00,2812.90,device_sale
+L000737,SO-50601,DSK-SFF,desktop,Refurb Small Form Desktop,3,3600.00,2511.78,device_sale
+L000738,SO-50602,TAB-08,tablet,Refurb 8in Tablet,3,1480.00,1105.67,device_sale
+L000739,SO-50603,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3793.08,device_sale
+L000740,SO-50604,DSK-SFF,desktop,Refurb Small Form Desktop,1,"R3,600.00",2499.83 ZAR,device_sale
+L000741,SO-50605,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5196.39,device_sale
+L000742,SO-50606,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4866.51,device_sale
+L000743,SO-50607,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,R 3 900.00,2759.70,device_sale
+L000744,SO-50608,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3549.95,device_sale
+L000745,SO-50609,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1107.02,device_sale
+L000746,SO-50610,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3525.08,device_sale
+L000747,SO-50611,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,R 2 115.63,device_sale
+L000748,SO-50612,LAP-I3-14,LAPTOP,Refurb 14in i3 Laptop,1,3900.00 ZAR,2648.77 ZAR,device_sale
+L000749,SO-50613,LAP-I5-14,laptop,Refurb 14in i5 Laptop,4,"R5,200.00",3684.62,device_sale
+L000750,SO-50614,SOL-300,solar_backup,300W Solar Backup Unit,21,2883.00,"2,266.77",device_sale
+L000751,SO-50614,LAP-I5-14,laptop,Refurb 14in i5 Laptop,11,"R4,992.00","3,509.54",device_sale
+L000752,SO-50615,LAP-I7-15,laptop,Refurb 15in i7 Laptop,22,"6,882.00",5119.92,device_sale
+L000753,SO-50615,LAP-I3-14,laptop,Refurb 14in i3 Laptop,12,3744.00,2787.35,device_sale
+L000754,SO-50615,SOL-600,solar_backup,600W Solar Backup Unit,6,5450.00,"R4,041.02",device_sale
+L000755,SO-50616,TAB-08,tablet,Refurb 8in Tablet,12,"1,420.80","R1,070.68",device_sale
+L000756,SO-50617,LAP-I7-15,laptop,Refurb 15in i7 Laptop,20,6882.00,4893.78,device_sale
+L000757,SO-50617,SOL-300,solar_backup,300W Solar Backup Unit,18,R 2 976.00,"2,085.23",device_sale
+L000758,SO-50618,DSK-SFF,desktop,Refurb Small Form Desktop,8,3600.00,2524.64,device_sale
+L000759,SO-50619,LAP-I3-14,laptop,Refurb 14in i3 Laptop,5,3900.00,2657.36,device_sale
+L000760,SO-50619,TAB-10,tablet,Refurb 10in Tablet,5,2150.00,1621.86,device_sale
+L000761,SO-50619,LAP-I7-15,laptop,Refurb 15in i7 Laptop,17,7104.00,4961.65,device_sale
+L000762,SO-50620,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,R 47 293.58,29041.04,training_partnership
+L000763,SO-50621,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,57496.73,38015.01,training_partnership
+L000764,SO-50622,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,"109,119.67",67156.74,training_partnership
+L000765,SO-50623,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,"5,104.63",device_sale
+L000766,SO-50624,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2863.17,device_sale
+L000767,SO-50625,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,"2,572.93",device_sale
+L000768,SO-50626,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1100.83,device_sale
+L000769,SO-50627,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,"R5,200.00",3440.47,device_sale
+L000770,SO-50628,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00 ZAR,R 2 832.41,device_sale
+L000771,SO-50629,DSK-SFF,desktop,Refurb Small Form Desktop,4,3600.00,2458.51,device_sale
+L000772,SO-50630,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2846.49,device_sale
+L000773,SO-50631,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3695.95,device_sale
+L000774,SO-50632,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2174.06,device_sale
+L000775,SO-50633,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,"2,819.40",device_sale
+L000776,SO-50634,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2135.93 ZAR,device_sale
+L000777,SO-50635,SOL-300,solar_backup,300W Solar Backup Unit,1,"3,100.00",2162.56 ZAR,device_sale
+L000778,SO-50636,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1161.15,device_sale
+L000779,SO-50637,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3730.28,device_sale
+L000780,SO-50638,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00 ZAR,"R2,104.27",device_sale
+L000781,SO-50639,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1126.84,device_sale
+L000782,SO-50640,DSK-SFF,desktop,Refurb Small Form Desktop,2,"R3,600.00",2492.83,device_sale
+L000783,SO-50641,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1630.93,device_sale
+L000784,SO-50642,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2640.71,device_sale
+L000785,SO-50643,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2450.32,device_sale
+L000786,SO-50644,TAB-10,tablet,Refurb 10in Tablet,4,R 2 150.00,R 1 568.07,device_sale
+L000787,SO-50645,LAP-I7-15,laptop,Refurb 15in i7 Laptop,3,7400.00,4752.77,device_sale
+L000788,SO-50646,TAB-10,tablet,Refurb 10in Tablet,7,2150.00,R 1 588.00,device_sale
+L000789,SO-50646,TAB-10,tablet,Refurb 10in Tablet,11,2064.00,R 1 643.35,device_sale
+L000790,SO-50647,DSK-SFF,desktop,Refurb Small Form Desktop,21,3348.00,2489.50,device_sale
+L000791,SO-50647,SOL-600,solar_backup,600W Solar Backup Unit,17,5232.00,3702.47,device_sale
+L000792,SO-50647,LAP-I5-14,laptop,Refurb 14in i5 Laptop,14,4992.00,3650.20,device_sale
+L000793,SO-50648,SOL-600,solar_backup,600W Solar Backup Unit,19,5232.00,3884.97,device_sale
+L000794,SO-50648,DSK-SFF,desktop,Refurb Small Form Desktop,21,3348.00,2395.52,device_sale
+L000795,SO-50648,DSK-SFF,desktop,Refurb Small Form Desktop,13,"R3,456.00","R2,506.89",device_sale
+L000796,SO-50649,SOL-600,solar_backup,600W Solar Backup Unit,19,5232.00,3911.85,device_sale
+L000797,SO-50649,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,5073.89,device_sale
+L000798,SO-50650,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,55455.99,37121.52,training_partnership
+L000799,SO-50651,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,55294.19,R 35 266.42,training_partnership
+L000800,SO-50652,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,65369.94,39686.49 ZAR,training_partnership
+L000801,SO-50653,LAP-I7-15,laptop,Refurb 15in i7 Laptop,3,"R7,400.00",4798.24,device_sale
+L000802,SO-50654,SOL-600,solar_backup,600W Solar Backup Unit,3,"5,450.00",4053.62,device_sale
+L000803,SO-50655,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,"R7,400.00","R4,881.72",device_sale
+L000804,SO-50656,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2642.10,device_sale
+L000805,SO-50657,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2716.40,device_sale
+L000806,SO-50658,SOL-600,solar_backup,600W Solar Backup Unit,3,R 5 450.00,3923.01,device_sale
+L000807,SO-50659,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2143.27,device_sale
+L000808,SO-50660,DSK-SFF,desktop,Refurb Small Form Desktop,3,3600.00,2339.87,device_sale
+L000809,SO-50661,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3487.12 ZAR,device_sale
+L000810,SO-50662,SOL-300,solar_backup,300W Solar Backup Unit,1,R 3 100.00,2264.35,device_sale
+L000811,SO-50663,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4790.54,device_sale
+L000812,SO-50664,LAP-I3-14,laptop,Refurb 14in i3 Laptop,18,3744.00,2675.72 ZAR,device_sale
+L000813,SO-50664,SOL-300,solar_backup,300W Solar Backup Unit,13,"R2,976.00",2275.27,device_sale
+L000814,SO-50665,LAP-I3-14,laptop,Refurb 14in i3 Laptop,19,3744.00,2778.89,device_sale
+L000815,SO-50666,LAP-I5-14,laptop,Refurb 14in i5 Laptop,6,"R5,200.00",3762.42,device_sale
+L000816,SO-50666,SOL-600,solar_backup,600W Solar Backup Unit,4,5450.00,3817.55,device_sale
+L000817,SO-50666,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,4806.52,device_sale
+L000818,SO-50667,LAP-I5-14,laptop,Refurb 14in i5 Laptop,5,5200.00,3465.74,device_sale
+L000819,SO-50667,LAP-I5-14,laptop,Refurb 14in i5 Laptop,5,5200.00,3566.53,device_sale
+L000820,SO-50668,LAP-I7-15,laptop,Refurb 15in i7 Laptop,11,7104.00,4778.02,device_sale
+L000821,SO-50668,SOL-300,solar_backup,300W Solar Backup Unit,16,2976.00,2178.28,device_sale
+L000822,SO-50668,TAB-10,tablet,Refurb 10in Tablet,7,2150.00,"R1,638.85",device_sale
+L000823,SO-50669,TAB-08,tablet,Refurb 8in Tablet,10,14208.00,"1,108.97",device_sale
+L000824,SO-50669,LAP-I5-14,laptop,Refurb 14in i5 Laptop,11,R 4 992.00,"3,707.19",device_sale
+L000825,SO-50669,SOL-300,solar_backup,300W Solar Backup Unit,18,2976.00,"R2,192.28",device_sale
+L000826,SO-50670,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,55692.77,R 35 942.71,training_partnership
+L000827,SO-50671,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,R 46 939.88,32574.22,training_partnership
+L000828,SO-50672,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,68552.75,41857.35,training_partnership
+L000829,SO-50673,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3538.92,device_sale
+L000830,SO-50674,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,R 2 430.77,device_sale
+L000831,SO-50675,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,"R5,111.60",device_sale
+L000832,SO-50676,SOL-300,solar_backup,300W Solar Backup Unit,4,R 3 100.00,2153.59,device_sale
+L000833,SO-50677,SOL-600,solar_backup,600W Solar Backup Unit,1,"5,450.00",3840.78,device_sale
+L000834,SO-50678,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3665.83,device_sale
+L000835,SO-50679,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2792.11,device_sale
+L000836,SO-50680,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,R 1 551.01,device_sale
+L000837,SO-50681,TAB-08,tablet,Refurb 8in Tablet,2,"R1,480.00",1092.46 ZAR,device_sale
+L000838,SO-50682,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,"R3,640.08",device_sale
+L000839,SO-50683,TAB-08,tablet,Refurb 8in Tablet,2,R 1 480.00,1135.97,device_sale
+L000840,SO-50684,DSK-SFF,desktop,Refurb Small Form Desktop,2,R 3 600.00,2419.96,device_sale
+L000841,SO-50685,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,"5,200.00","R3,635.14",device_sale
+L000842,SO-50686,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2864.94,device_sale
+L000843,SO-50687,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3768.64,device_sale
+L000844,SO-50688,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2241.19,device_sale
+L000845,SO-50689,LAP-I7-15,laptop,Refurb 15in i7 Laptop,10,R 7 104.00,R 4 925.68,device_sale
+L000846,SO-50690,SOL-600,solar_backup,600W Solar Backup Unit,8,R 5 450.00,3912.71,device_sale
+L000847,SO-50690,SOL-600,solar_backup,600W Solar Backup Unit,25,R 5 068.50,4028.74,device_sale
+L000848,SO-50691,TAB-10,tablet,Refurb 10in Tablet,15,R 2 064.00,1587.44,device_sale
+L000849,SO-50691,LAP-I7-15,laptop,Refurb 15in i7 Laptop,21,6882.00,4812.98,device_sale
+L000850,SO-50691,LAP-I5-14,laptop,Refurb 14in i5 Laptop,29,4836.00 ZAR,3769.92,device_sale
+L000851,SO-50692,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,35010.05,22643.85,training_partnership
+L000852,SO-50693,TRN-SUPPORT-L1,TRAINING_PARTNERSHIP,Digital Support Assistant Cohort,1,34690.24,23132.27 ZAR,training_partnership
+L000853,SO-50694,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,41603.74,28767.57,training_partnership
+L000854,SO-50695,PART-SCHOOL-SLA,TRAINING_PARTNERSHIP,School Partnership Support Contract,1,75730.53,51018.43,training_partnership
+L000855,SO-50696,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00 ZAR,2138.09,device_sale
+L000856,SO-50697,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3995.72,device_sale
+L000857,SO-50698,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3452.55,device_sale
+L000858,SO-50699,LAP-I3-14,laptop,Refurb 14in i3 Laptop,4,"R3,900.00",2897.40,device_sale
+L000859,SO-50700,TAB-08,tablet,Refurb 8in Tablet,4,1480.00,1059.35,device_sale
+L000860,SO-50701,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2820.00,device_sale
+L000861,SO-50702,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2541.83,device_sale
+L000862,SO-50703,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1536.15,device_sale
+L000863,SO-50704,DSK-SFF,DESKTOP,Refurb Small Form Desktop,4,3600.00,"2,375.88",device_sale
+L000864,SO-50705,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1098.27,device_sale
+L000865,SO-50706,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1626.82,device_sale
+L000866,SO-50707,TAB-08,tablet,Refurb 8in Tablet,2,"1,480.00",1061.07,device_sale
+L000867,SO-50708,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,4936.57,device_sale
+L000868,SO-50709,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1079.75,device_sale
+L000869,SO-50710,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00 ZAR,2107.55,device_sale
+L000870,SO-50711,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,"R1,113.02",device_sale
+L000871,SO-50712,TAB-08,tablet,Refurb 8in Tablet,3,1480.00,1104.83,device_sale
+L000872,SO-50713,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2242.94,device_sale
+L000873,SO-50714,LAP-I7-15,laptop,Refurb 15in i7 Laptop,2,7400.00,4814.32,device_sale
+L000874,SO-50715,DSK-SFF,desktop,Refurb Small Form Desktop,4,"3,600.00",2498.51,device_sale
+L000875,SO-50716,LAP-I7-15,laptop,Refurb 15in i7 Laptop,3,7400.00,4900.43 ZAR,device_sale
+L000876,SO-50717,TAB-10,tablet,Refurb 10in Tablet,16,2064.00,1570.64,device_sale
+L000877,SO-50718,LAP-I5-14,laptop,Refurb 14in i5 Laptop,16,4992.00 ZAR,3513.17,device_sale
+L000878,SO-50718,SOL-600,solar_backup,600W Solar Backup Unit,8,5450.00,R 3 769.46,device_sale
+L000879,SO-50718,LAP-I3-14,laptop,Refurb 14in i3 Laptop,7,R 3 900.00,"R2,736.11",device_sale
+L000880,SO-50719,LAP-I7-15,laptop,Refurb 15in i7 Laptop,9,7400.00,5048.53,device_sale
+L000881,SO-50719,SOL-600,solar_backup,600W Solar Backup Unit,17,5232.00,"R3,960.68",device_sale
+L000882,SO-50719,LAP-I7-15,laptop,Refurb 15in i7 Laptop,20,6882.00,"R4,776.00",device_sale
+L000883,SO-50720,LAP-I3-14,laptop,Refurb 14in i3 Laptop,10,3744.00,2793.30 ZAR,device_sale
+L000884,SO-50720,LAP-I7-15,laptop,Refurb 15in i7 Laptop,13,7104.00 ZAR,4900.48,device_sale
+L000885,SO-50721,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,"109,587.68",71530.48 ZAR,training_partnership
+L000886,SO-50722,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,50410.57,33487.15,training_partnership
+L000887,SO-50723,TAB-10,tablet,Refurb 10in Tablet,2,R 2 150.00,1585.00,device_sale
+L000888,SO-50724,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,"1,596.58",device_sale
+L000889,SO-50725,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2726.15,device_sale
+L000890,SO-50726,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3662.99 ZAR,device_sale
+L000891,SO-50727,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2083.74 ZAR,device_sale
+L000892,SO-50728,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,"1,055.91",device_sale
+L000893,SO-50729,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3979.31,device_sale
+L000894,SO-50730,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00,5061.00,device_sale
+L000895,SO-50731,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3582.00,device_sale
+L000896,SO-50732,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1530.51,device_sale
+L000897,SO-50733,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2538.20,device_sale
+L000898,SO-50734,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2193.31,device_sale
+L000899,SO-50735,DSK-SFF,desktop,Refurb Small Form Desktop,2,"R3,600.00",2392.17,device_sale
+L000900,SO-50736,DSK-SFF,desktop,Refurb Small Form Desktop,1,"3,600.00",2495.06,device_sale
+L000901,SO-50737,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2638.17,device_sale
+L000902,SO-50738,TAB-10,tablet,Refurb 10in Tablet,2,2150.00 ZAR,"R1,518.20",device_sale
+L000903,SO-50739,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,2699.06,device_sale
+L000904,SO-50740,DSK-SFF,desktop,Refurb Small Form Desktop,1,R 3 600.00,2527.99,device_sale
+L000905,SO-50741,LAP-I3-14,laptop,Refurb 14in i3 Laptop,3,3900.00,2826.32,device_sale
+L000906,SO-50742,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1150.14,device_sale
+L000907,SO-50743,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2113.56,device_sale
+L000908,SO-50744,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00 ZAR,5138.99,device_sale
+L000909,SO-50745,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,1501.86,device_sale
+L000910,SO-50746,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,3516.14,device_sale
+L000911,SO-50747,SOL-300,solar_backup,300W Solar Backup Unit,17,2976.00,2200.62,device_sale
+L000912,SO-50747,LAP-I3-14,laptop,Refurb 14in i3 Laptop,16,37440.00,2808.23,device_sale
+L000913,SO-50748,DSK-SFF,desktop,Refurb Small Form Desktop,19,3456.00,2524.73,device_sale
+L000914,SO-50748,LAP-I3-14,laptop,Refurb 14in i3 Laptop,21,"R3,627.00",2871.63,device_sale
+L000915,SO-50748,DSK-SFF,desktop,Refurb Small Form Desktop,21,"3,348.00",2475.03,device_sale
+L000916,SO-50749,DSK-SFF,desktop,Refurb Small Form Desktop,6,3600.00,"R2,397.28",device_sale
+L000917,SO-50749,LAP-I3-14,laptop,Refurb 14in i3 Laptop,22,3627.00,2668.82,device_sale
+L000918,SO-50750,LAP-I5-14,laptop,Refurb 14in i5 Laptop,13,4992.00,3716.98,device_sale
+L000919,SO-50751,LAP-I3-14,laptop,Refurb 14in i3 Laptop,7,3900.00,2811.82,device_sale
+L000920,SO-50751,TAB-10,tablet,Refurb 10in Tablet,15,2064.00,1525.15,device_sale
+L000921,SO-50751,TAB-08,tablet,Refurb 8in Tablet,8,1480.00,R 1 061.19,device_sale
+L000922,SO-50752,LAP-I7-15,laptop,Refurb 15in i7 Laptop,16,7104.00 ZAR,4953.07,device_sale
+L000923,SO-50752,LAP-I5-14,laptop,Refurb 14in i5 Laptop,6,5200.00,"3,456.25",device_sale
+L000924,SO-50752,TAB-10,tablet,Refurb 10in Tablet,9,"R2,150.00",1621.64,device_sale
+L000925,SO-50753,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,62958.85,39944.37,training_partnership
+L000926,SO-50754,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,42547.67,"29,255.33",training_partnership
+L000927,SO-50755,PART-SCHOOL-SLA,training_partnership,School Partnership Support Contract,1,R 65 761.44,43697.77,training_partnership
+L000928,SO-50756,SOL-300,solar_backup,300W Solar Backup Unit,1,"R3,100.00","R2,147.50",device_sale
+L000929,SO-50757,SOL-600,solar_backup,600W Solar Backup Unit,1,"5,450.00",4043.84,device_sale
+L000930,SO-50758,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1163.31,device_sale
+L000931,SO-50759,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,4035.88,device_sale
+L000932,SO-50760,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3740.20 ZAR,device_sale
+L000933,SO-50761,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2353.33,device_sale
+L000934,SO-50762,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1141.61,device_sale
+L000935,SO-50763,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3866.95,device_sale
+L000936,SO-50764,TAB-10,tablet,Refurb 10in Tablet,3,R 2 150.00,1587.00,device_sale
+L000937,SO-50765,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2159.76,device_sale
+L000938,SO-50766,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00 ZAR,2646.18,device_sale
+L000939,SO-50767,TAB-08,tablet,Refurb 8in Tablet,2,1480.00,1084.24,device_sale
+L000940,SO-50768,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,"R2,191.98",device_sale
+L000941,SO-50769,TAB-08,tablet,Refurb 8in Tablet,1,1480.00 ZAR,1089.75,device_sale
+L000942,SO-50770,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2654.36,device_sale
+L000943,SO-50771,TAB-08,tablet,Refurb 8in Tablet,1,"1,480.00",1140.46 ZAR,device_sale
+L000944,SO-50772,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"3,900.00",2835.37,device_sale
+L000945,SO-50773,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,"R2,700.97",device_sale
+L000946,SO-50774,LAP-I3-14,laptop,Refurb 14in i3 Laptop,1,3900.00,R 2 845.39,device_sale
+L000947,SO-50775,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,"R3,869.76",device_sale
+L000948,SO-50776,SOL-300,solar_backup,300W Solar Backup Unit,2,3100.00,2110.08,device_sale
+L000949,SO-50777,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,"R1,607.80",device_sale
+L000950,SO-50778,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3809.99,device_sale
+L000951,SO-50779,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1151.79,device_sale
+L000952,SO-50780,TAB-08,tablet,Refurb 8in Tablet,1,R 1 480.00,1082.53,device_sale
+L000953,SO-50781,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3753.02,device_sale
+L000954,SO-50782,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,"R7,400.00",4772.49,device_sale
+L000955,SO-50783,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00 ZAR,3914.28,device_sale
+L000956,SO-50784,SOL-300,solar_backup,300W Solar Backup Unit,3,3100.00,2125.24,device_sale
+L000957,SO-50785,SOL-300,solar_backup,300W Solar Backup Unit,8,3100.00,2089.83,device_sale
+L000958,SO-50785,TAB-10,tablet,Refurb 10in Tablet,23,1999.50,1520.07,device_sale
+L000959,SO-50785,SOL-600,solar_backup,600W Solar Backup Unit,21,5068.50,3744.08,device_sale
+L000960,SO-50786,LAP-I3-14,laptop,Refurb 14in i3 Laptop,12,3744.00,2834.84,device_sale
+L000961,SO-50786,SOL-300,solar_backup,300W Solar Backup Unit,6,"3,100.00",2265.94,device_sale
+L000962,SO-50787,SOL-300,solar_backup,300W Solar Backup Unit,16,"R2,976.00",R 2 142.29,device_sale
+L000963,SO-50788,SOL-300,solar_backup,300W Solar Backup Unit,5,3100.00,2138.99,device_sale
+L000964,SO-50788,SOL-300,solar_backup,300W Solar Backup Unit,18,2976.00 ZAR,2095.16,device_sale
+L000965,SO-50789,SOL-600,solar_backup,600W Solar Backup Unit,11,5232.00 ZAR,3690.67,device_sale
+L000966,SO-50789,TAB-08,tablet,Refurb 8in Tablet,15,1420.80,1106.54,device_sale
+L000967,SO-50789,SOL-600,solar_backup,600W Solar Backup Unit,13,5232.00,4002.85,device_sale
+L000968,SO-50790,SOL-600,solar_backup,600W Solar Backup Unit,9,5450.00,3680.35,device_sale
+L000969,SO-50790,LAP-I3-14,laptop,Refurb 14in i3 Laptop,22,3627.00,2730.52,device_sale
+L000970,SO-50791,LAP-I7-15,laptop,Refurb 15in i7 Laptop,10,7104.00,4851.14,device_sale
+L000971,SO-50791,DSK-SFF,desktop,Refurb Small Form Desktop,20,3348.00,R 2 521.43,device_sale
+L000972,SO-50792,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,32396.23,R 21 999.97,training_partnership
+L000973,SO-50793,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,41711.61,27651.56,training_partnership
+L000974,SO-50794,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,109713.02,76287.41,training_partnership
+L000975,SO-50795,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00 ZAR,5185.60,device_sale
+L000976,SO-50796,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,"3,900.00","R2,781.99",device_sale
+L000977,SO-50797,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2571.51,device_sale
+L000978,SO-50798,SOL-600,solar_backup,600W Solar Backup Unit,3,"R5,450.00","R3,692.99",device_sale
+L000979,SO-50799,TAB-10,tablet,Refurb 10in Tablet,2,2150.00,R 1 577.43,device_sale
+L000980,SO-50800,TAB-08,tablet,Refurb 8in Tablet,3,1480.00 ZAR,1130.50,device_sale
+L000981,SO-50801,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,2081.90,device_sale
+L000982,SO-50802,TAB-10,tablet,Refurb 10in Tablet,1,"R2,150.00",1625.95,device_sale
+L000983,SO-50803,TAB-10,tablet,Refurb 10in Tablet,4,2150.00,"1,568.86",device_sale
+L000984,SO-50804,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2576.29,device_sale
+L000985,SO-50805,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,1120.92,device_sale
+L000986,SO-50806,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2552.30,device_sale
+L000987,SO-50807,LAP-I5-14,laptop,Refurb 14in i5 Laptop,2,5200.00,"R3,713.04",device_sale
+L000988,SO-50808,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,R 3 763.21,device_sale
+L000989,SO-50809,TAB-10,tablet,Refurb 10in Tablet,2,R 2 150.00,1535.06,device_sale
+L000990,SO-50810,TAB-08,tablet,Refurb 8in Tablet,1,1480.00,R 1 069.49,device_sale
+L000991,SO-50811,SOL-300,solar_backup,300W Solar Backup Unit,1,3100.00,R 2 116.39,device_sale
+L000992,SO-50812,LAP-I5-14,laptop,Refurb 14in i5 Laptop,1,5200.00,3636.72,device_sale
+L000993,SO-50813,DSK-SFF,desktop,Refurb Small Form Desktop,2,3600.00,2561.38,device_sale
+L000994,SO-50814,TAB-08,tablet,Refurb 8in Tablet,4,1480.00,1149.04,device_sale
+L000995,SO-50815,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00 ZAR,2455.32,device_sale
+L000996,SO-50816,TAB-08,tablet,Refurb 8in Tablet,3,"R1,480.00",1157.95,device_sale
+L000997,SO-50817,DSK-SFF,desktop,Refurb Small Form Desktop,1,3600.00,2477.65,device_sale
+L000998,SO-50818,SOL-600,solar_backup,600W Solar Backup Unit,2,5450.00,3939.10,device_sale
+L000999,SO-50819,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2694.09,device_sale
+L001000,SO-50820,LAP-I7-15,laptop,Refurb 15in i7 Laptop,1,7400.00 ZAR,5104.08,device_sale
+L001001,SO-50821,TAB-08,tablet,Refurb 8in Tablet,2,1480.00 ZAR,1149.70,device_sale
+L001002,SO-50822,LAP-I7-15,laptop,Refurb 15in i7 Laptop,4,7400.00,4760.66,device_sale
+L001003,SO-50823,DSK-SFF,desktop,Refurb Small Form Desktop,16,"R3,456.00",2339.42,device_sale
+L001004,SO-50823,LAP-I7-15,laptop,Refurb 15in i7 Laptop,5,"7,400.00",5027.06,device_sale
+L001005,SO-50824,LAP-I7-15,laptop,Refurb 15in i7 Laptop,7,7400.00,4899.81,device_sale
+L001006,SO-50824,SOL-300,solar_backup,300W Solar Backup Unit,7,3100.00,2246.12,device_sale
+L001007,SO-50825,SOL-300,solar_backup,300W Solar Backup Unit,14,2976.00,2142.93,device_sale
+L001008,SO-50825,SOL-600,solar_backup,600W Solar Backup Unit,13,5232.00 ZAR,3994.88,device_sale
+L001009,SO-50826,DSK-SFF,desktop,Refurb Small Form Desktop,11,R 3 456.00,2441.02,device_sale
+L001010,SO-50826,SOL-300,solar_backup,300W Solar Backup Unit,13,2976.00,2073.75,device_sale
+L001011,SO-50826,LAP-I7-15,laptop,Refurb 15in i7 Laptop,17,7104.00,5045.43,device_sale
+L001012,SO-50827,LAP-I5-14,laptop,Refurb 14in i5 Laptop,25,4836.00,3637.28,device_sale
+L001013,SO-50827,TAB-10,tablet,Refurb 10in Tablet,26,1999.50,1525.89,device_sale
+L001014,SO-50827,TAB-08,tablet,Refurb 8in Tablet,21,1376.40,R 1 127.77,device_sale
+L001015,SO-50828,SOL-300,solar_backup,300W Solar Backup Unit,5,R 3 100.00,2081.65 ZAR,device_sale
+L001016,SO-50828,LAP-I3-14,laptop,Refurb 14in i3 Laptop,6,3900.00,2800.24,device_sale
+L001017,SO-50828,TAB-08,tablet,Refurb 8in Tablet,7,1480.00,1115.78,device_sale
+L001018,SO-50829,DSK-SFF,desktop,Refurb Small Form Desktop,13,3456.00,2544.56,device_sale
+L001019,SO-50829,DSK-SFF,desktop,Refurb Small Form Desktop,25,"3,348.00",2513.84,device_sale
+L001020,SO-50829,LAP-I3-14,laptop,Refurb 14in i3 Laptop,14,3744.00,R 2 846.65,device_sale
+L001021,SO-50830,TRN-REPAIR-L1,training_partnership,Technician Level 1 Cohort,1,"R54,621.96",33946.55,training_partnership
+L001022,SO-50831,TRN-SUPPORT-L1,training_partnership,Digital Support Assistant Cohort,1,"R34,114.32",21917.59,training_partnership
+L001023,SO-50832,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,106779.86,73831.54,training_partnership
+L000031,SO-50027,TAB-10,tablet,Refurb 10in Tablet,1,2150.00,1534.70,device_sale
+L000420,SO-50348,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3711.35,device_sale
+L000318,SO-50263,DSK-SFF,desktop,Refurb Small Form Desktop,30,3348.00,R 2 335.19,device_sale
+L000893,SO-50729,SOL-600,solar_backup,600W Solar Backup Unit,1,5450.00,3979.31,device_sale
+L000374,SO-50310,SOL-600,solar_backup,600W Solar Backup Unit,16,5232.00,3930.64,device_sale
+L000182,SO-50150,TAB-10,TABLET,Refurb 10in Tablet,1,"R2,150.00",1637.83 ZAR,device_sale
+L000716,SO-50585,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2865.68,device_sale
+L000060,SO-50050,LAP-I3-14,laptop,Refurb 14in i3 Laptop,2,3900.00,2664.61,device_sale
+L000628,SO-50518,TAB-10,tablet,Refurb 10in Tablet,10,2064.00,1558.96,device_sale
+L000466,SO-50386,DSK-SFF,desktop,Refurb Small Form Desktop,16,3456.00 ZAR,2545.00,device_sale
+L000974,SO-50794,PART-NGO-PROG,training_partnership,NGO Digital Access Programme,1,109713.02,76287.41,training_partnership
+L000816,SO-50666,SOL-600,solar_backup,600W Solar Backup Unit,4,5450.00,3817.55,device_sale

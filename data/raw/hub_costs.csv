@@ -1,0 +1,421 @@
+period_month,hub,cost_category,amount_zar,cost_type
+2024-03,Gauteng Hub,rent,37374.10,fixed
+2024-03,Gauteng Hub,salaries,80041.62,fixed
+2024-03,Gauteng Hub,utilities,9816.50,fixed
+2024-03,Gauteng Hub,logistics,19215.23,variable
+2024-03,Gauteng Hub,other,12699.56,variable
+2024-03,KZN Hub,rent,26072.95,fixed
+2024-03,KZN Hub,salaries,54804.40,fixed
+2024-03,KZN Hub,utilities,7005.82,fixed
+2024-03,KZN Hub,logistics,15596.70,variable
+2024-03,KZN Hub,other,10306.50,variable
+2024-04,Gauteng Hub,rent,37928.57,fixed
+2024-04,Gauteng Hub,salaries,85615.45,fixed
+2024-04,Gauteng Hub,utilities,9444.62,fixed
+2024-04,Gauteng Hub,logistics,18886.48,variable
+2024-04,Gauteng Hub,other,14066.38,variable
+2024-04,KZN Hub,rent,25647.46,fixed
+2024-04,KZN Hub,salaries,55811.16,fixed
+2024-04,KZN Hub,utilities,7294.70,fixed
+2024-04,KZN Hub,logistics,16478.04,variable
+2024-04,KZN Hub,other,10193.37,variable
+2024-05,Gauteng Hub,rent,38983.87,fixed
+2024-05,Gauteng Hub,salaries,85778.04,fixed
+2024-05,Gauteng Hub,utilities,9935.22,fixed
+2024-05,Gauteng Hub,logistics,20279.79,variable
+2024-05,Gauteng Hub,other,13909.73,variable
+2024-05,KZN Hub,rent,25996.03,fixed
+2024-05,KZN Hub,salaries,60545.38,fixed
+2024-05,KZN Hub,utilities,6887.20,fixed
+2024-05,KZN Hub,logistics,16608.17,variable
+2024-05,KZN Hub,other,11221.38,variable
+2024-06,Gauteng Hub,rent,36632.48,fixed
+2024-06,Gauteng Hub,salaries,79788.09,fixed
+2024-06,Gauteng Hub,utilities,10301.96,fixed
+2024-06,Gauteng Hub,logistics,19259.61,variable
+2024-06,Gauteng Hub,other,13209.50,variable
+2024-06,KZN Hub,rent,25530.48,fixed
+2024-06,KZN Hub,salaries,60964.11,fixed
+2024-06,KZN Hub,utilities,7354.00,fixed
+2024-06,KZN Hub,logistics,15584.90,variable
+2024-06,KZN Hub,other,10754.99,variable
+2024-07,Gauteng Hub,rent,41013.72,fixed
+2024-07,Gauteng Hub,salaries,81042.57,fixed
+2024-07,Gauteng Hub,utilities,9830.19,fixed
+2024-07,Gauteng Hub,logistics,20049.41,variable
+2024-07,Gauteng Hub,other,13137.25,variable
+2024-07,KZN Hub,rent,25984.37,fixed
+2024-07,KZN Hub,salaries,54793.05,fixed
+2024-07,KZN Hub,utilities,7610.05,fixed
+2024-07,KZN Hub,logistics,15308.31,variable
+2024-07,KZN Hub,other,10637.48,variable
+2024-08,Gauteng Hub,rent,40823.02,fixed
+2024-08,Gauteng Hub,salaries,77018.78,fixed
+2024-08,Gauteng Hub,utilities,9321.03,fixed
+2024-08,Gauteng Hub,logistics,19927.08,variable
+2024-08,Gauteng Hub,other,13517.75,variable
+2024-08,KZN Hub,rent,25989.03,fixed
+2024-08,KZN Hub,salaries,59823.92,fixed
+2024-08,KZN Hub,utilities,7483.31,fixed
+2024-08,KZN Hub,logistics,16620.61,variable
+2024-08,KZN Hub,other,10724.68,variable
+2024-09,Gauteng Hub,rent,40308.92,fixed
+2024-09,Gauteng Hub,salaries,77551.68,fixed
+2024-09,Gauteng Hub,utilities,10472.86,fixed
+2024-09,Gauteng Hub,logistics,20212.86,variable
+2024-09,Gauteng Hub,other,13030.24,variable
+2024-09,KZN Hub,rent,28457.41,fixed
+2024-09,KZN Hub,salaries,61610.97,fixed
+2024-09,KZN Hub,utilities,6972.93,fixed
+2024-09,KZN Hub,logistics,15767.87,variable
+2024-09,KZN Hub,other,11396.87,variable
+2024-10,Gauteng Hub,rent,38768.07,fixed
+2024-10,Gauteng Hub,salaries,84045.28,fixed
+2024-10,Gauteng Hub,utilities,9449.60,fixed
+2024-10,Gauteng Hub,logistics,19932.70,variable
+2024-10,Gauteng Hub,other,12636.72,variable
+2024-10,KZN Hub,rent,27378.72,fixed
+2024-10,KZN Hub,salaries,59896.82,fixed
+2024-10,KZN Hub,utilities,7384.30,fixed
+2024-10,KZN Hub,logistics,16429.16,variable
+2024-10,KZN Hub,other,11573.17,variable
+2024-11,Gauteng Hub,rent,37913.95,fixed
+2024-11,Gauteng Hub,salaries,81582.69,fixed
+2024-11,Gauteng Hub,utilities,9295.90,fixed
+2024-11,Gauteng Hub,logistics,20622.68,variable
+2024-11,Gauteng Hub,other,14381.04,variable
+2024-11,KZN Hub,rent,25638.49,fixed
+2024-11,KZN Hub,salaries,55745.47,fixed
+2024-11,KZN Hub,utilities,7318.62,fixed
+2024-11,KZN Hub,logistics,16895.21,variable
+2024-11,KZN Hub,other,10302.96,variable
+2024-12,Gauteng Hub,rent,39381.34,fixed
+2024-12,Gauteng Hub,salaries,83490.99,fixed
+2024-12,Gauteng Hub,utilities,10132.63,fixed
+2024-12,Gauteng Hub,logistics,20269.82,variable
+2024-12,Gauteng Hub,other,13808.69,variable
+2024-12,KZN Hub,rent,27241.66,fixed
+2024-12,KZN Hub,salaries,63353.67,fixed
+2024-12,KZN Hub,utilities,7118.66,fixed
+2024-12,KZN Hub,logistics,15298.21,variable
+2024-12,KZN Hub,other,11564.64,variable
+2025-01,Gauteng Hub,rent,41401.68,fixed
+2025-01,Gauteng Hub,salaries,79916.34,fixed
+2025-01,Gauteng Hub,utilities,10001.29,fixed
+2025-01,Gauteng Hub,logistics,21013.30,variable
+2025-01,Gauteng Hub,other,13899.73,variable
+2025-01,KZN Hub,rent,26817.38,fixed
+2025-01,KZN Hub,salaries,63646.25,fixed
+2025-01,KZN Hub,utilities,7379.91,fixed
+2025-01,KZN Hub,logistics,17215.72,variable
+2025-01,KZN Hub,other,11754.38,variable
+2025-02,Gauteng Hub,rent,38051.82,fixed
+2025-02,Gauteng Hub,salaries,84978.15,fixed
+2025-02,Gauteng Hub,utilities,9843.62,fixed
+2025-02,Gauteng Hub,logistics,20483.41,variable
+2025-02,Gauteng Hub,other,13036.68,variable
+2025-02,KZN Hub,rent,25977.19,fixed
+2025-02,KZN Hub,salaries,61201.46,fixed
+2025-02,KZN Hub,utilities,7562.88,fixed
+2025-02,KZN Hub,logistics,16369.67,variable
+2025-02,KZN Hub,other,11311.29,variable
+2025-03,Gauteng Hub,rent,42716.77,fixed
+2025-03,Gauteng Hub,salaries,85043.89,fixed
+2025-03,Gauteng Hub,utilities,10057.08,fixed
+2025-03,Gauteng Hub,logistics,20414.51,variable
+2025-03,Gauteng Hub,other,14067.03,variable
+2025-03,KZN Hub,rent,26551.23,fixed
+2025-03,KZN Hub,salaries,56793.44,fixed
+2025-03,KZN Hub,utilities,7235.80,fixed
+2025-03,KZN Hub,logistics,17099.59,variable
+2025-03,KZN Hub,other,11860.68,variable
+2025-04,Gauteng Hub,rent,42985.78,fixed
+2025-04,Gauteng Hub,salaries,86638.16,fixed
+2025-04,Gauteng Hub,utilities,10192.12,fixed
+2025-04,Gauteng Hub,logistics,22308.51,variable
+2025-04,Gauteng Hub,other,14625.08,variable
+2025-04,KZN Hub,rent,26503.87,fixed
+2025-04,KZN Hub,salaries,58122.97,fixed
+2025-04,KZN Hub,utilities,7600.77,fixed
+2025-04,KZN Hub,logistics,17056.23,variable
+2025-04,KZN Hub,other,10558.51,variable
+2025-05,Gauteng Hub,rent,39110.56,fixed
+2025-05,Gauteng Hub,salaries,85722.14,fixed
+2025-05,Gauteng Hub,utilities,9786.05,fixed
+2025-05,Gauteng Hub,logistics,19962.05,variable
+2025-05,Gauteng Hub,other,14014.63,variable
+2025-05,KZN Hub,rent,26286.38,fixed
+2025-05,KZN Hub,salaries,58412.45,fixed
+2025-05,KZN Hub,utilities,7240.78,fixed
+2025-05,KZN Hub,logistics,17052.82,variable
+2025-05,KZN Hub,other,11377.88,variable
+2025-06,Gauteng Hub,rent,42430.14,fixed
+2025-06,Gauteng Hub,salaries,90054.73,fixed
+2025-06,Gauteng Hub,utilities,9834.20,fixed
+2025-06,Gauteng Hub,logistics,21989.02,variable
+2025-06,Gauteng Hub,other,14247.17,variable
+2025-06,KZN Hub,rent,29149.08,fixed
+2025-06,KZN Hub,salaries,64256.58,fixed
+2025-06,KZN Hub,utilities,7353.34,fixed
+2025-06,KZN Hub,logistics,16811.86,variable
+2025-06,KZN Hub,other,11902.33,variable
+2025-07,Gauteng Hub,rent,41573.48,fixed
+2025-07,Gauteng Hub,salaries,88002.43,fixed
+2025-07,Gauteng Hub,utilities,10885.90,fixed
+2025-07,Gauteng Hub,logistics,21485.64,variable
+2025-07,Gauteng Hub,other,13074.38,variable
+2025-07,KZN Hub,rent,28101.96,fixed
+2025-07,KZN Hub,salaries,65223.15,fixed
+2025-07,KZN Hub,utilities,8064.93,fixed
+2025-07,KZN Hub,logistics,16375.14,variable
+2025-07,KZN Hub,other,11469.21,variable
+2025-08,Gauteng Hub,rent,39155.79,fixed
+2025-08,Gauteng Hub,salaries,85908.16,fixed
+2025-08,Gauteng Hub,utilities,10127.94,fixed
+2025-08,Gauteng Hub,logistics,20366.46,variable
+2025-08,Gauteng Hub,other,14750.43,variable
+2025-08,KZN Hub,rent,28783.08,fixed
+2025-08,KZN Hub,salaries,61854.42,fixed
+2025-08,KZN Hub,utilities,7807.04,fixed
+2025-08,KZN Hub,logistics,16145.34,variable
+2025-08,KZN Hub,other,12102.70,variable
+2025-09,Gauteng Hub,rent,39655.28,fixed
+2025-09,Gauteng Hub,salaries,86943.61,fixed
+2025-09,Gauteng Hub,utilities,10385.42,fixed
+2025-09,Gauteng Hub,logistics,22294.10,variable
+2025-09,Gauteng Hub,other,13242.47,variable
+2025-09,KZN Hub,rent,28960.68,fixed
+2025-09,KZN Hub,salaries,61911.53,fixed
+2025-09,KZN Hub,utilities,7528.43,fixed
+2025-09,KZN Hub,logistics,17961.99,variable
+2025-09,KZN Hub,other,11998.24,variable
+2025-10,Gauteng Hub,rent,39744.82,fixed
+2025-10,Gauteng Hub,salaries,89131.02,fixed
+2025-10,Gauteng Hub,utilities,10275.52,fixed
+2025-10,Gauteng Hub,logistics,22285.39,variable
+2025-10,Gauteng Hub,other,14748.55,variable
+2025-10,KZN Hub,rent,29857.51,fixed
+2025-10,KZN Hub,salaries,64271.50,fixed
+2025-10,KZN Hub,utilities,7220.37,fixed
+2025-10,KZN Hub,logistics,17319.65,variable
+2025-10,KZN Hub,other,12207.60,variable
+2025-11,Gauteng Hub,rent,39068.80,fixed
+2025-11,Gauteng Hub,salaries,90554.92,fixed
+2025-11,Gauteng Hub,utilities,9804.71,fixed
+2025-11,Gauteng Hub,logistics,23322.43,variable
+2025-11,Gauteng Hub,other,14128.35,variable
+2025-11,KZN Hub,rent,30038.82,fixed
+2025-11,KZN Hub,salaries,65537.43,fixed
+2025-11,KZN Hub,utilities,7435.62,fixed
+2025-11,KZN Hub,logistics,16525.07,variable
+2025-11,KZN Hub,other,11607.16,variable
+2025-12,Gauteng Hub,rent,43737.72,fixed
+2025-12,Gauteng Hub,salaries,83911.62,fixed
+2025-12,Gauteng Hub,utilities,11102.06,fixed
+2025-12,Gauteng Hub,logistics,21159.81,variable
+2025-12,Gauteng Hub,other,14228.22,variable
+2025-12,KZN Hub,rent,26701.05,fixed
+2025-12,KZN Hub,salaries,59658.13,fixed
+2025-12,KZN Hub,utilities,7729.10,fixed
+2025-12,KZN Hub,logistics,17774.17,variable
+2025-12,KZN Hub,other,11634.05,variable
+2026-01,Gauteng Hub,rent,41007.70,fixed
+2026-01,Gauteng Hub,salaries,83067.54,fixed
+2026-01,Gauteng Hub,utilities,10315.94,fixed
+2026-01,Gauteng Hub,logistics,20910.70,variable
+2026-01,Gauteng Hub,other,14289.15,variable
+2026-01,KZN Hub,rent,30594.28,fixed
+2026-01,KZN Hub,salaries,59452.96,fixed
+2026-01,KZN Hub,utilities,7790.00,fixed
+2026-01,KZN Hub,logistics,18015.69,variable
+2026-01,KZN Hub,other,11218.46,variable
+2026-02,Gauteng Hub,rent,43350.98,fixed
+2026-02,Gauteng Hub,salaries,92802.69,fixed
+2026-02,Gauteng Hub,utilities,10380.75,fixed
+2026-02,Gauteng Hub,logistics,22867.40,variable
+2026-02,Gauteng Hub,other,15294.31,variable
+2026-02,KZN Hub,rent,29355.42,fixed
+2026-02,KZN Hub,salaries,64854.05,fixed
+2026-02,KZN Hub,utilities,8216.82,fixed
+2026-02,KZN Hub,logistics,16362.56,variable
+2026-02,KZN Hub,other,11360.03,variable
+2026-03,Gauteng Hub,rent,39940.64,fixed
+2026-03,Gauteng Hub,salaries,86696.18,fixed
+2026-03,Gauteng Hub,utilities,10005.86,fixed
+2026-03,Gauteng Hub,logistics,22554.01,variable
+2026-03,Gauteng Hub,other,13838.42,variable
+2026-03,KZN Hub,rent,30120.81,fixed
+2026-03,KZN Hub,salaries,61701.95,fixed
+2026-03,KZN Hub,utilities,7504.92,fixed
+2026-03,KZN Hub,logistics,16090.40,variable
+2026-03,KZN Hub,other,12158.24,variable
+2026-04,Gauteng Hub,rent,43613.34,fixed
+2026-04,Gauteng Hub,salaries,92892.61,fixed
+2026-04,Gauteng Hub,utilities,10997.66,fixed
+2026-04,Gauteng Hub,logistics,22931.19,variable
+2026-04,Gauteng Hub,other,14847.13,variable
+2026-04,KZN Hub,rent,27577.12,fixed
+2026-04,KZN Hub,salaries,66661.62,fixed
+2026-04,KZN Hub,utilities,7699.32,fixed
+2026-04,KZN Hub,logistics,17774.50,variable
+2026-04,KZN Hub,other,12424.53,variable
+2026-05,Gauteng Hub,rent,42424.13,fixed
+2026-05,Gauteng Hub,salaries,89825.42,fixed
+2026-05,Gauteng Hub,utilities,10059.18,fixed
+2026-05,Gauteng Hub,logistics,22025.23,variable
+2026-05,Gauteng Hub,other,14238.53,variable
+2026-05,KZN Hub,rent,27426.61,fixed
+2026-05,KZN Hub,salaries,61961.04,fixed
+2026-05,KZN Hub,utilities,7785.23,fixed
+2026-05,KZN Hub,logistics,16366.81,variable
+2026-05,KZN Hub,other,11859.63,variable
+2026-06,Gauteng Hub,rent,44696.31,fixed
+2026-06,Gauteng Hub,salaries,86451.01,fixed
+2026-06,Gauteng Hub,utilities,11154.89,fixed
+2026-06,Gauteng Hub,logistics,23301.28,variable
+2026-06,Gauteng Hub,other,13969.53,variable
+2026-06,KZN Hub,rent,30841.80,fixed
+2026-06,KZN Hub,salaries,66432.54,fixed
+2026-06,KZN Hub,utilities,7703.53,fixed
+2026-06,KZN Hub,logistics,18143.13,variable
+2026-06,KZN Hub,other,12309.70,variable
+2026-07,Gauteng Hub,rent,41721.40,fixed
+2026-07,Gauteng Hub,salaries,85108.47,fixed
+2026-07,Gauteng Hub,utilities,10185.21,fixed
+2026-07,Gauteng Hub,logistics,24083.55,variable
+2026-07,Gauteng Hub,other,14486.20,variable
+2026-07,KZN Hub,rent,27570.51,fixed
+2026-07,KZN Hub,salaries,68264.72,fixed
+2026-07,KZN Hub,utilities,8402.04,fixed
+2026-07,KZN Hub,logistics,18639.03,variable
+2026-07,KZN Hub,other,11837.62,variable
+2026-08,Gauteng Hub,rent,45629.46,fixed
+2026-08,Gauteng Hub,salaries,91989.22,fixed
+2026-08,Gauteng Hub,utilities,10840.49,fixed
+2026-08,Gauteng Hub,logistics,22662.24,variable
+2026-08,Gauteng Hub,other,15695.73,variable
+2026-08,KZN Hub,rent,30711.94,fixed
+2026-08,KZN Hub,salaries,64452.50,fixed
+2026-08,KZN Hub,utilities,7899.50,fixed
+2026-08,KZN Hub,logistics,16685.29,variable
+2026-08,KZN Hub,other,11309.23,variable
+2026-09,Gauteng Hub,rent,40878.71,fixed
+2026-09,Gauteng Hub,salaries,86223.09,fixed
+2026-09,Gauteng Hub,utilities,11094.50,fixed
+2026-09,Gauteng Hub,logistics,24091.98,variable
+2026-09,Gauteng Hub,other,13962.58,variable
+2026-09,KZN Hub,rent,28183.24,fixed
+2026-09,KZN Hub,salaries,67016.53,fixed
+2026-09,KZN Hub,utilities,8461.10,fixed
+2026-09,KZN Hub,logistics,17008.78,variable
+2026-09,KZN Hub,other,11496.52,variable
+2026-10,Gauteng Hub,rent,43255.68,fixed
+2026-10,Gauteng Hub,salaries,88566.74,fixed
+2026-10,Gauteng Hub,utilities,10436.52,fixed
+2026-10,Gauteng Hub,logistics,24245.46,variable
+2026-10,Gauteng Hub,other,14283.82,variable
+2026-10,KZN Hub,rent,30288.98,fixed
+2026-10,KZN Hub,salaries,64941.12,fixed
+2026-10,KZN Hub,utilities,8053.51,fixed
+2026-10,KZN Hub,logistics,17262.25,variable
+2026-10,KZN Hub,other,11237.65,variable
+2026-11,Gauteng Hub,rent,42079.22,fixed
+2026-11,Gauteng Hub,salaries,86426.61,fixed
+2026-11,Gauteng Hub,utilities,10669.41,fixed
+2026-11,Gauteng Hub,logistics,23537.32,variable
+2026-11,Gauteng Hub,other,14398.92,variable
+2026-11,KZN Hub,rent,30986.62,fixed
+2026-11,KZN Hub,salaries,67734.81,fixed
+2026-11,KZN Hub,utilities,8070.66,fixed
+2026-11,KZN Hub,logistics,17841.67,variable
+2026-11,KZN Hub,other,12541.97,variable
+2027-03,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-03,Western Cape Hub (BUDGET),salaries,30600.00,fixed
+2027-03,Western Cape Hub (BUDGET),utilities,3825.00,fixed
+2027-03,Western Cape Hub (BUDGET),logistics,8325.00,variable
+2027-03,Western Cape Hub (BUDGET),other,5400.00,variable
+2027-04,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-04,Western Cape Hub (BUDGET),salaries,34340.00,fixed
+2027-04,Western Cape Hub (BUDGET),utilities,4292.50,fixed
+2027-04,Western Cape Hub (BUDGET),logistics,9342.50,variable
+2027-04,Western Cape Hub (BUDGET),other,6060.00,variable
+2027-05,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-05,Western Cape Hub (BUDGET),salaries,38080.00,fixed
+2027-05,Western Cape Hub (BUDGET),utilities,4760.00,fixed
+2027-05,Western Cape Hub (BUDGET),logistics,10360.00,variable
+2027-05,Western Cape Hub (BUDGET),other,6720.00,variable
+2027-06,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-06,Western Cape Hub (BUDGET),salaries,41820.00,fixed
+2027-06,Western Cape Hub (BUDGET),utilities,5227.50,fixed
+2027-06,Western Cape Hub (BUDGET),logistics,11377.50,variable
+2027-06,Western Cape Hub (BUDGET),other,7380.00,variable
+2027-07,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-07,Western Cape Hub (BUDGET),salaries,45560.00,fixed
+2027-07,Western Cape Hub (BUDGET),utilities,5695.00,fixed
+2027-07,Western Cape Hub (BUDGET),logistics,12395.00,variable
+2027-07,Western Cape Hub (BUDGET),other,8040.00,variable
+2027-08,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-08,Western Cape Hub (BUDGET),salaries,49300.00,fixed
+2027-08,Western Cape Hub (BUDGET),utilities,6162.50,fixed
+2027-08,Western Cape Hub (BUDGET),logistics,13412.50,variable
+2027-08,Western Cape Hub (BUDGET),other,8700.00,variable
+2027-09,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-09,Western Cape Hub (BUDGET),salaries,53040.00,fixed
+2027-09,Western Cape Hub (BUDGET),utilities,6630.00,fixed
+2027-09,Western Cape Hub (BUDGET),logistics,14430.00,variable
+2027-09,Western Cape Hub (BUDGET),other,9360.00,variable
+2027-10,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-10,Western Cape Hub (BUDGET),salaries,56780.00,fixed
+2027-10,Western Cape Hub (BUDGET),utilities,7097.50,fixed
+2027-10,Western Cape Hub (BUDGET),logistics,15447.50,variable
+2027-10,Western Cape Hub (BUDGET),other,10020.00,variable
+2027-11,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-11,Western Cape Hub (BUDGET),salaries,60520.00,fixed
+2027-11,Western Cape Hub (BUDGET),utilities,7565.00,fixed
+2027-11,Western Cape Hub (BUDGET),logistics,16465.00,variable
+2027-11,Western Cape Hub (BUDGET),other,10680.00,variable
+2027-12,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2027-12,Western Cape Hub (BUDGET),salaries,64260.00,fixed
+2027-12,Western Cape Hub (BUDGET),utilities,8032.50,fixed
+2027-12,Western Cape Hub (BUDGET),logistics,17482.50,variable
+2027-12,Western Cape Hub (BUDGET),other,11340.00,variable
+2028-01,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-01,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-01,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-01,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-01,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-02,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-02,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-02,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-02,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-02,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-03,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-03,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-03,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-03,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-03,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-04,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-04,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-04,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-04,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-04,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-05,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-05,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-05,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-05,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-05,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-06,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-06,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-06,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-06,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-06,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-07,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-07,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-07,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-07,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-07,Western Cape Hub (BUDGET),other,12000.00,variable
+2028-08,Western Cape Hub (BUDGET),rent,34000.00,fixed
+2028-08,Western Cape Hub (BUDGET),salaries,68000.00,fixed
+2028-08,Western Cape Hub (BUDGET),utilities,8500.00,fixed
+2028-08,Western Cape Hub (BUDGET),logistics,18500.00,variable
+2028-08,Western Cape Hub (BUDGET),other,12000.00,variable

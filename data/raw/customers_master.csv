@@ -1,0 +1,318 @@
+customer_id,customer_name,segment,province,contact_email,created_date
+C1001,Ikusasa Secondary School,school_education ,Gauteng,ikusasa.secondary.school@gmail.com,2024/11/13
+C1002,Thembalihle Primary,school_education,KZN,thembalihle.primary@org.za,2025/06/02
+C1003,Protea Glen High School,school-education,KwaZulu-Natal,protea.glen.high.school@org.za,06/12/2024
+C1004,St Augustine College,school_education,KwaZulu-Natal,st.augustine.college@org.za,2024-12-26
+C1005,Mandela Park Primary,school_education ,Gauteng,mandela.park.primary@gmail.com,2025-01-09
+C1006,Rosebank Girls High,school_education,Gauteng,rosebank.girls.high@gmail.com,2025-04-23
+C1007,Vukuzakhe Secondary,school_education ,Gauteng,vukuzakhe.secondary@org.za,22-Apr-2025
+C1008,Umlazi Comprehensive,school-education,kwazulu-natal,umlazi.comprehensive@org.za,2024-06-16
+C1009,Pinetown Boys High,school_education, Gauteng ,pinetown.boys.high@outlook.com,19-Jun-2025
+C1010,Chatsworth Secondary,school-education,KwaZulu Natal ,chatsworth.secondary@gmail.com,2025/03/17
+C1011,Soweto Science Academy,school_education,KwaZulu-Natal,soweto.science.academy@outlook.com,2024-04-15
+C1012,Tembisa West Primary,Schools,GAUTENG,tembisa.west.primary@outlook.com,2024/05/12
+C1013,Hillcrest Prep,school_education ,Guateng,hillcrest.prep@outlook.com,2025-02-27
+C1014,Ladysmith High School,School Education, Gauteng ,ladysmith.high.school@gmail.com,2024-10-03
+C1015,Alexandra Technical High,Schools,Gauteng,alexandra.technical.high@org.za,2024/12/25
+C1016,Lenasia Muslim School,Schools,KwaZulu-Natal,lenasia.muslim.school@org.za,2024-10-04
+C1017,KwaMashu Secondary,School Education,GP,kwamashu.secondary@outlook.com,24/11/2024
+C1018,Midrand Learning Centre,school_education,KwaZulu-Natal,midrand.learning.centre@org.za,14/12/2024
+C1019,Reach For A Dream Trust,NGO,Gauteng,reach.for.a.dream.trust@gmail.com,2025-04-17
+C1020,Digital Bridge Foundation,ngo_community,GAUTENG,digital.bridge.foundation@webmail.co.za,2025-03-28
+C1021,Siyakhula Community Trust,ngo_community,KwaZulu-Natal,siyakhula.community.trustgmail.com,2025-07-06
+C1022,Ubuntu Learning Network,ngo_community,kwazulu-natal,ubuntu.learning.network@org.za,2024-10-06
+C1023,Khanya Youth Development,NGO / Community,Gauteng,khanya.youth.development@webmail.co.za,2025-05-27
+C1024,Open Door Outreach,NGO / Community,KZ-N,open.door.outreach@org.za,02/05/2024
+C1025,Masakhane Skills Hub,NGO / Community,kwazulu-natal,masakhane.skills.hub@outlook.com,2025-03-01
+C1026,Gift of the Givers Education,ngo-community,GAUTENG,gift.of.the.givers.education@outlook.com,2025/02/06
+C1027,Tomorrow Trust SA,NGO,Gauteng,tomorrow.trust.sa@org.za,2025-01-26
+C1028,Zenzele Community Centre,NGO / Community,KZN,zenzele.community.centre@org.za,22/09/2024
+C1029,Inanda Youth Collective,NGO / Community,GP,inanda.youth.collective@outlook.com,2025-04-30
+C1030,Hope Rising NPC,ngo_community, Gauteng ,hope.rising.npc@org.za,2024-05-16
+C1031,Nedcom Holdings,corporate_csi,KZ-N,nedcom.holdings@outlook.com,15/07/2025
+C1032,Transnet Supplier Dev,corporate-csi,Kwazulu Natal,transnet.supplier.dev@org.za,2024-11-22
+C1033,Sasol CSI Office,corporate-csi,Gauteng,sasol.csi.office@org.za,23-07-2025
+C1034,Standard Mutual Group,Corporate CSI,gauteng,standard.mutual.group@outlook.com,2024-04-04
+C1035,Vodalink SA,Corporate CSI, Gauteng ,vodalink.sa@org.za,2024-06-09
+C1036,Bidvest Facilities,corporate_csi,KZN,bidvest.facilities@outlook.com,2025-08-10
+C1037,Alexander Forbes CSI,Corporate CSI,Guateng,alexander.forbes.csi@org.za,2024/09/04
+C1038,Discovery Foundation,corporate_csi,kwazulu-natal,discovery.foundationgmail.com,2025-07-04
+C1039,Tiger Brands CSI,Corporate CSI,Kwazulu Natal,tiger.brands.csi@outlook.com,2025-07-24
+C1040,Sipho's Internet Cafe,micro_business,Gauteng,siphos.internet.cafe@webmail.co.za,26-04-2025
+C1041,QuickPrint Braamfontein,micro_business,gauteng,quickprint.braamfontein@gmail.com,2024-03-15
+C1042,Nandi Hair & Beauty,micro_business,GAUTENG,nandi.hair.&.beauty@gmail.com,16-Oct-2025
+C1043,Bongani Spaza Connect,micro-business,gauteng,bongani.spaza.connect@webmail.co.za,2024-09-20
+C1044,Durban Tax Helpdesk,micro-business,Gauteng,durban.tax.helpdesk@outlook.com,2024-04-15
+C1045,Mbali Catering Services,micro-business,KZN,mbali.catering.services@outlook.com,2025-12-11
+C1046,Zola Auto Spares,micro_business,Gauteng,zola.auto.spares@org.za,2025-01-15
+C1047,Pixel Studio Soweto,micro_business,KwaZulu Natal ,pixel.studio.soweto@webmail.co.za,2024/07/17
+C1048,Mamelodi Print Shop,Micro Business,Gauteng,mamelodi.print.shop@outlook.com,2024/07/13
+C1049,Ethekwini Tutors,SME, Gauteng ,ethekwini.tutors@webmail.co.za,14-01-2026
+C1050,Blue Sky Logistics CC,SME,kwazulu-natal,blue.sky.logistics.cc@outlook.com,2025-10-22
+C1051,Thuli's Bookkeeping,micro_business,GAUTENG,thulis.bookkeeping@webmail.co.za,2025-04-04
+C1052,Lungile Baloyi,student_individual,gauteng,lungile.baloyi@gmail.com,2024-03-15
+C1053,Sibusiso Nkosi,student-individual,GP,sibusiso.nkosi@outlook.com,19-02-2025
+C1054,Thabo Dlamini,Student / Individual,Guateng,thabo.dlamini@outlook.com,2025-01-30
+C1055,Themba Mahlangu,Student / Individual,KwaZulu-Natal,themba.mahlangu@org.za,23/07/2025
+C1056,Nosipho Mabaso,student_individual,KZ-N,nosipho.mabaso@webmail.co.za,2024-08-05
+C1057,Refilwe Mabaso,student_individual,Gauteng,refilwe.mabaso@webmail.co.za,2025-11-03
+C1058,Dineo Mthembu,Individual,gauteng,dineo.mthembu@gmail.com,2025-04-13
+C1059,Kagiso Radebe,student-individual,KZN,kagiso.radebe@gmail.com,16-04-2024
+C1060,Themba Shabangu,Student / Individual,Kwazulu Natal,themba.shabangu@org.za,10/09/2024
+C1061,Dineo Dlamini,Individual,Gauteng,dineo.dlamini@webmail.co.za,25/08/2025
+C1062,Lungile Mokoena,student-individual,Gauteng,lungile.mokoenawebmail.co.za,13/07/2026
+C1063,Sibusiso Ndlovu,student_individual,Gauteng,sibusiso.ndlovu@gmail.com,2025/04/29
+C1064,Sibusiso Ndlovu,student_individual, Gauteng ,sibusiso.ndlovu@outlook.com,2024-08-26
+C1065,Themba Molefe,student-individual,KwaZulu Natal ,themba.molefe@org.za,2026-06-13
+C1066,Precious Molefe,student_individual,Guateng,precious.molefe@org.za,14-08-2025
+C1067,Themba Nkosi,student-individual,Gauteng,themba.nkosi@outlook.com,2025-08-20
+C1068,Lerato Shabangu,student_individual,Gauteng,lerato.shabangu@gmail.com,2024/03/06
+C1069,Themba Radebe,student-individual,GAUTENG,themba.radebe@webmail.co.za,2025-09-10
+C1070,Thabo Mahlangu,Student / Individual,KZ-N,thabo.mahlangu@webmail.co.za,24-02-2025
+C1071,Lerato Mabaso,Student / Individual,KZ-N,lerato.mabaso@webmail.co.za,21-09-2025
+C1072,Nosipho Ndlovu,student-individual,GP,nosipho.ndlovu@webmail.co.za,2026-01-16
+C1073,Lerato Baloyi,student-individual, Gauteng ,lerato.baloyi@webmail.co.za,2025-05-21
+C1074,Lerato Radebe,student-individual,Gauteng,lerato.radebe@webmail.co.za,2025-02-28
+C1075,Anele Radebe,student-individual,GP,anele.radebe@outlook.com,2025-01-16
+C1076,Nosipho Shabangu,student-individual,gauteng,nosipho.shabangu@webmail.co.za,2025-01-17
+C1077,Bongani Ndlovu,Student / Individual,GAUTENG,bongani.ndlovu@outlook.com,2025-04-26
+C1078,Refilwe Dlamini,Student / Individual,Gauteng,refilwe.dlamini@gmail.com,27-Oct-2024
+C1079,Precious Nkosi,Individual,GP,precious.nkosi@outlook.com,2025-09-26
+C1080,Tshepo Baloyi,Individual,Gauteng,tshepo.baloyi@gmail.com,2025-12-01
+C1081,Sibusiso Mahlangu,student_individual,gauteng,sibusiso.mahlangu@org.za,30-10-2025
+C1082,Refilwe Radebe,student_individual,KwaZulu-Natal,refilwe.radebe@outlook.com,2026-02-01
+C1083,Lungile Radebe,Student / Individual,kwazulu-natal,lungile.radebe@org.za,2024-11-13
+C1084,Precious Shabangu,student_individual,Gauteng,precious.shabangu@org.za,2026-03-24
+C1085,Thabo Ndlovu,Individual,KwaZulu-Natal,thabo.ndlovu@gmail.com,2024-12-22
+C1086,Precious Baloyi,Student / Individual,gauteng,precious.baloyi@gmail.com,2025-10-21
+C1087,Katlego Mahlangu,Student / Individual,Guateng,katlego.mahlangu@gmail.com,27-04-2024
+C1088,Zanele Mabaso,student-individual,Gauteng,zanele.mabaso@webmail.co.za,08-04-2024
+C1089,Lungile Mahlangu,student_individual,gauteng,lungile.mahlangu@outlook.com,2026-01-01
+C1090,Thabo Zulu,Individual,GAUTENG,thabo.zulu@org.za,2025-02-28
+C1091,Sibusiso Zulu,Student / Individual,Guateng,sibusiso.zulu@webmail.co.za,06/05/2025
+C1092,Mandla Mokoena,student-individual,GAUTENG,mandla.mokoena@org.za,2026/01/07
+C1093,Bongani Baloyi,Individual, Gauteng ,bongani.baloyi@gmail.com,2024-03-24
+C1094,Bongani Sithole,student-individual,Gauteng,bongani.sithole@outlook.com,2024-11-26
+C1095,Mandla Radebe,student_individual,Guateng,mandla.radebe@webmail.co.za,08-07-2026
+C1096,Katlego Dlamini,student-individual,KZN,katlego.dlamini@outlook.com,2026-06-22
+C1097,Tshepo Radebe,Individual,GAUTENG,tshepo.radebe@outlook.com,2026-03-31
+C1098,Nomsa Radebe,student_individual,KwaZulu-Natal,nomsa.radebe@webmail.co.za,03/12/2025
+C1099,Palesa Dlamini,student-individual,KwaZulu-Natal,palesa.dlamini@webmail.co.za,2026/01/25
+C1100,Sibusiso Mthembu,Individual,KwaZulu-Natal,sibusiso.mthembu@webmail.co.za,2026-05-19
+C1101,Katlego Shabangu,student_individual,Guateng,katlego.shabangu@webmail.co.za,2026-07-30
+C1102,Nandi Mahlangu,Individual, Gauteng ,nandi.mahlangu@org.za,12/06/2025
+C1103,Dineo Mabaso,Individual,Guateng,dineo.mabaso@org.za,2024-08-10
+C1104,Mandla Molefe,student_individual,Kwazulu Natal,mandla.molefe@org.za,2025-02-26
+C1105,Nomsa Radebe,student_individual,Gauteng,nomsa.radebe@outlook.com,2025-01-01
+C1106,Katlego Mthembu,Individual,Guateng,katlego.mthembu@gmail.com,2026-03-02
+C1107,Thabo Sithole,Individual,Gauteng,thabo.sithole@outlook.com,2026-07-18
+C1108,Nosipho Dlamini,student_individual,KZ-N,nosipho.dlamini@webmail.co.za,2025-03-25
+C1109,Lungile Nkosi,student_individual,Gauteng,lungile.nkosi@org.za,2026-03-21
+C1110,Tshepo Sithole,student-individual,GP,tshepo.sithole@webmail.co.za,2024-04-12
+C1111,Zanele Ndlovu,student-individual, Gauteng ,zanele.ndlovu@outlook.com,2024-12-18
+C1112,Mandla Zulu,student_individual,Guateng,mandla.zulu@gmail.com,04-04-2026
+C1113,Jabulani Radebe,Individual,gauteng,jabulani.radebe@outlook.com,2025-05-07
+C1114,Katlego Mokoena,student_individual,kwazulu-natal,katlego.mokoena@webmail.co.za,31-Mar-2024
+C1115,Tshepo Sithole,Individual, Gauteng ,tshepo.sithole@gmail.com,2024-03-30
+C1116,Lungile Radebe,Individual,KZ-N,lungile.radebe@gmail.com,19/12/2025
+C1117,Nandi Nkosi,Student / Individual,Gauteng,nandi.nkosi@webmail.co.za,2024-10-08
+C1118,Jabulani Mabaso,student-individual, Gauteng ,jabulani.mabaso@outlook.com,2024-06-17
+C1119,Palesa Nkosi,student_individual,KZ-N,palesa.nkosi@gmail.com,2026/03/15
+C1120,Sibusiso Ndlovu,student_individual,GP,sibusiso.ndlovu@gmail.com,24-Dec-2025
+C1121,Nandi Molefe,Student / Individual,KwaZulu-Natal,nandi.molefe@webmail.co.za,2024-07-02
+C1122,Nandi Radebe,student_individual,KwaZulu-Natal,nandi.radebe@outlook.com,2026-09-26
+C1123,Sipho Nkosi,student-individual,KwaZulu-Natal,sipho.nkosi@org.za,2024-05-29
+C1124,Precious Ndlovu,student_individual,KwaZulu-Natal,precious.ndlovu@webmail.co.za,2024-10-18
+C1125,Tshepo Zulu,student-individual, Gauteng ,tshepo.zulu@outlook.com,2025-02-03
+C1126,Dineo Shabangu,student-individual, Gauteng ,dineo.shabangu@webmail.co.za,2025-01-16
+C1127,Kagiso Baloyi,Individual,Gauteng,kagiso.baloyi@outlook.com,2026-08-04
+C1128,Nandi Zulu,student-individual,KwaZulu-Natal,nandi.zulu@org.za,2025-10-26
+C1129,Kagiso Mokoena,student-individual, Gauteng ,kagiso.mokoena@webmail.co.za,2025-10-02
+C1130,Refilwe Ndlovu,Student / Individual,Guateng,refilwe.ndlovu@outlook.com,29-06-2024
+C1131,Bongani Shabangu,student-individual,kwazulu-natal,bongani.shabangu@webmail.co.za,25/11/2024
+C1132,Katlego Radebe,student_individual,Gauteng,katlego.radebe@webmail.co.za,2025-02-03
+C1133,Katlego Baloyi,Individual,Guateng,katlego.baloyi@org.za,2024-12-26
+C1134,Anele Zulu,Individual,Gauteng,anele.zulu@outlook.com,2025-09-14
+C1135,Dineo Zulu,Individual, Gauteng ,dineo.zulu@org.za,25-Jan-2026
+C1136,Dineo Shabangu,student-individual,KwaZulu-Natal,dineo.shabangu@webmail.co.za,10/07/2026
+C1137,Refilwe Mahlangu,student_individual,kwazulu-natal,refilwe.mahlangu@org.za,2024-05-01
+C1138,Zanele Dlamini,student-individual,GAUTENG,zanele.dlamini@outlook.com,2026/02/17
+C1139,Mandla Mahlangu,student_individual, Gauteng ,mandla.mahlangu@org.za,2025-11-17
+C1140,Palesa Shabangu,Student / Individual,KwaZulu-Natal,palesa.shabangu@gmail.com,2025-02-10
+C1141,Nomsa Baloyi,student-individual,Gauteng,nomsa.baloyi@outlook.com,02-07-2024
+C1142,Tshepo Dlamini,Student / Individual,KZ-N,tshepo.dlamini@org.za,2026-05-19
+C1143,Lungile Ndlovu,Individual,Kwazulu Natal,lungile.ndlovu@gmail.com,14/03/2025
+C1144,Katlego Mthembu,Student / Individual, Gauteng ,katlego.mthembu@gmail.com,2026-04-27
+C1145,Lerato Mokoena,Individual,GAUTENG,lerato.mokoena@org.za,11/10/2024
+C1146,Kagiso Mabaso,student-individual,KZN,kagiso.mabaso@outlook.com,2026-02-21
+C1147,Sipho Mabaso,student-individual,gauteng,sipho.mabaso@webmail.co.za,17/08/2025
+C1148,Lerato Dlamini,student-individual,Gauteng,lerato.dlamini@gmail.com,2025-05-04
+C1149,Zanele Sithole,student-individual,KZ-N,zanele.sithole@org.za,23-10-2024
+C1150,Dineo Radebe,Individual,Gauteng,dineo.radebe@outlook.com,2025-02-19
+C1151,Jabulani Molefe,student-individual,gauteng,jabulani.molefe@outlook.com,2026-08-22
+C1152,Bongani Dlamini,Student / Individual,KZ-N,bongani.dlaminigmail.com,2024-07-15
+C1153,Palesa Baloyi,Student / Individual,Guateng,palesa.baloyi@org.za,2026-07-05
+C1154,Kagiso Mahlangu,Individual,gauteng,kagiso.mahlangu@org.za,11-Jul-2026
+C1155,Precious Khumalo,Student / Individual,GP,precious.khumalo@org.za,2026-06-13
+C1156,Sipho Mthembu,Individual,KZN,sipho.mthembu@outlook.com,2026-01-07
+C1157,Palesa Mabaso,Individual,GAUTENG,palesa.mabaso@outlook.com,2025/08/04
+C1158,Palesa Mahlangu,student_individual,KwaZulu Natal ,palesa.mahlangu@webmail.co.za,2025/03/04
+C1159,Sipho Sithole,student-individual,KwaZulu-Natal,sipho.sithole@outlook.com,2024-08-26
+C1160,Lungile Sithole,student-individual,KZ-N,lungile.sithole@gmail.com,2025-12-06
+C1161,Jabulani Khumalo,student-individual,Gauteng,jabulani.khumalo@webmail.co.za,2024-11-02
+C1162,Refilwe Sithole,Student / Individual,KwaZulu-Natal,refilwe.sithole@webmail.co.za,2024/07/08
+C1163,Bongani Baloyi,Student / Individual,KwaZulu Natal ,bongani.baloyi@webmail.co.za,14-Jul-2025
+C1164,Katlego Radebe,student-individual,Kwazulu Natal,katlego.radebe@outlook.com,2025-01-28
+C1165,Anele Zulu,Individual,GAUTENG,anele.zulu@webmail.co.za,14/03/2026
+C1166,Mandla Mabaso,student-individual,GP,mandla.mabaso@webmail.co.za,2024-08-04
+C1167,Mandla Baloyi,Individual,KZ-N,mandla.baloyi@gmail.com,02/01/2026
+C1168,Dineo Shabangu,student_individual,GP,dineo.shabangu@outlook.com,2026-05-18
+C1169,Zanele Mokoena,Student / Individual,GP,zanele.mokoena@outlook.com,2025-09-05
+C1170,Mandla Molefe,student_individual,GP,mandla.molefe@gmail.com,08/02/2026
+C1171,Zanele Radebe,student_individual,GAUTENG,zanele.radebe@org.za,2025-12-17
+C1172,Katlego Dlamini,Student / Individual,GAUTENG,katlego.dlamini@outlook.com,2025-08-09
+C1173,Katlego Nkosi,student_individual,GAUTENG,katlego.nkosi@org.za,2026-04-05
+C1174,Mandla Mahlangu,Student / Individual,Gauteng,mandla.mahlangu@gmail.com,2025-08-03
+C1175,Palesa Dlamini,student-individual,GAUTENG,palesa.dlamini@outlook.com,2025-02-25
+C1176,Tshepo Baloyi,Student / Individual,Gauteng,tshepo.baloyi@webmail.co.za,2025/07/29
+C1177,Sipho Zulu,student-individual,kwazulu-natal,sipho.zulu@webmail.co.za,2024-09-21
+C1178,Ayanda Khumalo,Student / Individual,KwaZulu Natal ,ayanda.khumalo@webmail.co.za,2025-07-20
+C1179,Nandi Mokoena,student-individual,GP,nandi.mokoena@org.za,09/08/2026
+C1180,Refilwe Molefe,Student / Individual,KwaZulu-Natal,refilwe.molefe@webmail.co.za,2026-02-20
+C1181,Precious Radebe,student_individual,KwaZulu-Natal,precious.radebe@org.za,24-09-2025
+C1182,Sipho Khumalo,student_individual,KwaZulu-Natal,sipho.khumalo@gmail.com,2024-06-27
+C1183,Nandi Mthembu,Student / Individual,KwaZulu Natal ,nandi.mthembu@webmail.co.za,2026-02-03
+C1184,Lerato Mokoena,student-individual,gauteng,lerato.mokoena@webmail.co.za,2025/05/18
+C1185,Refilwe Dlamini,Individual,Guateng,refilwe.dlamini@outlook.com,27/07/2024
+C1186,Precious Mthembu,student_individual,gauteng,precious.mthembu@org.za,10-Mar-2024
+C1187,Lungile Molefe,Student / Individual,KwaZulu Natal ,lungile.molefe@outlook.com,2026/07/09
+C1188,Palesa Mokoena,Student / Individual,Gauteng,palesa.mokoena@webmail.co.za,26/07/2024
+C1189,Nandi Molefe,student-individual, Gauteng ,nandi.molefe@gmail.com,09/12/2025
+C1190,Dineo Sithole,Student / Individual,GAUTENG,dineo.sithole@gmail.com,2024-11-16
+C1191,Themba Molefe,Individual,GP,themba.molefe@gmail.com,2026-06-24
+C1192,Bongani Ndlovu,student-individual,GP,bongani.ndlovu@gmail.com,26/10/2025
+C1193,Sipho Sithole,Individual,kwazulu-natal,sipho.sithole@gmail.com,2025-09-29
+C1194,Sibusiso Baloyi,Student / Individual,KZN,sibusiso.baloyi@org.za,2025-10-10
+C1195,Jabulani Molefe,student_individual,Gauteng,jabulani.molefe@outlook.com,04/08/2024
+C1196,Mandla Dlamini,Individual,Gauteng,mandla.dlamini@webmail.co.za,2024-06-03
+C1197,Katlego Shabangu,student_individual,GP,katlego.shabangu@gmail.com,2024-04-17
+C1198,Jabulani Sithole,Student / Individual,Guateng,jabulani.sithole@outlook.com,2026/07/26
+C1199,Mandla Ndlovu,student-individual,kwazulu-natal,mandla.ndlovu@outlook.com,2024-11-03
+C1200,Themba Mthembu,Student / Individual,Gauteng,themba.mthembu@outlook.com,2024/10/31
+C1201,Refilwe Dlamini,Student / Individual,GP,refilwe.dlamini@webmail.co.za,2025/10/31
+C1202,Themba Khumalo,Individual,KwaZulu Natal ,themba.khumalo@org.za,2025-10-24
+C1203,Nosipho Zulu,student-individual,GP,nosipho.zulu@org.za,17-Mar-2024
+C1204,Kagiso Zulu,Student / Individual,KZN,kagiso.zulu@org.za,2025-08-25
+C1205,Mandla Ndlovu,Student / Individual,GP,mandla.ndlovu@outlook.com,2025-08-16
+C1206,Bongani Baloyi,Individual,gauteng,bongani.baloyi@gmail.com,2026-03-23
+C1207,Nandi Mabaso,student_individual,KwaZulu Natal ,nandi.mabaso@gmail.com,2024-08-18
+C1208,Nosipho Mahlangu,student-individual,KwaZulu-Natal,nosipho.mahlangu@gmail.com,22-Oct-2025
+C1209,Katlego Mokoena,student-individual,GP,katlego.mokoena@gmail.com,2026-06-06
+C1210,Lerato Baloyi,Individual,KwaZulu-Natal,lerato.baloyi@gmail.com,2025-04-15
+C1211,Ayanda Khumalo,student_individual, Gauteng ,ayanda.khumalo@webmail.co.za,09/04/2026
+C1212,Lungile Ndlovu,student-individual,KwaZulu-Natal,lungile.ndlovu@outlook.com,26-05-2024
+C1213,Zanele Dlamini,Individual,Guateng,zanele.dlamini@gmail.com,11-07-2026
+C1214,Themba Sithole,Student / Individual,KZ-N,themba.sithole@org.za,28/02/2025
+C1215,Lungile Radebe,Student / Individual,KwaZulu-Natal,lungile.radebe@webmail.co.za,10/09/2026
+C1216,Anele Radebe,student-individual,Kwazulu Natal,anele.radebe@outlook.com,2024-04-18
+C1217,Sipho Mokoena,student_individual,KwaZulu-Natal,sipho.mokoena@webmail.co.za,2024/12/11
+C1218,Thabo Ndlovu,student-individual,Guateng,thabo.ndlovu@org.za,14/04/2024
+C1219,Bongani Nkosi,student_individual,KwaZulu Natal ,bongani.nkosi@webmail.co.za,16/03/2026
+C1220,Katlego Radebe,Individual,gauteng,katlego.radebe@webmail.co.za,05-09-2025
+C1221,Palesa Shabangu,student-individual,GAUTENG,palesa.shabangu@webmail.co.za,24/02/2025
+C1222,Katlego Zulu,student_individual,Gauteng,katlego.zulu@gmail.com,2024-11-04
+C1223,Thabo Zulu,Student / Individual,Gauteng,thabo.zulu@org.za,31/05/2024
+C1224,Dineo Mabaso,Student / Individual,Gauteng,dineo.mabaso@webmail.co.za,2024-10-29
+C1225,Katlego Khumalo,student-individual,Gauteng,katlego.khumalo@org.za,9-Feb-2025
+C1226,Bongani Radebe,Student / Individual,kwazulu-natal,bongani.radebe@gmail.com,23-Jun-2025
+C1227,Thabo Mahlangu,Individual,Gauteng,thabo.mahlangu@webmail.co.za,2026-04-10
+C1228,Nosipho Shabangu,Student / Individual,Gauteng,nosipho.shabangu@org.za,2024-11-05
+C1229,Mandla Radebe,student-individual,KZN,mandla.radebe@org.za,27/08/2024
+C1230,Katlego Nkosi,student_individual,Gauteng,katlego.nkosi@org.za,2026-06-12
+C1231,Sipho Mthembu,student_individual,Gauteng,sipho.mthembu@outlook.com,2025-05-03
+C1232,Lungile Mahlangu,Individual,Gauteng,lungile.mahlangu@gmail.com,28-Jan-2026
+C1233,Anele Ndlovu,Individual,Gauteng,anele.ndlovu@webmail.co.za,2025-03-22
+C1234,Precious Mabaso,Student / Individual,KZN,precious.mabaso@webmail.co.za,2026-01-26
+C1235,Precious Mthembu,Student / Individual, Gauteng ,precious.mthembu@outlook.com,2024-03-30
+C1236,Zanele Mthembu,Individual,GAUTENG,zanele.mthembu@webmail.co.za,08/06/2024
+C1237,Dineo Molefe,Individual,KZ-N,dineo.molefe@org.za,2024/08/10
+C1238,Lerato Nkosi,Individual,Guateng,lerato.nkosi@outlook.com,2025-11-18
+C1239,Mandla Zulu,Individual,KZ-N,mandla.zulu@org.za,2024-03-21
+C1240,Jabulani Ndlovu,student-individual,KZ-N,jabulani.ndlovu@gmail.com,2025-03-26
+C1241,Themba Mabaso,Student / Individual,gauteng,themba.mabaso@outlook.com,2024/10/19
+C1242,Themba Baloyi,student_individual,Gauteng,themba.baloyi@outlook.com,2025/03/30
+C1243,Themba Baloyi,student_individual,gauteng,themba.baloyi@outlook.com,29-Jun-2026
+C1244,Bongani Molefe,Individual,KwaZulu Natal ,bongani.molefe@org.za,25-Apr-2025
+C1245,Precious Shabangu,Student / Individual,gauteng,precious.shabangu@gmail.com,2024-08-20
+C1246,Jabulani Sithole,student-individual,Gauteng,jabulani.sithole@outlook.com,2024/10/05
+C1247,Sibusiso Khumalo,student_individual,KZ-N,sibusiso.khumalo@outlook.com,2026-01-10
+C1248,Zanele Baloyi,student_individual,gauteng,zanele.baloyi@webmail.co.za,2025-03-30
+C1249,Jabulani Mahlangu,Student / Individual,kwazulu-natal,jabulani.mahlangu@webmail.co.za,2025-04-09
+C1250,Jabulani Sithole,student_individual,Gauteng,jabulani.sithole@org.za,07-09-2025
+C1251,Bongani Mahlangu,student_individual,kwazulu-natal,bongani.mahlangu@webmail.co.za,2025-06-07
+C1252,Zanele Sithole,student-individual,GAUTENG,zanele.sithole@webmail.co.za,23/03/2026
+C1253,Precious Mokoena,Student / Individual,Kwazulu Natal,precious.mokoena@webmail.co.za,16/01/2026
+C1254,Themba Zulu,student-individual,KZ-N,themba.zulugmail.com,2026-01-27
+C1255,Jabulani Ndlovu,student_individual,KwaZulu Natal ,jabulani.ndlovu@outlook.com,2026/05/28
+C1256,Katlego Ndlovu,student-individual,KwaZulu-Natal,katlego.ndlovu@outlook.com,18-10-2024
+C1257,Dineo Shabangu,Individual,KwaZulu-Natal,dineo.shabangu@outlook.com,2025-08-01
+C1258,Nandi Baloyi,student-individual,Gauteng,nandi.baloyi@gmail.com,12/10/2024
+C1259,Refilwe Sithole,student_individual, Gauteng ,refilwe.sithole@outlook.com,2025-11-28
+C1260,Ayanda Sithole,Individual,Gauteng,ayanda.sithole@gmail.com,2025/02/28
+C1261,Lerato Khumalo,Student / Individual,Guateng,lerato.khumalo@org.za,2025-07-16
+C1262,Palesa Shabangu,Student / Individual,Gauteng,palesa.shabangu@webmail.co.za,8-Aug-2025
+C1263,Nandi Dlamini,Individual, Gauteng ,nandi.dlamini@gmail.com,12-Jun-2024
+C1264,Kagiso Zulu,Individual,GAUTENG,kagiso.zulu@outlook.com,2025-11-06
+C1265,Anele Sithole,Student / Individual,KwaZulu-Natal,anele.sithole@gmail.com,02-12-2025
+C1266,Refilwe Khumalo,student-individual,GP,refilwe.khumalo@gmail.com,2026-09-06
+C1267,Lerato Nkosi,student-individual,KwaZulu-Natal,lerato.nkosi@webmail.co.za,2026-01-04
+C1268,Themba Radebe,Individual,Guateng,themba.radebe@gmail.com,20/12/2025
+C1269,Kagiso Shabangu,Individual,KZN,kagiso.shabangu@org.za,2026-07-29
+C1270,Tshepo Mabaso,Individual,Guateng,tshepo.mabaso@outlook.com,2024-05-28
+C1271,Ayanda Mokoena,student-individual,Guateng,ayanda.mokoena@gmail.com,2026-07-24
+C1272,Katlego Baloyi,student_individual,kwazulu-natal,katlego.baloyi@webmail.co.za,2026-04-11
+C1273,Sipho Dlamini,Individual,kwazulu-natal,sipho.dlamini@gmail.com,2025-05-08
+C1274,Themba Molefe,student_individual,gauteng,themba.molefe@outlook.com,30-06-2025
+C1275,Lerato Dlamini,student-individual, Gauteng ,lerato.dlamini@gmail.com,13-05-2025
+C1276,Bongani Mthembu,student-individual,gauteng,bongani.mthembu@org.za,2024-11-10
+C1277,Lerato Mahlangu,student_individual,KZ-N,lerato.mahlangu@webmail.co.za,2024/03/12
+C1278,Jabulani Mabaso,student-individual,KZN,jabulani.mabaso@org.za,2024-11-20
+C1279,Lerato Mthembu,Student / Individual,GP,lerato.mthembu@gmail.com,2026-04-10
+C1280,Refilwe Radebe,Student / Individual, Gauteng ,refilwe.radebe@outlook.com,2026-04-26
+C1281,Tshepo Zulu,student-individual,KZ-N,tshepo.zulu@outlook.com,2026-08-05
+C1282,Ayanda Mthembu,student-individual,KZ-N,ayanda.mthembu@webmail.co.za,2025-08-19
+C1283,Lungile Zulu,Individual,Gauteng,lungile.zulu@outlook.com,20/09/2025
+C1284,Lungile Molefe,student-individual,Gauteng,lungile.molefe@outlook.com,2026-03-27
+C1285,Kagiso Mthembu,student-individual,kwazulu-natal,kagiso.mthembu@org.za,16-03-2026
+C1286,Zanele Mahlangu,student_individual,Kwazulu Natal,zanele.mahlanguoutlook.com,2025-01-11
+C1287,Precious Nkosi,Individual,KZN,precious.nkosi@gmail.com,08/11/2024
+C1288,Kagiso Mabaso,student_individual,GP,kagiso.mabaso@outlook.com,2026-02-12
+C1289,Anele Nkosi,Student / Individual,KZN,anele.nkosi@org.za,2025-04-20
+C1290,Jabulani Molefe,Individual,Gauteng,jabulani.molefe@gmail.com,21/01/2026
+C1291,Nandi Shabangu,student_individual,KwaZulu Natal ,nandi.shabangu@org.za,2025-05-15
+C1235A,Precious Mthembu,student-individual,GP,precious.mthembu@outlook.com,2024-03-30
+C1049A,Ethekwini  Tutors,SME,Gauteng,ethekwini.tutors@webmail.co.za,2026-01-14
+C1221A,Palesa Shabangu,Student / Individual,Gauteng,palesa.shabangu@webmail.co.za,24/02/2025
+C1232A,Lungile Mahlangu,student_individual,Gauteng,lungile.mahlangu@gmail.com,2026-01-28
+C1027A,Tomorrow Trust SA,ngo-community, Gauteng ,tomorrow.trust.sa@org.za,26/01/2025
+C1095A,Mandla  Radebe,student-individual,Gauteng,mandla.radebe@webmail.co.za,2026-07-08
+C1044A,Durban Tax Helpdesk,micro-business,GAUTENG,durban.tax.helpdesk@outlook.com,2024-04-15
+C1251A,Bongani Mahlangu,Individual,KZ-N,bongani.mahlangu@webmail.co.za,07/06/2025
+C1222A,Katlego Zulu ,student-individual,Gauteng,katlego.zulu@gmail.com,2024-11-04
+C1202A,THEMBA KHUMALO,student_individual,KwaZulu Natal ,themba.khumalo@org.za,2025-10-24
+C1133A,Katlego  Baloyi,student-individual,gauteng,katlego.baloyi@org.za,2024-12-26
+C1163A,Bongani Baloyi,Individual,KZN,bongani.baloyi@webmail.co.za,2025-07-14
+C1035A,Vodalink  SA,corporate_csi, Gauteng ,vodalink.sa@org.za,2024-06-09
+C1118A,Jabulani Mabaso,Student / Individual,GP,jabulani.mabaso@outlook.com,17/06/2024
+C1277A,LERATO MAHLANGU,student-individual,KwaZulu-Natal,lerato.mahlangu@webmail.co.za,2024-03-12
+C1070A,Thabo Mahlangu ,Student / Individual,Kwazulu Natal,thabo.mahlangu@webmail.co.za,2025-02-24
+C1029A,INANDA YOUTH COLLECTIVE,ngo_community, Gauteng ,inanda.youth.collective@outlook.com,30-04-2025
+C1156A,Sipho Mthembu ,Student / Individual,KwaZulu-Natal,sipho.mthembu@outlook.com,2026/01/07
+C1188A,Palesa  Mokoena,student_individual,gauteng,palesa.mokoena@webmail.co.za,26-07-2024
+C1223A,THABO ZULU,Individual,GP,thabo.zulu@org.za,31-May-2024
+C1104A,Mandla Molefe ,student-individual,Kwazulu Natal,mandla.molefe@org.za,2025-02-26
+C1064A,SIBUSISO NDLOVU,Individual,GAUTENG,sibusiso.ndlovu@outlook.com,2024-08-26
+C1191A,Themba Molefe ,student_individual, Gauteng ,themba.molefe@gmail.com,2026-06-24
+C1183A,Nandi Mthembu,student_individual,KwaZulu Natal ,nandi.mthembu@webmail.co.za,2026/02/03
+C1196A,Mandla Dlamini,student_individual,GAUTENG,mandla.dlamini@webmail.co.za,2024-06-03
+C1229A,Mandla Radebe,student_individual,KZN,mandla.radebe@org.za,27/08/2024

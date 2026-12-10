@@ -1,0 +1,847 @@
+order_number,order_date,customer_id,customer_name,segment,province,hub,sales_channel,order_total_zar,order_status
+SO-50207,2024-12-18,C1033,Sasol CSI Office,corporate-csi,GAUTENG,Gauteng Hub,direct,58752.00,fulfilled
+SO-50513,2025-12-25,C1044,Durban Tax Helpdesk,micro-business,GAUTENG,Gauteng Hub,partner_referral,22200.00,fulfilled
+SO-50758,2026/10/22,C1225,Katlego Khumalo,Individual,GP,Gauteng Hub,direct,1480.00,fulfilled
+SO-50704,2026-08-11,C1044,Durban Tax Helpdesk,SME,gauteng,Gauteng Hub,walk_in,14400.00 ZAR,fulfilled
+SO-50235,2025/01/21,C1019,Reach For A Dream Trust,ngo-community,Gauteng,Gauteng Hub,direct,256698.00,fulfilled
+SO-50016,2024/03/31,C1006,Rosebank Girls High,Schools,GAUTENG,Gauteng Hub,walk_in,125052.00,fulfilled
+SO-50335,08/05/2025,C1047,Pixel Studio Soweto,Micro Business,KZN,KZN Hub,direct,14400.00,fulfilled
+SO-50647,2026/05/10,C1018,Midrand Learning Centre,School Education,KwaZulu-Natal,KZN Hub,partner_referral,229140.00,fulfilled
+SO-50147,2024-10-18,C1042,Nandi Hair & Beauty,SME,Gauteng,Gauteng Hub,direct,9300.00,fulfilled
+SO-50648,13/05/2026,C1014,Ladysmith High School,school-education,gauteng,Gauteng Hub,direct,214644.00,fulfilled
+SO-50389,2025-07-16,C1015,Alexandra Technical High,School Education,gauteng,Gauteng Hub,direct,62098.81,fulfilled
+SO-50237,2025-01-08,C1010,Chatsworth Secondary,school-education,KwaZulu Natal ,KZN Hub,partner_referral,19500.00,fulfilled
+SO-50252,12-Feb-2025,C1266,Refilwe Khumalo,Student / Individual,Guateng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50645,2026-05-01,C1047,Pixel Studio Soweto,Micro Business,Kwazulu Natal,KZN Hub,walk_in,22200.00,fulfilled
+SO-50577,2026/03/13,C1051,Thuli's Bookkeeping,micro-business,gauteng,Gauteng Hub,direct,"4,440.00",fulfilled
+SO-50286,14/03/2025,C1039,Tiger Brands CSI,CSI,Kwazulu Natal,KZN Hub,walk_in,131116.00,fulfilled
+SO-50457,2025-10-14,C1048,Mamelodi Print Shop,micro-business,gauteng,Gauteng Hub,walk_in,11700.00,fulfilled
+SO-50553,2026-01-27,C1031,Nedcom Holdings,CSI,Kwazulu Natal,KZN Hub,direct,85944.62,fulfilled
+SO-50293,2025/04/08,C1088,Zanele Mabaso,Student / Individual,gauteng,Gauteng Hub,direct,R 3 900.00,fulfilled
+SO-50208,14/12/2024,C1015,Alexandra Technical High,School Education,Gauteng,Gauteng Hub,direct,R 120 768.00,fulfilled
+SO-50424,2025/09/23,C1063,Sibusiso Ndlovu,student_individual,gauteng,Gauteng Hub,direct,2150.00,fulfilled
+SO-50098,2024-07-17,C1028,Zenzele Community Centre,ngo_community,KZN,KZN Hub,direct,57397.06,fulfilled
+SO-50799,2026-11-08,C1047,Pixel Studio Soweto,micro-business,kwazulu-natal,KZN Hub,walk_in,"4,300.00",fulfilled
+SO-50042,2024-05-15,C1047,Pixel Studio Soweto,Micro Business,KwaZulu-Natal,KZN Hub,partner_referral,15600.00,fulfilled
+SO-50302,2025-04-06,C1151,Jabulani Molefe,Student / Individual,Gauteng,Gauteng Hub,direct,7800.00 ZAR,fulfilled
+SO-50169,2024-11-22,C1200,Themba Mthembu,student_individual,GP,Gauteng Hub,partner_referral,7800.00,fulfilled
+SO-50295,19-Apr-2025,C1078,Refilwe Dlamini,student_individual,GAUTENG,Gauteng Hub,direct,6200.00,fulfilled
+SO-50721,2026-08-17,C1037,Alexander Forbes CSI,CSI,Gauteng,Gauteng Hub,direct,R 109 587.68,fulfilled
+SO-50615,2026-04-10,C1017,KwaMashu Secondary,Schools,GAUTENG,Gauteng Hub,direct,229032.00,fulfilled
+SO-50768,13/10/2026,C1259,Refilwe Sithole,student_individual,Gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50301,2025-04-06,C1049,Ethekwini Tutors,Micro Business,GP,Gauteng Hub,walk_in,14400.00 ZAR,fulfilled
+SO-50352,29-06-2025,C1208,Nosipho Mahlangu,Student / Individual,kwazulu-natal,KZN Hub,walk_in,"R2,150.00",fulfilled
+SO-50347,2025/06/23,C1048,Mamelodi Print Shop,Micro Business, Gauteng ,Gauteng Hub,direct,3900.00 ZAR,fulfilled
+SO-50177,2024-11-01,C1047,Pixel Studio Soweto,micro-business,KZ-N,KZN Hub,direct,16350.00,returned
+SO-50154,2024-10-10,C1120,Sibusiso Ndlovu,student-individual,Gauteng,Gauteng Hub,walk_in,3600.00,fulfilled
+SO-50757,2026-10-11,C1047,Pixel Studio Soweto,micro-business,KZN,KZN Hub,partner_referral,5450.00,fulfilled
+SO-50492,27/11/2025,C1257,Dineo Shabangu,Student / Individual,Kwazulu Natal,KZN Hub,direct,"7,800.00",fulfilled
+SO-50337,2025-05-23,C1040,Sipho's Internet Cafe,micro-business,Guateng,Gauteng Hub,direct,R 5 920.00,fulfilled
+SO-50343,2025-05-10,C1036,Bidvest Facilities,corporate_csi,KZN,KZN Hub,direct,38891.17,fulfilled
+SO-50774,28-10-2026,C1215,Lungile Radebe,Student / Individual,KZ-N,KZN Hub,walk_in,3900.00,fulfilled
+SO-50023,2024-04-19,C1225,Katlego Khumalo,Student / Individual, Gauteng ,Gauteng Hub,direct,10900.00,fulfilled
+SO-50535,07/01/2026,C1281,TSHEPO ZULU,student-individual,KZ-N,KZN Hub,direct,14800.00,fulfilled
+SO-50434,2025-09-06,C1043,Bongani Spaza Connect,Micro Business,Gauteng,Gauteng Hub,direct,20800.00,returned
+SO-50762,2026-10-11,C1207,Nandi Mabaso,student-individual,KZN,KZN Hub,partner_referral,1480.00,fulfilled
+SO-50151,2024/10/20,C1044,Durban Tax Helpdesk,SME,GAUTENG,Gauteng Hub,walk_in,10400.00 ZAR,fulfilled
+SO-50661,22-Jun-2026,C1158,Palesa Mahlangu,student-individual,Kwazulu Natal,KZN Hub,direct,5200.00,fulfilled
+SO-50469,2025/10/02,C1012,Tembisa West Primary,school_education ,Gauteng,Gauteng Hub,walk_in,63648.00,fulfilled
+SO-50291,2025-04-24,C1085,Thabo Ndlovu,Student / Individual,KwaZulu Natal ,KZN Hub,direct,5450.00,fulfilled
+SO-50256,2025/02/12,C1187,Lungile Molefe,student_individual,KwaZulu Natal ,KZN Hub,direct,"R3,600.00",fulfilled
+SO-50368,2025/06/10,C1005,Mandela Park Primary,school_education,gauteng,Gauteng Hub,direct,R 41 472.00,fulfilled
+SO-50222,2025-01-20,C1059,Kagiso Radebe,student-individual,kwazulu-natal,KZN Hub,walk_in,"R4,300.00",fulfilled
+SO-50551,2026/01/10,C1038,Discovery Foundation,CSI,KZ-N,KZN Hub,direct,75141.69,fulfilled
+SO-50198,02/12/2024,C1103,Dineo Mabaso,Individual,Gauteng,Gauteng Hub,walk_in,10400.00,fulfilled
+SO-50417,2025/09/28,C1148,Lerato Dlamini,Individual,GAUTENG,Gauteng Hub,direct,2150.00,fulfilled
+SO-50257,2025-02-20,C1100,Sibusiso Mthembu,student-individual,KZN,KZN Hub,direct,"R3,600.00",fulfilled
+SO-50356,2025-06-27,C1095,Mandla Radebe,Individual,Gauteng,Gauteng Hub,direct,5200.00,fulfilled
+SO-50315,2025-04-09,C1027,Tomorrow Trust SA,NGO / Community,gauteng,Gauteng Hub,direct,41533.09,fulfilled
+SO-50605,2026-04-10,C1041,QuickPrint Braamfontein,micro-business,gauteng,Gauteng Hub,partner_referral,7400.00,fulfilled
+SO-50639,07-05-2026,C1114,Katlego Mokoena,student-individual,KZN,KZN Hub,direct,"2,960.00",fulfilled
+SO-50581,2026-03-15,C1049,Ethekwini Tutors,Micro Business,GAUTENG,Gauteng Hub,direct,R 15 600.00,fulfilled
+SO-50216,2025-01-13,C1272,Katlego Baloyi,student-individual,KZN,KZN Hub,walk_in,7800.00,fulfilled
+SO-50431,15/09/2025,C1138,Zanele Dlamini,student-individual,Gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50514,23-Dec-2025,C1281,Tshepo Zulu,student-individual,KwaZulu-Natal,KZN Hub,direct,"3,900.00",fulfilled
+SO-50229,8-Jan-2025,,Refilwe Mahlangu,student-individual,KwaZulu-Natal,KZN Hub,direct,4300.00,fulfilled
+SO-50045,10-May-2024,C1053,Sibusiso Nkosi,Individual, Gauteng ,Gauteng Hub,partner_referral,14800.00 ZAR,fulfilled
+SO-50379,2025-07-09,C1085,Thabo Ndlovu,Student / Individual,KwaZulu Natal ,KZN Hub,partner_referral,3600.00,fulfilled
+SO-50097,10-07-2024,C1016,Lenasia Muslim School,Schools,KZ-N,KZN Hub,direct,33063.75,fulfilled
+SO-50312,2025/04/15,C1009,Pinetown Boys High,School Education, Gauteng ,Gauteng Hub,walk_in,161173.80,fulfilled
+SO-50190,2024-11-23,C1016,Lenasia Muslim School,school_education,KwaZulu Natal ,KZN Hub,partner_referral,203848.80,fulfilled
+SO-50510,17/12/2025,C1132,Katlego Radebe,Student / Individual,Guateng,Gauteng Hub,direct,"R10,400.00",fulfilled
+SO-50486,2-Nov-2025,C1217,Sipho Mokoena,student-individual,KZ-N,KZN Hub,direct,5450.00,fulfilled
+SO-50589,2026-03-28,C1022,Ubuntu Learning Network,NGO / Community,KwaZulu-Natal,KZN Hub,direct,152864.00,fulfilled
+SO-50399,2025-08-01,C1290,Jabulani Molefe,Student / Individual,gauteng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50432,04/09/2025,C1238,Lerato Nkosi,student-individual,Gauteng,Gauteng Hub,partner_referral,"3,600.00",fulfilled
+SO-50788,2026-10-02,C1011,Soweto Science Academy,Schools,KZ-N,KZN Hub,partner_referral,"R69,068.00",fulfilled
+SO-50378,2025-07-29,C1266,Refilwe Khumalo,student_individual,Gauteng,Gauteng Hub,partner_referral,5450.00,fulfilled
+SO-50146,12/10/2024,C1112,Mandla Zulu,Student / Individual,Gauteng,Gauteng Hub,direct,5200.00,fulfilled
+SO-50495,2025-11-04,C1051,Thuli's Bookkeeping,SME,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50821,2026-11-23,C1165,Anele Zulu,Student / Individual,GP,Gauteng Hub,direct,"R2,960.00",fulfilled
+SO-50024,07-04-2024,C1144,Katlego Mthembu,Student / Individual,Guateng,Gauteng Hub,walk_in,R 2 960.00,fulfilled
+SO-50028,2024-04-02,C1041,QuickPrint Braamfontein,SME,Guateng,Gauteng Hub,direct,16350.00,fulfilled
+SO-50465,2025-10-11,C1036,Bidvest Facilities,Corporate CSI,kwazulu-natal,KZN Hub,partner_referral,60288.00,fulfilled
+SO-50498,2025-11-14,C1017,KWAMASHU SECONDARY,school-education,Gauteng,Gauteng Hub,walk_in,21800.00,fulfilled
+SO-50067,2024-06-14,C1040,Sipho's Internet Cafe,Micro Business,Gauteng,Gauteng Hub,partner_referral,R 8 600.00,fulfilled
+SO-50276,2025/03/11,C1146,Kagiso Mabaso,Student / Individual,KwaZulu-Natal,KZN Hub,direct,2960.00,fulfilled
+SO-50406,2025-08-16,C1046,Zola Auto Spares,micro_business,Guateng,Gauteng Hub,partner_referral,R 14 800.00,fulfilled
+SO-50439,2025-09-24,C1031,Nedcom Holdings,corporate-csi,Kwazulu Natal,KZN Hub,direct,59157.16,fulfilled
+SO-50304,2025-04-29,C1050,Blue Sky Logistics CC,Micro Business,KwaZulu-Natal,KZN Hub,direct,14800.00,fulfilled
+SO-50522,05/12/2025,C1039,Tiger Brands CSI,CSI,KwaZulu-Natal,KZN Hub,walk_in,113664.00,fulfilled
+SO-50815,2026/11/08,C1212,Lungile Ndlovu,student-individual,KwaZulu Natal ,KZN Hub,partner_referral,"R3,600.00",fulfilled
+SO-50233,24-Jan-2025,C1010,Chatsworth Secondary,Schools,KwaZulu-Natal,KZN Hub,walk_in,90184.80,fulfilled
+SO-50153,2024-10-11,C1045,Mbali Catering Services,Micro Business,kwazulu-natal,KZN Hub,direct,6450.00,fulfilled
+SO-50035,2024-04-29,C1037,Alexander Forbes CSI,CSI,Gauteng,Gauteng Hub,walk_in,71540.00,fulfilled
+SO-50001,2024/03/13,C1197,Katlego Shabangu,Individual,Gauteng,Gauteng Hub,partner_referral,3600.00,fulfilled
+SO-50737,2026-09-23,,Mamelodi Print Shop,SME,Guateng,Gauteng Hub,walk_in,11700.00,fulfilled
+SO-50124,2024-09-22,C1092,Mandla Mokoena,student-individual,Gauteng,Gauteng Hub,partner_referral,7200.00,fulfilled
+SO-50320,20-May-2025,C1118,Jabulani Mabaso,student_individual,GAUTENG,Gauteng Hub,walk_in,2960.00,fulfilled
+SO-50448,2025-10-10,C1117,Nandi Nkosi,student-individual,Guateng,Gauteng Hub,walk_in,1480.00,fulfilled
+SO-50048,2024-05-16,C1047,Pixel Studio Soweto,micro_business,KwaZulu-Natal,KZN Hub,walk_in,15600.00,fulfilled
+SO-50584,2026-03-05,C1043,Bongani Spaza Connect,SME,gauteng,Gauteng Hub,walk_in,10900.00,fulfilled
+SO-50253,28/02/2025,C1158,Palesa Mahlangu,Individual,kwazulu-natal,KZN Hub,direct,5200.00,fulfilled
+SO-50022,2024-04-27,C1185,Refilwe Dlamini,student_individual, Gauteng ,Gauteng Hub,walk_in,"6,200.00",fulfilled
+SO-50212,19-Jan-2025,C1270,Tshepo Mabaso,student-individual,Gauteng,Gauteng Hub,direct,14800.00,fulfilled
+SO-50349,2025-06-05,C1044,Durban Tax Helpdesk,Micro Business,Gauteng,Gauteng Hub,walk_in,14400.00,fulfilled
+SO-50817,2026-11-09,C1127,Kagiso Baloyi,Student / Individual,Gauteng,Gauteng Hub,direct,3600.00,fulfilled
+SO-50470,1-Oct-2025,C1009,Pinetown Boys High,school_education,Gauteng,Gauteng Hub,direct,155328.00,fulfilled
+SO-50506,2025-12-27,C1112,Mandla Zulu,student_individual,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50738,2026/09/02,C1242,Themba Baloyi,Student / Individual,GP,Gauteng Hub,direct,4300.00,fulfilled
+SO-50109,06/08/2024,C1266,Refilwe Khumalo,Student / Individual,Guateng,Gauteng Hub,walk_in,"3,900.00",fulfilled
+SO-50406,2025-08-16,C1046,Zola Auto Spares,micro_business,Guateng,Gauteng Hub,partner_referral,R 14 800.00,fulfilled
+SO-50698,2026-08-09,C1076,Nosipho Shabangu,Individual,Gauteng,Gauteng Hub,direct,10400.00 ZAR,fulfilled
+SO-50038,2024-04-03,C1019,Reach For A Dream Trust,NGO,GAUTENG,Gauteng Hub,direct,R 135 408.00,fulfilled
+SO-50145,2024-10-03,C1279,Lerato Mthembu,student_individual,GP,Gauteng Hub,walk_in,7800.00,cancelled
+SO-50308,09/04/2025,C1010,Chatsworth Secondary,school_education,Kwazulu Natal,KZN Hub,direct,81654.00 ZAR,fulfilled
+SO-50187,2024-11-12,C1028,Zenzele Community Centre,ngo_community,Kwazulu Natal,KZN Hub,direct,148128.00,fulfilled
+SO-50328,2025/05/29,C1043,Bongani Spaza Connect,SME,Gauteng,Gauteng Hub,partner_referral,"R2,960.00",fulfilled
+SO-50116,20-Aug-2024,C1015,Alexandra Technical High,school-education,GAUTENG,Gauteng Hub,partner_referral,"15,628.80",fulfilled
+SO-50391,2025-08-20,C1148,Lerato Dlamini,student_individual,Guateng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50684,2026/07/26,C1140,Palesa Shabangu,student-individual,Kwazulu Natal,KZN Hub,partner_referral,7200.00 ZAR,fulfilled
+SO-50621,2026-04-06,,Alexander Forbes CSI,CSI,Gauteng,Gauteng Hub,direct,57496.73,fulfilled
+SO-50814,2026-11-15,C1040,Sipho's Internet Cafe,micro_business,gauteng,Gauteng Hub,partner_referral,5920.00,fulfilled
+SO-50126,2024-09-16,,QuickPrint Braamfontein,SME,GP,Gauteng Hub,direct,16350.00,fulfilled
+SO-50050,16/05/2024,C1084,Precious Shabangu,student_individual,Gauteng,Gauteng Hub,walk_in,7800.00,fulfilled
+SO-50021,2024-04-01,C1048,Mamelodi Print Shop,SME,Gauteng,Gauteng Hub,direct,15600.00 ZAR,fulfilled
+SO-50441,2025-10-23,C1145,Lerato Mokoena,Individual,gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50059,2024/06/19,C1185,Refilwe Dlamini,Individual,Gauteng,Gauteng Hub,direct,5450.00,fulfilled
+SO-50548,2026-01-21,C1007,Vukuzakhe Secondary,school_education,Gauteng,Gauteng Hub,partner_referral,105716.00,fulfilled
+SO-50658,2026-06-28,C1049,Ethekwini Tutors,micro-business,gauteng,Gauteng Hub,partner_referral,R 16 350.00,fulfilled
+SO-50471,2025-10-25,C1037,Alexander Forbes CSI,CSI,GP,Gauteng Hub,direct,109796.04,fulfilled
+SO-50719,2026-08-03,C1004,St Augustine College,school_education,kwazulu-natal,KZN Hub,walk_in,293184.00,fulfilled
+SO-50604,2026-04-30,C1049,Ethekwini Tutors,SME,Gauteng,Gauteng Hub,walk_in,3600.00,fulfilled
+SO-50629,2026-05-05,C1041,QuickPrint Braamfontein,micro-business,Gauteng,Gauteng Hub,partner_referral,"R14,400.00",fulfilled
+SO-50726,2026-09-02,C1048,Mamelodi Print Shop,SME,GAUTENG,Gauteng Hub,walk_in,5200.00,fulfilled
+SO-50376,2025-07-25,C1040,Sipho's Internet Cafe,micro_business,Gauteng,Gauteng Hub,walk_in,8600.00,fulfilled
+SO-50397,1-Aug-2025,C1116,Lungile Radebe,Individual,KwaZulu Natal ,KZN Hub,direct,10900.00,fulfilled
+SO-50816,18-Nov-2026,C1043,Bongani Spaza Connect,SME,Gauteng,Gauteng Hub,partner_referral,"4,440.00",fulfilled
+SO-50657,2026-06-23,C1088,Zanele Mabaso,Student / Individual,gauteng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50055,2024-05-13,C1033,Sasol CSI Office,corporate-csi,GP,Gauteng Hub,walk_in,64848.00,fulfilled
+SO-50107,2024/08/30,C1142,Tshepo Dlamini,Individual,KwaZulu-Natal,KZN Hub,direct,10900.00,fulfilled
+SO-50365,2025-06-07,C1019,Reach For A Dream Trust,NGO / Community, Gauteng ,Gauteng Hub,direct,66960.00,fulfilled
+SO-50518,15-Dec-2025,C1001,Ikusasa Secondary School,School Education, Gauteng ,Gauteng Hub,direct,"69,040.00",fulfilled
+SO-50685,23-07-2026,C1042,Nandi Hair & Beauty,micro-business,Gauteng,Gauteng Hub,partner_referral,10400.00,fulfilled
+SO-50478,2025/11/27,,Precious Mabaso,student-individual,KZN,KZN Hub,direct,5200.00,fulfilled
+SO-50297,2025/04/29,C1056,Nosipho Mabaso,student_individual,KZN,KZN Hub,partner_referral,7200.00,fulfilled
+SO-50261,2025-02-11,C1028,Zenzele Community Centre,ngo_community,KZ-N,KZN Hub,direct,162240.00,fulfilled
+SO-50113,2024-08-30,C1024,Open Door Outreach,ngo_community,KZ-N,KZN Hub,partner_referral,229192.80,fulfilled
+SO-50563,2026-02-27,C1046,Zola Auto Spares,micro_business,GAUTENG,Gauteng Hub,direct,4300.00,fulfilled
+SO-50254,2025-02-28,C1046,Zola Auto Spares,micro_business,GP,Gauteng Hub,walk_in,7800.00,fulfilled
+SO-50524,2025/12/08,C1005,Mandela Park Primary,Schools, Gauteng ,Gauteng Hub,direct,108962.83,fulfilled
+SO-50013,2024-03-31,C1152,Bongani Dlamini,student-individual,KwaZulu-Natal,KZN Hub,direct,3900.00,fulfilled
+SO-50423,2025/09/23,C1165,Anele Zulu,Student / Individual,Gauteng,Gauteng Hub,direct,4300.00 ZAR,fulfilled
+SO-50728,2026-09-28,C1062,Lungile Mokoena,student-individual,Gauteng,Gauteng Hub,direct,1480.00,fulfilled
+SO-50362,17-06-2025,C1020,Digital Bridge Foundation,NGO / Community,Gauteng,Gauteng Hub,partner_referral,215616.00,fulfilled
+SO-50170,29/11/2024,C1126,Dineo Shabangu,student-individual,gauteng,Gauteng Hub,walk_in,"R7,400.00",fulfilled
+SO-50273,15-Mar-2025,C1153,Palesa Baloyi,student-individual,Gauteng,Gauteng Hub,direct,2150.00,fulfilled
+SO-50565,2026/02/19,C1047,Pixel Studio Soweto,SME,Kwazulu Natal,KZN Hub,walk_in,R 2 150.00,fulfilled
+SO-50380,2025/07/24,C1287,Precious Nkosi,Student / Individual,KwaZulu-Natal,KZN Hub,direct,6200.00,fulfilled
+SO-50079,08-06-2024,C1030,Hope Rising NPC,ngo-community,GP,Gauteng Hub,direct,89424.51,fulfilled
+SO-50636,2026-05-21,C1050,Blue Sky Logistics CC,SME,KZ-N,KZN Hub,direct,2960.00,fulfilled
+SO-50810,29/11/2026,C1044,Durban Tax Helpdesk,micro-business, Gauteng ,Gauteng Hub,walk_in,1480.00,fulfilled
+SO-50403,2025-08-31,C1204,Kagiso Zulu,student-individual,KZN,KZN Hub,direct,7800.00,fulfilled
+SO-50430,05-09-2025,C1051,Thuli's Bookkeeping,Micro Business,Gauteng,Gauteng Hub,walk_in,5450.00,fulfilled
+SO-50449,11/10/2025,C1071,Lerato Mabaso,Student / Individual,kwazulu-natal,KZN Hub,partner_referral,R 4 300.00,fulfilled
+SO-50247,23-02-2025,C1220,Katlego Radebe,student-individual,gauteng,Gauteng Hub,direct,5450.00 ZAR,fulfilled
+SO-50716,20-08-2026,C1045,Mbali Catering Services,micro-business,KwaZulu Natal ,KZN Hub,partner_referral,R 22 200.00,fulfilled
+SO-50669,2026-06-23,C1033,Sasol CSI Office,corporate_csi,Gauteng,Gauteng Hub,direct,R 122 688.00,fulfilled
+SO-50410,2025-08-12,C1012,Tembisa West Primary,school-education,GAUTENG,Gauteng Hub,direct,"69,590.00",fulfilled
+SO-50528,2026-01-02,C1096,Katlego Dlamini,student-individual,Kwazulu Natal,KZN Hub,direct,5200.00,fulfilled
+SO-50117,07/08/2024,C1013,Hillcrest Prep,school_education,GP,Gauteng Hub,direct,137202.00,fulfilled
+SO-50270,2025/03/24,C1044,Durban Tax Helpdesk,Micro Business,Gauteng,Gauteng Hub,walk_in,14800.00,fulfilled
+SO-50801,2026-11-23,C1239,Mandla Zulu,student-individual,KZN,KZN Hub,direct,3100.00,fulfilled
+SO-50618,2026-04-28,C1036,Bidvest Facilities,CSI,Kwazulu Natal,KZN Hub,direct,"R28,800.00",fulfilled
+SO-50387,6-Jul-2025,C1006,Rosebank Girls High,School Education,Gauteng,Gauteng Hub,direct,124952.00,fulfilled
+SO-50323,2025-05-21,C1137,Refilwe Mahlangu,Student / Individual,KZ-N,KZN Hub,direct,4300.00,fulfilled
+SO-50796,2026-11-21,C1041,QuickPrint Braamfontein,SME,GP,Gauteng Hub,partner_referral,7800.00,fulfilled
+SO-50620,2026-04-04,C1029,Inanda Youth Collective,ngo_community,Gauteng,Gauteng Hub,direct,47293.58,fulfilled
+SO-50346,26-Jun-2025,C1047,Pixel Studio Soweto,Micro Business,Kwazulu Natal,KZN Hub,walk_in,9300.00,fulfilled
+SO-50069,2024/06/02,C1145,Lerato Mokoena,student-individual,gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50414,2025-08-19,C1025,Masakhane Skills Hub,ngo_community,Kwazulu Natal,KZN Hub,partner_referral,111508.00,fulfilled
+SO-50588,2026-03-01,C1010,Chatsworth Secondary,school_education,KwaZulu-Natal,KZN Hub,direct,111000.00 ZAR,fulfilled
+SO-50006,05/03/2024,C1126,Dineo Shabangu,student-individual,Gauteng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50580,2026-03-01,C1041,QuickPrint Braamfontein,micro_business,Guateng,Gauteng Hub,partner_referral,16350.00,fulfilled
+SO-50040,2024-04-07,C1019,Reach For A Dream Trust,NGO, Gauteng ,Gauteng Hub,direct,"R55,241.01",fulfilled
+SO-50494,12/11/2025,C1045,Mbali Catering Services,SME,kwazulu-natal,KZN Hub,partner_referral,"R9,300.00",fulfilled
+SO-50627,06-05-2026,C1270,Tshepo Mabaso,student-individual,GAUTENG,Gauteng Hub,direct,5200.00,fulfilled
+SO-50552,2026/01/17,C1019,Reach For A Dream Trust,ngo_community,Gauteng,Gauteng Hub,direct,"R32,265.60",fulfilled
+SO-50598,15-04-2026,C1277,Lerato Mahlangu,student_individual,KwaZulu Natal ,KZN Hub,partner_referral,4300.00,fulfilled
+SO-50829,2026-11-02,C1019,Reach For A Dream Trust,ngo_community,Gauteng,Gauteng Hub,partner_referral,"181,044.00",fulfilled
+SO-50807,15-Nov-2026,C1102,Nandi Mahlangu,Student / Individual,Gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50316,2025-05-10,C1049,Ethekwini Tutors,micro_business,Gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50686,11/07/2026,C1176,Tshepo Baloyi,student-individual,gauteng,Gauteng Hub,walk_in,7800.00,fulfilled
+SO-50005,2024/03/12,C1233,Anele Ndlovu,Student / Individual,Guateng,Gauteng Hub,walk_in,"R5,450.00",fulfilled
+SO-50351,2025-06-15,C1043,Bongani Spaza Connect,SME,gauteng,Gauteng Hub,direct,4440.00,fulfilled
+SO-50240,2025-01-12,C1010,Chatsworth Secondary,school-education,Kwazulu Natal,KZN Hub,direct,46044.24,fulfilled
+SO-50160,2024-10-26,C1027,Tomorrow Trust SA,ngo-community,Gauteng,Gauteng Hub,direct,216438.00,fulfilled
+SO-50326,30-May-2025,C1091,Sibusiso Zulu,Student / Individual,GP,Gauteng Hub,partner_referral,3100.00,fulfilled
+SO-50649,07-05-2026,C1013,Hillcrest Prep,school_education, Gauteng ,Gauteng Hub,direct,129008.00,fulfilled
+SO-50369,2025-06-10,C1024,Open Door Outreach,NGO / Community,KwaZulu-Natal,KZN Hub,direct,31156.08,fulfilled
+SO-50364,14-06-2025,,Standard Mutual Group,Corporate CSI,GP,Gauteng Hub,direct,18470.40,fulfilled
+SO-50576,2026-03-12,C1149,Zanele Sithole,Student / Individual,KwaZulu Natal ,KZN Hub,direct,5200.00,fulfilled
+SO-50518,15-Dec-2025,C1001,Ikusasa Secondary School,School Education, Gauteng ,Gauteng Hub,direct,"69,040.00",fulfilled
+SO-50678,2026-07-07,C1162,Refilwe Sithole,student_individual,KwaZulu Natal ,KZN Hub,partner_referral,"10,400.00",fulfilled
+SO-50110,06/08/2024,C1044,Durban Tax Helpdesk,Micro Business,gauteng,Gauteng Hub,direct,8600.00,fulfilled
+SO-50053,04/05/2024,C1136,Dineo Shabangu,student-individual,kwazulu-natal,KZN Hub,walk_in,6200.00 ZAR,fulfilled
+SO-50221,2025-01-21,C1044,Durban Tax Helpdesk,Micro Business,gauteng,Gauteng Hub,walk_in,R 11 700.00,fulfilled
+SO-50191,2024-11-29,C1018,Midrand Learning Centre,Schools,KZN,KZN Hub,direct,"242,818.80",fulfilled
+SO-50318,2025-05-29,C1047,Pixel Studio Soweto,micro-business,Kwazulu Natal,KZN Hub,direct,3600.00,fulfilled
+SO-50290,2025-04-06,C1050,Blue Sky Logistics CC,micro-business,kwazulu-natal,KZN Hub,direct,"R12,400.00",fulfilled
+SO-50790,16/10/2026,C1017,KwaMashu Secondary,school_education,Guateng,Gauteng Hub,walk_in,128844.00,fulfilled
+SO-50200,03/12/2024,C1229,Mandla Radebe,student_individual,KwaZulu-Natal,KZN Hub,direct,"R5,200.00",fulfilled
+SO-50484,2025-11-21,C1050,Blue Sky Logistics CC,micro-business,KZN,KZN Hub,direct,5450.00,fulfilled
+SO-50571,2026-02-06,C1035,Vodalink SA,corporate-csi,GP,Gauteng Hub,direct,90871.00,fulfilled
+SO-50711,14-08-2026,C1253,Precious Mokoena,student-individual,KZ-N,KZN Hub,partner_referral,1480.00 ZAR,fulfilled
+SO-50264,13-Feb-2025,C1034,Standard Mutual Group,CSI,Gauteng,Gauteng Hub,direct,72469.09,fulfilled
+SO-50750,2026-09-13,C1006,Rosebank Girls High,Schools,Guateng,Gauteng Hub,walk_in,64896.00,fulfilled
+SO-50008,2024-03-14,C1044,Durban Tax Helpdesk,Micro Business, Gauteng ,Gauteng Hub,direct,14400.00,fulfilled
+SO-50640,2026-05-19,,Katlego Mthembu,student_individual,GAUTENG,Gauteng Hub,walk_in,7200.00,fulfilled
+SO-50386,05/07/2025,C1005,Mandela Park Primary,school_education ,Guateng,Gauteng Hub,direct,266211.00,fulfilled
+SO-50265,23/02/2025,C1038,Discovery Foundation,Corporate CSI,KZN,KZN Hub,direct,115015.83,fulfilled
+SO-50585,24-Mar-2026,C1180,Refilwe Molefe,student_individual,KwaZulu Natal ,KZN Hub,direct,7800.00,fulfilled
+SO-50282,2025-03-20,C1041,QuickPrint Braamfontein,micro_business,Guateng,Gauteng Hub,direct,16350.00,fulfilled
+SO-50140,19-09-2024,C1011,Soweto Science Academy,school-education,KwaZulu Natal ,KZN Hub,direct,31941.82,fulfilled
+SO-50280,2025/03/18,C1080,Tshepo Baloyi,student-individual,GP,Gauteng Hub,partner_referral,6200.00,fulfilled
+SO-50408,2025/08/21,C1017,KwaMashu Secondary,school-education,Gauteng,Gauteng Hub,direct,143576.00,fulfilled
+SO-50331,2025-05-09,C1286,Zanele Mahlangu,student-individual,KwaZulu Natal ,KZN Hub,direct,3900.00,fulfilled
+SO-50251,2025/02/14,C1173,Katlego Nkosi,student-individual, Gauteng ,Gauteng Hub,direct,"3,600.00",fulfilled
+SO-50224,19-Jan-2025,C1119,Palesa Nkosi,Individual,Kwazulu Natal,KZN Hub,direct,"R7,400.00",fulfilled
+SO-50226,2025-01-19,C1041,QuickPrint Braamfontein,micro-business,GP,Gauteng Hub,direct,15600.00,fulfilled
+SO-50215,31/01/2025,C1048,MAMELODI PRINT SHOP,micro_business, Gauteng ,Gauteng Hub,walk_in,6450.00,fulfilled
+SO-50129,15/09/2024,C1184,Lerato Mokoena,Individual,gauteng,Gauteng Hub,walk_in,7800.00,fulfilled
+SO-50523,12-12-2025,C1034,Standard Mutual Group,CSI, Gauteng ,Gauteng Hub,direct,83699.19 ZAR,fulfilled
+SO-50068,25-06-2024,C1042,Nandi Hair & Beauty,SME,GP,Gauteng Hub,direct,"2,960.00",fulfilled
+SO-50611,2026-04-12,C1106,Katlego Mthembu,student-individual,GAUTENG,Gauteng Hub,direct,6200.00,fulfilled
+SO-50174,26-11-2024,C1260,Ayanda Sithole,Student / Individual,Gauteng,Gauteng Hub,walk_in,2960.00,fulfilled
+SO-50802,2026-11-06,C1217,Sipho Mokoena,student_individual,KwaZulu-Natal,KZN Hub,direct,2150.00,fulfilled
+SO-50166,2024-10-16,C1024,Open Door Outreach,ngo_community,Kwazulu Natal,KZN Hub,direct,"41,349.60",fulfilled
+SO-50655,2026-06-13,C1050,Blue Sky Logistics CC,micro_business,KwaZulu-Natal,KZN Hub,direct,29600.00,fulfilled
+SO-50309,29/04/2025,C1027,Tomorrow Trust SA,NGO / Community,GP,Gauteng Hub,walk_in,106438.50,fulfilled
+SO-50554,24-02-2026,C1051,Thuli's Bookkeeping,micro_business,GP,Gauteng Hub,direct,29600.00,fulfilled
+SO-50525,28-Jan-2026,C1043,Bongani Spaza Connect,SME,GP,Gauteng Hub,direct,14800.00,fulfilled
+SO-50292,2025-04-30,,Lerato Radebe,student_individual,Gauteng,Gauteng Hub,walk_in,3600.00,fulfilled
+SO-50597,10-Apr-2026,C1152,Bongani Dlamini,Student / Individual,Kwazulu Natal,KZN Hub,direct,10900.00,fulfilled
+SO-50363,10-06-2025,C1016,Lenasia Muslim School,school-education,Kwazulu Natal,KZN Hub,partner_referral,72931.20,fulfilled
+SO-50675,2026-07-30,C1206,Bongani Baloyi,Student / Individual,Gauteng,Gauteng Hub,partner_referral,14800.00 ZAR,fulfilled
+SO-50340,26/05/2025,C1011,Soweto Science Academy,Schools,KZN,KZN Hub,direct,"R234,384.00",fulfilled
+SO-50560,2026-02-12,C1231,Sipho Mthembu,student_individual,Gauteng,Gauteng Hub,walk_in,"R4,300.00",fulfilled
+SO-50712,13-Aug-2026,C1050,Blue Sky Logistics CC,micro_business,kwazulu-natal,KZN Hub,direct,4440.00,fulfilled
+SO-50412,2025-08-18,C1033,Sasol CSI Office,corporate_csi,GAUTENG,Gauteng Hub,direct,24800.00,fulfilled
+SO-50442,2025-10-09,C1063,Sibusiso Ndlovu,student_individual,Gauteng,Gauteng Hub,direct,5200.00,fulfilled
+SO-50624,2026-05-31,C1046,Zola Auto Spares,SME, Gauteng ,Gauteng Hub,direct,"R3,900.00",fulfilled
+SO-50644,2026/05/16,C1047,Pixel Studio Soweto,SME,KZN,KZN Hub,partner_referral,"R8,600.00",fulfilled
+SO-50294,2025/04/20,C1287,Precious Nkosi,Individual,Kwazulu Natal,KZN Hub,direct,10400.00,fulfilled
+SO-50562,27/02/2026,C1172,Katlego Dlamini,Student / Individual, Gauteng ,Gauteng Hub,partner_referral,7800.00,fulfilled
+SO-50763,2026-10-13,C1219,Bongani Nkosi,student_individual,Kwazulu Natal,KZN Hub,walk_in,10900.00,fulfilled
+SO-50462,2025-10-06,C1152,Bongani Dlamini,Individual,KZN,KZN Hub,direct,7200.00,fulfilled
+SO-50783,23/10/2026,C1174,Mandla Mahlangu,student_individual,Gauteng,Gauteng Hub,partner_referral,R 10 900.00,fulfilled
+SO-50501,28/11/2025,C1028,Zenzele Community Centre,ngo-community,KwaZulu Natal ,KZN Hub,direct,35786.40 ZAR,fulfilled
+SO-50149,2024-10-11,C1150,Dineo Radebe,student-individual,GP,Gauteng Hub,direct,7200.00 ZAR,fulfilled
+SO-50056,2024-05-28,C1029,Inanda Youth Collective,ngo-community,Gauteng,Gauteng Hub,direct,416028.00,fulfilled
+SO-50223,2025-01-30,C1050,Blue Sky Logistics CC,micro_business,KwaZulu-Natal,KZN Hub,direct,3900.00,fulfilled
+SO-50144,31-10-2024,C1229,Mandla Radebe,Individual,KwaZulu-Natal,KZN Hub,direct,7400.00,fulfilled
+SO-50027,2024/04/14,C1114,Katlego Mokoena,student-individual,KwaZulu-Natal,KZN Hub,direct,2150.00,fulfilled
+SO-50180,2024-11-04,C1045,Mbali Catering Services,micro-business,KwaZulu-Natal,KZN Hub,direct,"R16,350.00",fulfilled
+SO-50035,2024-04-29,C1037,Alexander Forbes CSI,CSI,Gauteng,Gauteng Hub,walk_in,71540.00,fulfilled
+SO-50540,2026-01-25,C1202,Themba Khumalo,Individual,KZ-N,KZN Hub,partner_referral,2960.00,fulfilled
+SO-50283,2025/03/20,C1011,Soweto Science Academy,school-education,Kwazulu Natal,KZN Hub,direct,130060.80,fulfilled
+SO-50755,28-09-2026,C1022,Ubuntu Learning Network,ngo_community,kwazulu-natal,KZN Hub,direct,"65,761.44",fulfilled
+SO-50564,2026-02-21,C1179,Nandi Mokoena,student_individual,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50744,2026/09/21,C1045,Mbali Catering Services,Micro Business,Kwazulu Natal,KZN Hub,direct,29600.00,fulfilled
+SO-50333,2025-05-09,C1117,Nandi Nkosi,student_individual, Gauteng ,Gauteng Hub,walk_in,2150.00,fulfilled
+SO-50054,19-05-2024,C1036,Bidvest Facilities,Corporate CSI,KZ-N,KZN Hub,partner_referral,40600.00,fulfilled
+SO-50459,2025-10-26,C1077,Bongani Ndlovu,student_individual,Gauteng,Gauteng Hub,walk_in,R 3 900.00,fulfilled
+SO-50641,08/05/2026,C1040,Sipho's Internet Cafe,SME, Gauteng ,Gauteng Hub,walk_in,4300.00,fulfilled
+SO-50819,30/11/2026,C1279,Lerato Mthembu,Student / Individual,Guateng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50156,2024/10/03,C1048,Mamelodi Print Shop,Micro Business,Guateng,Gauteng Hub,direct,5450.00,fulfilled
+SO-50259,2025-02-23,C1001,Ikusasa Secondary School,school_education,Guateng,Gauteng Hub,direct,99408.00,fulfilled
+SO-50091,2024-07-24,C1149,Zanele Sithole,student_individual,Kwazulu Natal,KZN Hub,direct,14800.00,fulfilled
+SO-50707,2026-08-09,C1290,Jabulani Molefe,student_individual,Gauteng,Gauteng Hub,direct,"R2,960.00",fulfilled
+SO-50631,18-05-2026,C1220,Katlego Radebe,Individual,Gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50009,2024-03-30,C1215,Lungile Radebe,student_individual,Kwazulu Natal,KZN Hub,direct,14800.00,fulfilled
+SO-50342,31-May-2025,C1039,Tiger Brands CSI,corporate-csi,Kwazulu Natal,KZN Hub,direct,158544.00 ZAR,fulfilled
+SO-50668,2026-06-25,C1005,Mandela Park Primary,Schools,Gauteng,Gauteng Hub,direct,"R140,810.00",fulfilled
+SO-50771,2026-10-05,C1134,Anele Zulu,Student / Individual,GAUTENG,Gauteng Hub,direct,1480.00,fulfilled
+SO-50591,2026/03/29,C1022,Ubuntu Learning Network,NGO,KwaZulu Natal ,KZN Hub,direct,71040.00,fulfilled
+SO-50136,2024/09/21,C1026,Gift of the Givers Education,NGO / Community,Guateng,Gauteng Hub,partner_referral,243743.40,fulfilled
+SO-50193,2024-11-03,C1011,Soweto Science Academy,school_education,KwaZulu Natal ,KZN Hub,direct,75338.31,fulfilled
+SO-50178,15/11/2024,C1041,QuickPrint Braamfontein,micro-business,GP,Gauteng Hub,direct,8600.00 ZAR,fulfilled
+SO-50538,2026-01-14,C1044,Durban Tax Helpdesk,micro_business,gauteng,Gauteng Hub,direct,6450.00,fulfilled
+SO-50255,2025-02-02,C1281,Tshepo Zulu,student-individual,KwaZulu-Natal,KZN Hub,direct,1480.00,fulfilled
+SO-50722,08/08/2026,C1023,Khanya Youth Development,NGO / Community,Guateng,Gauteng Hub,direct,50410.57,fulfilled
+SO-50017,2024-03-24,C1022,Ubuntu Learning Network,ngo-community,KZ-N,KZN Hub,partner_referral,145989.00,fulfilled
+SO-50700,2026/08/25,C1040,Sipho's Internet Cafe,Micro Business,GP,Gauteng Hub,direct,5920.00 ZAR,fulfilled
+SO-50230,02/01/2025,C1040,Sipho's Internet Cafe,micro_business,Gauteng,Gauteng Hub,partner_referral,3900.00,fulfilled
+SO-50735,2026-09-15,C1050,Blue Sky Logistics CC,Micro Business,KZ-N,KZN Hub,direct,7200.00,fulfilled
+SO-50740,18/09/2026,C1041,QuickPrint Braamfontein,Micro Business,Gauteng,Gauteng Hub,direct,3600.00,fulfilled
+SO-50121,2024-09-13,C1045,Mbali Catering Services,SME,kwazulu-natal,KZN Hub,direct,5450.00,fulfilled
+SO-50690,2026-07-07,C1022,Ubuntu Learning Network,ngo-community,KZ-N,KZN Hub,partner_referral,170312.50,fulfilled
+SO-50761,2026-10-28,C1237,Dineo Molefe,Student / Individual,KZN,KZN Hub,direct,R 3 600.00,fulfilled
+SO-50547,2026-01-24,C1025,Masakhane Skills Hub,NGO,KwaZulu Natal ,KZN Hub,partner_referral,137328.00,fulfilled
+SO-50063,13-06-2024,C1049,Ethekwini Tutors,SME,GP,Gauteng Hub,walk_in,7800.00,fulfilled
+SO-50582,18-03-2026,C1045,Mbali Catering Services,micro_business,kwazulu-natal,KZN Hub,direct,R 9 300.00,fulfilled
+SO-50176,2024/11/01,C1131,Bongani Shabangu,student-individual,Kwazulu Natal,KZN Hub,direct,1480.00,fulfilled
+SO-50460,2025-10-20,C1192,Bongani Ndlovu,student_individual,GAUTENG,Gauteng Hub,direct,R 5 200.00,fulfilled
+SO-50451,2025-10-04,C1074,Lerato Radebe,Student / Individual,GP,Gauteng Hub,direct,"R7,400.00",fulfilled
+SO-50131,2024-09-05,C1265,Anele Sithole,Individual,KZN,KZN Hub,partner_referral,5200.00,fulfilled
+SO-50474,2025-11-08,C1241,Themba Mabaso,student-individual,Gauteng,Gauteng Hub,partner_referral,2150.00,fulfilled
+SO-50443,28-10-2025,C1044,Durban Tax Helpdesk,micro-business,Gauteng,Gauteng Hub,direct,"11,700.00",fulfilled
+SO-50586,2026-03-04,C1047,Pixel Studio Soweto,micro-business,KZ-N,KZN Hub,partner_referral,2960.00 ZAR,fulfilled
+SO-50765,2026-10-31,C1225,Katlego Khumalo,Individual, Gauteng ,Gauteng Hub,direct,3100.00,fulfilled
+SO-50353,2025-06-29,C1041,QuickPrint Braamfontein,micro_business,Gauteng,Gauteng Hub,walk_in,7200.00,fulfilled
+SO-50489,09/11/2025,C1139,Mandla Mahlangu,student_individual,Gauteng,Gauteng Hub,partner_referral,10400.00,fulfilled
+SO-50440,16/09/2025,C1039,Tiger Brands CSI,corporate_csi,kwazulu-natal,KZN Hub,direct,65867.08,fulfilled
+SO-50329,9-May-2025,C1049,Ethekwini Tutors,micro-business,Gauteng,Gauteng Hub,partner_referral,15600.00,fulfilled
+SO-50275,2025-03-21,C1072,Nosipho Ndlovu,Individual,Gauteng,Gauteng Hub,partner_referral,7400.00,fulfilled
+SO-50526,2026-01-18,C1060,Themba Shabangu,Individual,KZN,KZN Hub,direct,5450.00,returned
+SO-50830,2026-11-12,C1004,St Augustine College,school_education ,KwaZulu-Natal,KZN Hub,direct,54621.96,fulfilled
+SO-50157,2024/10/23,C1100,Sibusiso Mthembu,Individual,KZN,KZN Hub,direct,5450.00,fulfilled
+SO-50165,2024-10-18,C1012,Tembisa West Primary,school_education,Guateng,Gauteng Hub,walk_in,281250.00,fulfilled
+SO-50729,2026/09/14,C1198,Jabulani Sithole,student_individual, Gauteng ,Gauteng Hub,partner_referral,"5,450.00",fulfilled
+SO-50026,2024-04-28,C1089,Lungile Mahlangu,student-individual,gauteng,Gauteng Hub,direct,10900.00,fulfilled
+SO-50608,2026/04/23,C1045,Mbali Catering Services,Micro Business,KZN,KZN Hub,direct,10400.00,fulfilled
+SO-50566,2026-02-04,C1116,Lungile Radebe,student_individual,kwazulu-natal,KZN Hub,direct,10900.00,fulfilled
+SO-50321,2025-05-14,C1069,Themba Radebe,student-individual,Guateng,Gauteng Hub,direct,R 2 960.00,fulfilled
+SO-50041,02/05/2024,C1108,Nosipho Dlamini,student_individual,KZ-N,KZN Hub,direct,R 7 200.00,fulfilled
+SO-50521,2025-12-10,C1036,Bidvest Facilities,corporate_csi,Kwazulu Natal,KZN Hub,direct,49050.00,fulfilled
+SO-50828,2026-11-05,C1011,Soweto Science Academy,school_education,KZ-N,KZN Hub,direct,"49,260.00",fulfilled
+SO-50132,2024-09-16,C1062,Lungile Mokoena,student-individual,Gauteng,Gauteng Hub,direct,10900.00,fulfilled
+SO-50152,11-10-2024,C1254,Themba Zulu,student-individual,KZ-N,KZN Hub,walk_in,R 10 400.00,fulfilled
+SO-50749,11-09-2026,C1007,Vukuzakhe Secondary,school-education,gauteng,Gauteng Hub,direct,101394.00,fulfilled
+SO-50374,2025-07-11,C1046,Zola Auto Spares,SME, Gauteng ,Gauteng Hub,walk_in,5200.00,fulfilled
+SO-50490,04-11-2025,C1275,Lerato Dlamini,Individual,GP,Gauteng Hub,direct,5450.00,fulfilled
+SO-50444,2025-10-07,C1203,Nosipho Zulu,student-individual,Guateng,Gauteng Hub,direct,5200.00,fulfilled
+SO-50228,2025-01-10,C1046,Zola Auto Spares,micro-business,GP,Gauteng Hub,walk_in,11700.00,fulfilled
+SO-50475,2025-11-05,C1227,Thabo Mahlangu,Student / Individual,GAUTENG,Gauteng Hub,direct,3900.00 ZAR,fulfilled
+SO-50139,2024-09-27,C1022,Ubuntu Learning Network,ngo-community,kwazulu-natal,KZN Hub,direct,"R32,358.00",fulfilled
+SO-50671,20-06-2026,C1035,Vodalink SA,CSI,GP,Gauteng Hub,direct,46939.88,fulfilled
+SO-50769,2026-10-12,C1104,Mandla Molefe,student-individual,KZ-N,KZN Hub,walk_in,1480.00,fulfilled
+SO-50458,2025-10-10,C1082,Refilwe Radebe,Individual,KwaZulu Natal ,KZN Hub,partner_referral,6200.00,fulfilled
+SO-50094,2024-07-21,C1005,Mandela Park Primary,school-education,GP,Gauteng Hub,direct,94320.00,fulfilled
+SO-50557,2026-02-26,C1122,Nandi Radebe,student-individual,kwazulu-natal,KZN Hub,direct,7200.00,fulfilled
+SO-50487,2025-11-27,C1041,QuickPrint Braamfontein,micro_business,Guateng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50482,7-Nov-2025,C1196,Mandla Dlamini,Individual,Gauteng,Gauteng Hub,walk_in,R 1 480.00,fulfilled
+SO-50033,2024-04-20,C1131,Bongani Shabangu,Student / Individual,KwaZulu Natal ,KZN Hub,direct,6200.00,fulfilled
+SO-50493,2025-11-22,C1102,Nandi Mahlangu,student-individual, Gauteng ,Gauteng Hub,walk_in,1480.00,fulfilled
+SO-50688,2026-07-30,C1106,Katlego Mthembu,Individual, Gauteng ,Gauteng Hub,walk_in,"R6,200.00",fulfilled
+SO-50642,2026/05/14,C1048,Mamelodi Print Shop,micro-business,Guateng,Gauteng Hub,direct,"11,700.00",fulfilled
+SO-50663,2026-06-27,C1219,Bongani Nkosi,Student / Individual,Kwazulu Natal,KZN Hub,partner_referral,14800.00,fulfilled
+SO-50800,2026-11-23,C1046,Zola Auto Spares,micro_business,Gauteng,Gauteng Hub,direct,4440.00,fulfilled
+SO-50143,2024-10-31,C1045,Mbali Catering Services,SME,KwaZulu-Natal,KZN Hub,partner_referral,12400.00,fulfilled
+SO-50031,9-Apr-2024,C1047,Pixel Studio Soweto,Micro Business,kwazulu-natal,KZN Hub,direct,"R7,200.00",fulfilled
+SO-50227,17/01/2025,C1046,Zola Auto Spares,micro-business,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50137,2024-09-25,C1006,Rosebank Girls High,School Education,gauteng,Gauteng Hub,direct,128208.00,fulfilled
+SO-50262,14/02/2025,C1017,KwaMashu Secondary,school_education ,Gauteng,Gauteng Hub,direct,80900.00 ZAR,fulfilled
+SO-50694,2026-07-12,C1024,Open Door Outreach,NGO,KZ-N,KZN Hub,direct,41603.74 ZAR,fulfilled
+SO-50789,2026-10-12,C1037,Alexander Forbes CSI,corporate_csi,Gauteng,Gauteng Hub,direct,146880.00,fulfilled
+SO-50205,2024-12-07,C1022,Ubuntu Learning Network,NGO,KZ-N,KZN Hub,direct,"R59,784.00",fulfilled
+SO-50673,10/07/2026,C1234,Precious Mabaso,student-individual,KwaZulu-Natal,KZN Hub,direct,R 10 400.00,fulfilled
+SO-50375,2025-07-22,C1089,Lungile Mahlangu,Student / Individual,Guateng,Gauteng Hub,walk_in,"R6,200.00",cancelled
+SO-50682,2026-07-24,C1219,Bongani Nkosi,student_individual,KwaZulu-Natal,KZN Hub,direct,10400.00,fulfilled
+SO-50794,30/10/2026,C1009,Pinetown Boys High,School Education,Gauteng,Gauteng Hub,direct,109713.02,fulfilled
+SO-50181,2024-11-03,C1040,Sipho's Internet Cafe,micro-business, Gauteng ,Gauteng Hub,direct,7400.00,fulfilled
+SO-50452,21/10/2025,C1225,Katlego Khumalo,student-individual,Gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50307,2025/04/10,C1051,Thuli's Bookkeeping,micro_business, Gauteng ,Gauteng Hub,direct,7800.00,fulfilled
+SO-50419,2025-09-08,C1111,Zanele Ndlovu,student_individual,GP,Gauteng Hub,walk_in,10900.00,fulfilled
+SO-50461,2025-10-10,C1043,Bongani Spaza Connect,micro-business,GAUTENG,Gauteng Hub,direct,"3,600.00",fulfilled
+SO-50606,2026/04/22,C1280,Refilwe Radebe,student-individual,GAUTENG,Gauteng Hub,direct,14800.00,fulfilled
+SO-50825,10-Nov-2026,C1017,KwaMashu Secondary,school_education ,GP,Gauteng Hub,direct,109680.00,fulfilled
+SO-50155,2024-10-28,C1051,Thuli's Bookkeeping,micro_business, Gauteng ,Gauteng Hub,direct,7200.00,fulfilled
+SO-50350,2025-06-12,C1118,Jabulani Mabaso,Individual,Gauteng,Gauteng Hub,partner_referral,7200.00,fulfilled
+SO-50236,2025-01-21,C1037,Alexander Forbes CSI,CSI,Gauteng,Gauteng Hub,direct,109680.00,fulfilled
+SO-50747,2026-09-27,C1016,Lenasia Muslim School,School Education,KZN,KZN Hub,direct,110496.00,fulfilled
+SO-50453,4-Oct-2025,C1046,Zola Auto Spares,Micro Business,GAUTENG,Gauteng Hub,partner_referral,R 9 300.00,fulfilled
+SO-50209,2024-12-04,C1018,Midrand Learning Centre,Schools,KwaZulu-Natal,KZN Hub,direct,22732.80,fulfilled
+SO-50697,2026/08/29,C1042,Nandi Hair & Beauty,Micro Business,Gauteng,Gauteng Hub,direct,5450.00,fulfilled
+SO-50592,19-03-2026,C1012,Tembisa West Primary,school-education,Gauteng,Gauteng Hub,direct,49050.00,fulfilled
+SO-50112,2024-08-15,C1009,Pinetown Boys High,School Education,GAUTENG,Gauteng Hub,partner_referral,55056.00,fulfilled
+SO-50699,2026/08/03,C1049,Ethekwini Tutors,micro_business,GAUTENG,Gauteng Hub,walk_in,15600.00,fulfilled
+SO-50002,2024-03-01,C1047,Pixel Studio Soweto,Micro Business,KwaZulu-Natal,KZN Hub,walk_in,14400.00,fulfilled
+SO-50020,2024-04-30,C1040,Sipho's Internet Cafe,micro_business,GAUTENG,Gauteng Hub,direct,11700.00,fulfilled
+SO-50258,2025-02-07,C1244,Bongani Molefe,Student / Individual,KZN,KZN Hub,direct,3900.00,fulfilled
+SO-50805,30-11-2026,C1066,Precious Molefe,student-individual,GAUTENG,Gauteng Hub,direct,R 1 480.00,fulfilled
+SO-50298,6-Apr-2025,C1211,Ayanda Khumalo,Individual,GAUTENG,Gauteng Hub,direct,"2,960.00",fulfilled
+SO-50305,2025/04/11,C1044,Durban Tax Helpdesk,micro-business,Gauteng,Gauteng Hub,direct,"9,300.00",fulfilled
+SO-50617,2026-04-12,C1006,Rosebank Girls High,Schools, Gauteng ,Gauteng Hub,partner_referral,191208.00,fulfilled
+SO-50418,2025-09-23,C1271,Ayanda Mokoena,student-individual,Gauteng,Gauteng Hub,walk_in,R 3 100.00,fulfilled
+SO-50725,2026-09-02,C1121,Nandi Molefe,student-individual,KwaZulu Natal ,KZN Hub,walk_in,3900.00,fulfilled
+SO-50654,2026-06-24,C1040,Sipho's Internet Cafe,SME,Gauteng,Gauteng Hub,direct,R 16 350.00,fulfilled
+SO-50135,2024-09-11,C1044,Durban Tax Helpdesk,SME,gauteng,Gauteng Hub,direct,11700.00,fulfilled
+SO-50445,29-Oct-2025,C1042,Nandi Hair & Beauty,Micro Business,Gauteng,Gauteng Hub,partner_referral,4300.00,fulfilled
+SO-50003,18-Mar-2024,C1048,Mamelodi Print Shop,SME,Guateng,Gauteng Hub,partner_referral,5200.00 ZAR,fulfilled
+SO-50820,2026-11-07,C1045,Mbali Catering Services,micro_business,KwaZulu Natal ,KZN Hub,direct,7400.00,fulfilled
+SO-50122,2024-09-13,C1151,Jabulani Molefe,student-individual,Gauteng,Gauteng Hub,direct,1480.00,returned
+SO-50267,2025-03-05,C1143,Lungile Ndlovu,Student / Individual,KwaZulu-Natal,KZN Hub,walk_in,3100.00,fulfilled
+SO-50646,20-May-2026,C1023,Khanya Youth Development,ngo-community,GP,Gauteng Hub,partner_referral,37754.00,fulfilled
+SO-50622,2026-04-11,C1031,NEDCOM HOLDINGS,Corporate CSI,KZN,KZN Hub,direct,109119.67,fulfilled
+SO-50141,2024-09-21,C1032,Transnet Supplier Dev,corporate_csi,Kwazulu Natal,KZN Hub,direct,34775.48,fulfilled
+SO-50436,2025-09-09,C1019,Reach For A Dream Trust,NGO / Community,Gauteng,Gauteng Hub,walk_in,259464.00,fulfilled
+SO-50672,2026-06-05,C1034,Standard Mutual Group,corporate-csi,Gauteng,Gauteng Hub,direct,68552.75,fulfilled
+SO-50752,2026-09-11,C1003,Protea Glen High School,Schools,KwaZulu Natal ,KZN Hub,walk_in,R 164 214.00,fulfilled
+SO-50531,2026-01-13,C1179,Nandi Mokoena,Individual,GP,Gauteng Hub,direct,"R10,400.00",fulfilled
+SO-50044,2024-05-31,C1113,Jabulani Radebe,Student / Individual, Gauteng ,Gauteng Hub,direct,"5,200.00",fulfilled
+SO-50550,2026-01-26,C1025,Masakhane Skills Hub,ngo_community,KwaZulu-Natal,KZN Hub,direct,200694.00,fulfilled
+SO-50665,2026-06-18,C1030,Hope Rising NPC,ngo_community,GP,Gauteng Hub,walk_in,71136.00 ZAR,fulfilled
+SO-50360,2025-06-26,C1058,Dineo Mthembu,student_individual,GAUTENG,Gauteng Hub,direct,5200.00,fulfilled
+SO-50567,2026/02/03,C1036,Bidvest Facilities,corporate_csi,KZN,KZN Hub,walk_in,212004.00,fulfilled
+SO-50806,2026/11/10,C1153,Palesa Baloyi,Individual,GAUTENG,Gauteng Hub,direct,"3,600.00",fulfilled
+SO-50185,2024-11-19,C1047,Pixel Studio Soweto,micro_business,KwaZulu Natal ,KZN Hub,direct,16350.00,fulfilled
+SO-50043,2024-05-13,C1044,Durban Tax Helpdesk,micro_business,gauteng,Gauteng Hub,direct,6450.00,fulfilled
+SO-50011,2024-03-14,C1084,Precious Shabangu,student_individual, Gauteng ,Gauteng Hub,partner_referral,"R4,300.00",fulfilled
+SO-50746,01-09-2026,C1064,Sibusiso Ndlovu,Individual,Gauteng,Gauteng Hub,partner_referral,10400.00,fulfilled
+SO-50284,2025/03/17,C1015,Alexandra Technical High,school_education , Gauteng ,Gauteng Hub,direct,"155,653.50",fulfilled
+SO-50491,2025-11-10,C1047,Pixel Studio Soweto,SME,Kwazulu Natal,KZN Hub,direct,10800.00 ZAR,fulfilled
+SO-50370,01-06-2025,C1023,Khanya Youth Development,ngo-community,Gauteng,Gauteng Hub,direct,40270.16,fulfilled
+SO-50383,2025-07-05,C1043,Bongani Spaza Connect,Micro Business,gauteng,Gauteng Hub,direct,29600.00,fulfilled
+SO-50407,2025-08-14,C1016,Lenasia Muslim School,Schools,KZ-N,KZN Hub,partner_referral,123280.00,fulfilled
+SO-50613,19-04-2026,C1042,Nandi Hair & Beauty,micro-business,Gauteng,Gauteng Hub,direct,20800.00,fulfilled
+SO-50759,11/10/2026,C1230,Katlego Nkosi,Individual,GP,Gauteng Hub,walk_in,5450.00,fulfilled
+SO-50007,2024-03-19,C1041,QuickPrint Braamfontein,micro-business,GP,Gauteng Hub,walk_in,3100.00,fulfilled
+SO-50718,2026-08-31,C1006,Rosebank Girls High,school-education,Gauteng,Gauteng Hub,direct,"150,772.00",fulfilled
+SO-50610,2026-04-07,C1056,Nosipho Mabaso,Individual,KZ-N,KZN Hub,direct,10400.00,fulfilled
+SO-50438,2025-09-30,C1029,Inanda Youth Collective,NGO,GAUTENG,Gauteng Hub,partner_referral,233988.00,fulfilled
+SO-50500,2025-11-23,C1012,Tembisa West Primary,School Education, Gauteng ,Gauteng Hub,direct,69100.00,fulfilled
+SO-50745,2026/09/09,C1163,Bongani Baloyi,Individual,KZ-N,KZN Hub,direct,R 4 300.00,cancelled
+SO-50105,27/08/2024,C1136,Dineo Shabangu,Student / Individual,KZN,KZN Hub,direct,R 3 100.00,fulfilled
+SO-50596,2026-04-03,C1049,Ethekwini Tutors,SME,gauteng,Gauteng Hub,direct,5450.00,fulfilled
+SO-50287,2-Mar-2025,C1028,Zenzele Community Centre,ngo_community,kwazulu-natal,KZN Hub,walk_in,144522.00,fulfilled
+SO-50242,2025-02-26,C1122,Nandi Radebe,Student / Individual,kwazulu-natal,KZN Hub,direct,R 10 400.00,fulfilled
+SO-50104,2024-08-09,C1062,Lungile Mokoena,Individual,Guateng,Gauteng Hub,walk_in,"R5,200.00",fulfilled
+SO-50427,2025/09/22,C1049,Ethekwini Tutors,Micro Business,Guateng,Gauteng Hub,walk_in,1480.00,fulfilled
+SO-50184,4-Nov-2024,C1254,Themba Zulu,Individual,KwaZulu Natal ,KZN Hub,walk_in,1480.00,fulfilled
+SO-50477,2025/11/16,C1045,Mbali Catering Services,micro-business,kwazulu-natal,KZN Hub,direct,21800.00,fulfilled
+SO-50102,2024-08-01,C1040,Sipho's Internet Cafe,micro-business,gauteng,Gauteng Hub,direct,16350.00,fulfilled
+SO-50509,2025-12-04,C1269,Kagiso Shabangu,student-individual,KwaZulu-Natal,KZN Hub,partner_referral,4300.00,fulfilled
+SO-50074,12/06/2024,C1008,Umlazi Comprehensive,school_education,KwaZulu-Natal,KZN Hub,direct,31200.00,fulfilled
+SO-50616,02/04/2026,C1022,Ubuntu Learning Network,NGO / Community,KwaZulu Natal ,KZN Hub,direct,17049.60,fulfilled
+SO-50679,2026-07-25,C1076,Nosipho Shabangu,Student / Individual,gauteng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50809,2026/11/29,C1154,Kagiso Mahlangu,student-individual,Guateng,Gauteng Hub,direct,4300.00,fulfilled
+SO-50029,06/04/2024,C1044,Durban Tax Helpdesk,micro-business, Gauteng ,Gauteng Hub,partner_referral,R 5 920.00,fulfilled
+SO-50717,21/08/2026,C1027,Tomorrow Trust SA,ngo_community,GAUTENG,Gauteng Hub,direct,33024.00,fulfilled
+SO-50085,6-Jul-2024,C1186,Precious Mthembu,Student / Individual,Gauteng,Gauteng Hub,direct,5200.00,fulfilled
+SO-50741,2026-09-04,C1041,QuickPrint Braamfontein,SME,Gauteng,Gauteng Hub,direct,11700.00,fulfilled
+SO-50593,2026-03-07,C1022,Ubuntu Learning Network,NGO,KwaZulu Natal ,KZN Hub,direct,181338.00,fulfilled
+SO-50243,2025/02/09,C1155,Precious Khumalo,Student / Individual,Guateng,Gauteng Hub,direct,3900.00,cancelled
+SO-50032,2024/04/09,C1051,Thuli's Bookkeeping,Micro Business,GP,Gauteng Hub,direct,7400.00,fulfilled
+SO-50039,2024-04-02,C1016,Lenasia Muslim School,school-education,KwaZulu Natal ,KZN Hub,direct,55571.71,fulfilled
+SO-50797,2026/11/28,C1043,Bongani Spaza Connect,micro-business,Gauteng,Gauteng Hub,partner_referral,7200.00,fulfilled
+SO-50705,2026-08-13,C1142,Tshepo Dlamini,Student / Individual,KwaZulu-Natal,KZN Hub,direct,R 2 960.00,fulfilled
+SO-50600,2026-04-12,C1245,Precious Shabangu,Student / Individual,Gauteng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50019,2024-03-11,C1016,Lenasia Muslim School,school-education,KZN,KZN Hub,direct,91540.04,fulfilled
+SO-50049,2024-05-06,C1210,Lerato Baloyi,student_individual,Kwazulu Natal,KZN Hub,direct,"R2,150.00",fulfilled
+SO-50210,2024-12-17,C1029,Inanda Youth Collective,NGO,GP,Gauteng Hub,direct,"R41,439.52",fulfilled
+SO-50795,28/11/2026,C1049,Ethekwini Tutors,micro-business,gauteng,Gauteng Hub,direct,7400.00,fulfilled
+SO-50037,2024-04-25,C1032,Transnet Supplier Dev,CSI,KwaZulu-Natal,KZN Hub,walk_in,120272.00,fulfilled
+SO-50753,2026-09-30,C1027,TOMORROW TRUST SA,NGO,GP,Gauteng Hub,direct,62958.85 ZAR,fulfilled
+SO-50784,14-10-2026,C1047,Pixel Studio Soweto,SME,KwaZulu-Natal,KZN Hub,partner_referral,9300.00,fulfilled
+SO-50164,2024-10-13,C1003,Protea Glen High School,school_education,KwaZulu-Natal,KZN Hub,direct,169344.00 ZAR,fulfilled
+SO-50175,2024/11/27,C1181,Precious Radebe,student-individual,KZN,KZN Hub,walk_in,"R2,150.00",fulfilled
+SO-50703,2026/08/05,C1056,Nosipho Mabaso,Individual,KwaZulu-Natal,KZN Hub,direct,"2,150.00",fulfilled
+SO-50447,2025/10/05,C1143,Lungile Ndlovu,Individual,KwaZulu-Natal,KZN Hub,partner_referral,7800.00,fulfilled
+SO-50183,2024-11-03,C1175,Palesa Dlamini,student-individual,gauteng,Gauteng Hub,direct,6200.00,fulfilled
+SO-50211,2024/12/13,C1020,Digital Bridge Foundation,NGO,gauteng,Gauteng Hub,direct,44816.97,fulfilled
+SO-50570,2026-02-21,C1004,St Augustine College,school_education ,KZ-N,KZN Hub,direct,R 154 572.00,fulfilled
+SO-50130,09/09/2024,C1214,Themba Sithole,Student / Individual,KZN,KZN Hub,direct,5200.00 ZAR,fulfilled
+SO-50602,2026-04-25,C1045,Mbali Catering Services,SME,kwazulu-natal,KZN Hub,direct,R 4 440.00,fulfilled
+SO-50220,2025-01-04,C1051,Thuli's Bookkeeping,micro-business,GP,Gauteng Hub,direct,R 9 300.00,fulfilled
+SO-50046,2024-05-04,C1047,Pixel Studio Soweto,Micro Business,KwaZulu Natal ,KZN Hub,walk_in,10800.00 ZAR,fulfilled
+SO-50502,28-11-2025,C1031,Nedcom Holdings,Corporate CSI,kwazulu-natal,KZN Hub,direct,147888.00,fulfilled
+SO-50142,28-09-2024,,Khanya Youth Development,ngo-community,Gauteng,Gauteng Hub,direct,R 71 388.06,fulfilled
+SO-50334,2025-05-08,C1059,Kagiso Radebe,Student / Individual,KwaZulu-Natal,KZN Hub,direct,10400.00,fulfilled
+SO-50537,02/01/2026,C1042,Nandi Hair & Beauty,SME,gauteng,Gauteng Hub,partner_referral,6200.00,fulfilled
+SO-50733,28/09/2026,C1047,Pixel Studio Soweto,SME,KwaZulu Natal ,KZN Hub,partner_referral,"7,200.00",fulfilled
+SO-50371,2025-06-21,C1035,Vodalink SA,corporate_csi,Guateng,Gauteng Hub,direct,46328.40,fulfilled
+SO-50559,2026-02-12,C1144,Katlego Mthembu,Student / Individual,Gauteng,Gauteng Hub,direct,7400.00,fulfilled
+SO-50088,22-07-2024,C1046,Zola Auto Spares,micro-business,Gauteng,Gauteng Hub,walk_in,5200.00,fulfilled
+SO-50065,13-Jun-2024,C1049,Ethekwini Tutors,SME,GP,Gauteng Hub,direct,7200.00,fulfilled
+SO-50324,28-05-2025,C1042,Nandi Hair & Beauty,micro_business,Gauteng,Gauteng Hub,direct,,fulfilled
+SO-50123,06/09/2024,C1040,Sipho's Internet Cafe,micro-business,GP,Gauteng Hub,direct,"4,440.00",fulfilled
+SO-50787,2026-10-18,C1003,Protea Glen High School,school_education ,KZ-N,KZN Hub,partner_referral,47616.00,fulfilled
+SO-50734,16-09-2026,C1144,Katlego Mthembu,student-individual,Gauteng,Gauteng Hub,direct,"R6,200.00",fulfilled
+SO-50134,20/09/2024,C1287,Precious Nkosi,student_individual,KwaZulu-Natal,KZN Hub,direct,2150.00,fulfilled
+SO-50435,2025/09/21,C1009,Pinetown Boys High,School Education,gauteng,Gauteng Hub,direct,98970.00,fulfilled
+SO-50355,2025-06-10,C1290,Jabulani Molefe,student_individual,Gauteng,Gauteng Hub,direct,"R14,800.00",fulfilled
+SO-50831,2026/11/16,C1019,Reach For A Dream Trust,ngo_community,Gauteng,Gauteng Hub,direct,34114.32,fulfilled
+SO-50394,2025-08-14,C1150,Dineo Radebe,student_individual,Guateng,Gauteng Hub,direct,7400.00,fulfilled
+SO-50688,2026-07-30,C1106,Katlego Mthembu,Individual, Gauteng ,Gauteng Hub,walk_in,"R6,200.00",fulfilled
+SO-50348,2025-06-16,C1225,Katlego Khumalo,Student / Individual,GAUTENG,Gauteng Hub,direct,5450.00,fulfilled
+SO-50072,2024-06-20,C1087,Katlego Mahlangu,Student / Individual,GAUTENG,Gauteng Hub,direct,1480.00,fulfilled
+SO-50687,2026-07-10,C1042,Nandi Hair & Beauty,SME,GAUTENG,Gauteng Hub,direct,"10,400.00",fulfilled
+SO-50437,2025-09-24,C1026,Gift of the Givers Education,ngo_community,GAUTENG,Gauteng Hub,partner_referral,129853.50,fulfilled
+SO-50603,2026/04/24,C1045,Mbali Catering Services,SME,KwaZulu Natal ,KZN Hub,partner_referral,10900.00,fulfilled
+SO-50341,31-05-2025,C1021,Siyakhula Community Trust,NGO / Community,Kwazulu Natal,KZN Hub,walk_in,54912.00,fulfilled
+SO-50274,2025-03-23,C1051,Thuli's Bookkeeping,micro_business,Guateng,Gauteng Hub,direct,11700.00,fulfilled
+SO-50503,09/11/2025,C1026,Gift of the Givers Education,ngo-community,GP,Gauteng Hub,direct,131808.00,fulfilled
+SO-50173,25/11/2024,C1124,Precious Ndlovu,Individual,KwaZulu Natal ,KZN Hub,partner_referral,R 4 300.00,fulfilled
+SO-50138,10-09-2024,C1001,Ikusasa Secondary School,school_education ,Gauteng,Gauteng Hub,direct,106392.00,fulfilled
+SO-50281,20/03/2025,C1045,Mbali Catering Services,SME,KwaZulu-Natal,KZN Hub,partner_referral,3100.00,fulfilled
+SO-50425,2025-09-25,C1046,Zola Auto Spares,micro_business, Gauteng ,Gauteng Hub,direct,5450.00,returned
+SO-50818,2026-11-23,C1045,Mbali Catering Services,micro_business,KZN,KZN Hub,partner_referral,"10,900.00",fulfilled
+SO-50125,17-Sep-2024,C1046,Zola Auto Spares,Micro Business,Gauteng,Gauteng Hub,walk_in,16350.00,fulfilled
+SO-50395,2025-08-22,C1099,Palesa Dlamini,student_individual,KwaZulu Natal ,KZN Hub,direct,"R5,450.00",fulfilled
+SO-50503,09/11/2025,C1026,Gift of the Givers Education,ngo-community,GP,Gauteng Hub,direct,131808.00,fulfilled
+SO-50206,2024-12-04,C1014,Ladysmith High School,school_education ,Gauteng,Gauteng Hub,walk_in,69888.00,fulfilled
+SO-50266,04/03/2025,C1131,Bongani Shabangu,Student / Individual,KZ-N,KZN Hub,direct,5450.00,fulfilled
+SO-50025,29-04-2024,C1217,Sipho Mokoena,Student / Individual,KZ-N,KZN Hub,direct,10400.00,fulfilled
+SO-50400,2025-08-12,C1155,Precious Khumalo,student-individual,GAUTENG,Gauteng Hub,partner_referral,6200.00 ZAR,fulfilled
+SO-50148,2024-10-27,C1075,Anele Radebe,Student / Individual,Guateng,Gauteng Hub,direct,"R2,150.00",fulfilled
+SO-50313,2025-04-10,C1014,Ladysmith High School,school-education,gauteng,Gauteng Hub,direct,127296.00 ZAR,fulfilled
+SO-50167,13-10-2024,C1004,St Augustine College,school-education,kwazulu-natal,KZN Hub,direct,"103,382.14",fulfilled
+SO-50081,2024-07-30,C1245,Precious Shabangu,Individual,GP,Gauteng Hub,partner_referral,6200.00,fulfilled
+SO-50066,2024-06-28,C1045,Mbali Catering Services,Micro Business,Kwazulu Natal,KZN Hub,direct,3600.00,fulfilled
+SO-50467,2025-10-03,C1005,Mandela Park Primary,school_education ,Gauteng,Gauteng Hub,partner_referral,15050.00,fulfilled
+SO-50720,2026-08-02,C1039,Tiger Brands CSI,CSI,KwaZulu Natal ,KZN Hub,partner_referral,129792.00,fulfilled
+SO-50108,2024-08-02,C1041,QuickPrint Braamfontein,Micro Business,Gauteng,Gauteng Hub,direct,"R22,200.00",fulfilled
+SO-50812,12-11-2026,C1117,Nandi Nkosi,student-individual, Gauteng ,Gauteng Hub,partner_referral,5200.00,fulfilled
+SO-50748,7-Sep-2026,C1004,St Augustine College,school_education ,KZ-N,KZN Hub,walk_in,212139.00,fulfilled
+SO-50248,2025-02-21,C1284,Lungile Molefe,Individual,Gauteng,Gauteng Hub,direct,"R7,800.00",fulfilled
+SO-50285,2025-03-13,C1027,Tomorrow Trust SA,ngo_community,gauteng,Gauteng Hub,direct,10360.00,fulfilled
+SO-50472,18/10/2025,C1027,Tomorrow Trust SA,ngo_community,GAUTENG,Gauteng Hub,direct,74407.41,fulfilled
+SO-50189,2024-11-16,C1035,Vodalink SA,Corporate CSI,Gauteng,Gauteng Hub,direct,52320.00,fulfilled
+SO-50770,2026-10-23,C1182,Sipho Khumalo,student-individual,KwaZulu Natal ,KZN Hub,partner_referral,"7,800.00",fulfilled
+SO-50073,2024-06-17,C1272,Katlego Baloyi,Individual,KwaZulu-Natal,KZN Hub,partner_referral,R 7 400.00,fulfilled
+SO-50736,07/09/2026,C1106,Katlego Mthembu,Student / Individual,Gauteng,Gauteng Hub,partner_referral,3600.00,fulfilled
+SO-50381,2025-07-28,C1047,Pixel Studio Soweto,micro_business,KZN,KZN Hub,walk_in,3600.00,fulfilled
+SO-50504,25/11/2025,C1029,Inanda Youth Collective,NGO,Gauteng,Gauteng Hub,direct,105230.26,fulfilled
+SO-50161,2024-10-15,C1021,Siyakhula Community Trust,ngo-community,Kwazulu Natal,KZN Hub,direct,43372.80,cancelled
+SO-50813,2026-11-09,C1045,Mbali Catering Services,SME,KwaZulu-Natal,KZN Hub,direct,7200.00,fulfilled
+SO-50345,2025-05-03,C1022,Ubuntu Learning Network,NGO / Community,Kwazulu Natal,KZN Hub,direct,R 38 613.09,fulfilled
+SO-50373,2025-07-01,C1251,Bongani Mahlangu,Student / Individual,KwaZulu Natal ,KZN Hub,direct,R 3 600.00,fulfilled
+SO-50454,2025/10/06,C1104,Mandla Molefe,student-individual,KwaZulu-Natal,KZN Hub,direct,"R2,150.00",fulfilled
+SO-50731,2026-09-20,C1094,Bongani Sithole,Individual,gauteng,Gauteng Hub,direct,5200.00,fulfilled
+SO-50793,2026-10-11,C1023,Khanya Youth Development,NGO / Community, Gauteng ,Gauteng Hub,direct,R 41 711.61,fulfilled
+SO-50433,2025-09-28,C1050,Blue Sky Logistics CC,Micro Business,KwaZulu Natal ,KZN Hub,direct,8600.00,fulfilled
+SO-50018,04/03/2024,C1010,Chatsworth Secondary,Schools,Kwazulu Natal,KZN Hub,direct,45761.85,fulfilled
+SO-50099,2024-08-10,C1043,Bongani Spaza Connect,Micro Business,Gauteng,Gauteng Hub,direct,7200.00,fulfilled
+SO-50541,2026/01/26,C1046,Zola Auto Spares,Micro Business, Gauteng ,Gauteng Hub,direct,15600.00,fulfilled
+SO-50188,2024-11-02,C1014,Ladysmith High School,Schools,Guateng,Gauteng Hub,direct,74400.00,fulfilled
+SO-50201,07/12/2024,C1237,Dineo Molefe,student_individual,KZN,KZN Hub,direct,10400.00,cancelled
+SO-50463,03/10/2025,C1081,Sibusiso Mahlangu,student-individual,Gauteng,Gauteng Hub,partner_referral,10900.00,fulfilled
+SO-50643,2026-05-19,C1138,Zanele Dlamini,student-individual,Gauteng,Gauteng Hub,direct,3600.00 ZAR,fulfilled
+SO-50269,2025-03-11,C1055,Themba Mahlangu,student_individual,Kwazulu Natal,KZN Hub,direct,"14,800.00",fulfilled
+SO-50775,2026-10-31,C1204,Kagiso Zulu,Individual,kwazulu-natal,KZN Hub,partner_referral,10900.00,fulfilled
+SO-50632,2026-05-06,C1048,Mamelodi Print Shop,SME,Gauteng,Gauteng Hub,partner_referral,9300.00,fulfilled
+SO-50760,2026-10-29,C1041,QuickPrint Braamfontein,micro-business,Guateng,Gauteng Hub,direct,10900.00,fulfilled
+SO-50277,2025-03-02,C1226,Bongani Radebe,Student / Individual,KZ-N,KZN Hub,walk_in,2960.00,fulfilled
+SO-50239,2025/01/02,C1031,Nedcom Holdings,corporate_csi,KwaZulu Natal ,KZN Hub,direct,"R56,624.15",fulfilled
+SO-50357,2025-06-05,C1227,Thabo Mahlangu,student_individual,GAUTENG,Gauteng Hub,partner_referral,R 5 450.00,fulfilled
+SO-50015,2024-03-15,C1008,Umlazi Comprehensive,school_education ,KwaZulu-Natal,KZN Hub,partner_referral,130693.50,fulfilled
+SO-50499,22-Nov-2025,C1028,Zenzele Community Centre,ngo_community,KwaZulu Natal ,KZN Hub,partner_referral,220284.00,fulfilled
+SO-50300,23-04-2025,C1173,Katlego Nkosi,student_individual,gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50512,2025-12-23,C1040,Sipho's Internet Cafe,micro-business,Gauteng,Gauteng Hub,direct,R 20 800.00,fulfilled
+SO-50630,18/05/2026,C1046,Zola Auto Spares,Micro Business,Gauteng,Gauteng Hub,partner_referral,3900.00,fulfilled
+SO-50651,16/05/2026,C1002,Thembalihle Primary,school-education,KZ-N,KZN Hub,direct,55294.19,fulfilled
+SO-50186,2-Nov-2024,C1001,Ikusasa Secondary School,school_education,gauteng,Gauteng Hub,walk_in,67054.40,fulfilled
+SO-50114,23/08/2024,C1025,Masakhane Skills Hub,NGO,KwaZulu-Natal,KZN Hub,partner_referral,8880.00,fulfilled
+SO-50263,2025/02/13,C1030,Hope Rising NPC,ngo_community,GAUTENG,Gauteng Hub,direct,252495.00,fulfilled
+SO-50456,24-10-2025,C1049,Ethekwini Tutors,micro_business,Gauteng,Gauteng Hub,direct,"10,900.00",fulfilled
+SO-50219,2025/01/28,C1079,Precious Nkosi,student-individual,Gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50306,2025-04-05,C1044,Durban Tax Helpdesk,Micro Business,Gauteng,Gauteng Hub,direct,"R7,200.00",fulfilled
+SO-50508,2025/12/27,C1051,Thuli's Bookkeeping,micro-business,Gauteng,Gauteng Hub,direct,7400.00,fulfilled
+SO-50543,13/01/2026,C1140,Palesa Shabangu,Individual,KwaZulu Natal ,KZN Hub,direct,10400.00,fulfilled
+SO-50446,15/10/2025,C1147,Sipho Mabaso,student_individual,Gauteng,Gauteng Hub,direct,5450.00,fulfilled
+SO-50101,2024-08-02,C1046,Zola Auto Spares,micro_business,Guateng,Gauteng Hub,walk_in,9300.00,fulfilled
+SO-50623,2026/05/24,C1077,Bongani Ndlovu,student-individual,Guateng,Gauteng Hub,direct,R 14 800.00,fulfilled
+SO-50182,2024-11-20,C1047,Pixel Studio Soweto,SME,Kwazulu Natal,KZN Hub,partner_referral,10900.00,fulfilled
+SO-50075,2024-06-07,C1037,Alexander Forbes CSI,corporate_csi,Gauteng,Gauteng Hub,direct,78864.00,fulfilled
+SO-50662,2026/06/03,C1092,Mandla Mokoena,student_individual,GAUTENG,Gauteng Hub,walk_in,3100.00,fulfilled
+SO-50278,2025-03-05,C1083,Lungile Radebe,student-individual,KwaZulu Natal ,KZN Hub,direct,3600.00,fulfilled
+SO-50791,2026-10-29,C1029,Inanda Youth Collective,NGO / Community,Gauteng,Gauteng Hub,partner_referral,138000.00,fulfilled
+SO-50382,2025-07-16,C1121,Nandi Molefe,student-individual,KZ-N,KZN Hub,direct,14800.00,fulfilled
+SO-50483,2025-11-03,C1267,Lerato Nkosi,student_individual,KwaZulu-Natal,KZN Hub,direct,"R7,400.00",fulfilled
+SO-50325,2025-05-05,C1113,Jabulani Radebe,Individual, Gauteng ,Gauteng Hub,partner_referral,R 3 600.00,cancelled
+SO-50366,27-Jun-2025,C1012,Tembisa West Primary,school_education,GP,Gauteng Hub,direct,50600.00,fulfilled
+SO-50192,2024-11-21,C1006,Rosebank Girls High,school_education,Guateng,Gauteng Hub,direct,R 35 533.20,fulfilled
+SO-50545,2026-01-04,C1010,Chatsworth Secondary,School Education,KZN,KZN Hub,direct,"R63,936.00",fulfilled
+SO-50481,2025-11-11,C1237,Dineo Molefe,Student / Individual,KwaZulu-Natal,KZN Hub,direct,1480.00,fulfilled
+SO-50530,2026-01-12,C1132,Katlego Radebe,Student / Individual,gauteng,Gauteng Hub,walk_in,6200.00,fulfilled
+SO-50450,05-10-2025,C1253,Precious Mokoena,student-individual,KwaZulu-Natal,KZN Hub,partner_referral,2960.00,fulfilled
+SO-50279,15-Mar-2025,C1049,Ethekwini Tutors,micro-business,gauteng,Gauteng Hub,direct,5920.00,fulfilled
+SO-50626,2026/05/30,C1250,Jabulani Sithole,Individual,gauteng,Gauteng Hub,partner_referral,R 2 960.00,fulfilled
+SO-50171,2024-11-06,C1040,Sipho's Internet Cafe,micro-business,Gauteng,Gauteng Hub,direct,6200.00,fulfilled
+SO-50194,2024-11-07,C1009,Pinetown Boys High,school-education,Gauteng,Gauteng Hub,direct,91647.09,fulfilled
+SO-50238,2025-01-27,C1036,Bidvest Facilities,corporate_csi,KwaZulu-Natal,KZN Hub,direct,"37,575.39",fulfilled
+SO-50288,2025-03-08,C1002,Thembalihle Primary,school-education,KwaZulu Natal ,KZN Hub,direct,71011.99,fulfilled
+SO-50385,2025-07-22,C1008,Umlazi Comprehensive,school-education,Kwazulu Natal,KZN Hub,walk_in,164352.00,fulfilled
+SO-50057,2024-05-31,C1034,Standard Mutual Group,CSI,GAUTENG,Gauteng Hub,direct,37325.92,fulfilled
+SO-50650,2026-05-28,C1004,St Augustine College,Schools,KwaZulu Natal ,KZN Hub,direct,55455.99,fulfilled
+SO-50803,21/11/2026,C1051,Thuli's Bookkeeping,micro-business,Guateng,Gauteng Hub,direct,8600.00,fulfilled
+SO-50106,2024-08-31,C1233,Anele Ndlovu,student_individual,GAUTENG,Gauteng Hub,direct,7200.00,fulfilled
+SO-50172,2024-11-11,C1077,Bongani Ndlovu,Individual,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50743,2026-09-16,C1143,Lungile Ndlovu,Student / Individual,kwazulu-natal,KZN Hub,walk_in,"R3,100.00",fulfilled
+SO-50014,2024/03/09,C1139,Mandla Mahlangu,student-individual,GAUTENG,Gauteng Hub,direct,7800.00,fulfilled
+SO-50568,2026-02-07,C1023,Khanya Youth Development,NGO,Gauteng,Gauteng Hub,direct,170766.00,fulfilled
+SO-50659,2026-06-03,C1042,Nandi Hair & Beauty,micro-business,Gauteng,Gauteng Hub,direct,6200.00,fulfilled
+SO-50390,2025/08/13,C1264,Kagiso Zulu,student-individual,Gauteng,Gauteng Hub,walk_in,3600.00,fulfilled
+SO-50179,16-Nov-2024,C1247,Sibusiso Khumalo,student-individual,KZN,KZN Hub,direct,14800.00,fulfilled
+SO-50077,10-06-2024,C1016,Lenasia Muslim School,School Education,Kwazulu Natal,KZN Hub,walk_in,109286.40,fulfilled
+SO-50517,2025-12-20,C1001,Ikusasa Secondary School,School Education,gauteng,Gauteng Hub,direct,31200.00,fulfilled
+SO-50772,2026-10-10,C1148,Lerato Dlamini,student-individual,Guateng,Gauteng Hub,partner_referral,7800.00 ZAR,fulfilled
+SO-50619,2026-04-16,C1035,Vodalink SA,Corporate CSI, Gauteng ,Gauteng Hub,walk_in,151018.00,fulfilled
+SO-50080,20/07/2024,C1050,Blue Sky Logistics CC,SME,KwaZulu-Natal,KZN Hub,partner_referral,29600.00,fulfilled
+SO-50083,2024-07-30,C1270,Tshepo Mabaso,Student / Individual,GP,Gauteng Hub,direct,14800.00,fulfilled
+SO-50516,31-Dec-2025,C1179,Nandi Mokoena,Individual,gauteng,Gauteng Hub,direct,R 5 450.00,fulfilled
+SO-50084,31-07-2024,C1203,Nosipho Zulu,Student / Individual,Gauteng,Gauteng Hub,direct,R 6 200.00,fulfilled
+SO-50359,2025/06/28,C1202,Themba Khumalo,student-individual,KZ-N,KZN Hub,direct,5450.00,fulfilled
+SO-50367,2025-06-17,C1023,Khanya Youth Development,ngo_community,gauteng,Gauteng Hub,walk_in,10360.00,fulfilled
+SO-50150,17/10/2024,C1120,Sibusiso Ndlovu,Student / Individual,GAUTENG,Gauteng Hub,direct,2150.00,fulfilled
+SO-50742,20-Sep-2026,C1200,Themba Mthembu,student_individual,GAUTENG,Gauteng Hub,partner_referral,2960.00,fulfilled
+SO-50133,2024-09-03,C1202,Themba Khumalo,student_individual,KZ-N,KZN Hub,partner_referral,5200.00,fulfilled
+SO-50785,2026-10-16,C1021,Siyakhula Community Trust,NGO / Community,KwaZulu Natal ,KZN Hub,direct,177227.00,fulfilled
+SO-50804,2026/11/23,C1124,Precious Ndlovu,student-individual,KwaZulu-Natal,KZN Hub,direct,3600.00 ZAR,fulfilled
+SO-50244,2025/02/04,C1137,Refilwe Mahlangu,student-individual,Kwazulu Natal,KZN Hub,walk_in,7400.00,fulfilled
+SO-50666,2026/06/12,C1016,Lenasia Muslim School,school-education,Kwazulu Natal,KZN Hub,walk_in,82600.00 ZAR,fulfilled
+SO-50549,22-01-2026,C1032,Transnet Supplier Dev,CSI,KwaZulu Natal ,KZN Hub,direct,78384.00,cancelled
+SO-50058,2024/05/02,C1013,Hillcrest Prep,school-education,Guateng,Gauteng Hub,direct,"R74,450.23",fulfilled
+SO-50674,19-07-2026,C1050,Blue Sky Logistics CC,Micro Business,KZN,KZN Hub,direct,7200.00,fulfilled
+SO-50677,2026-07-19,C1239,Mandla Zulu,Individual,KwaZulu Natal ,KZN Hub,direct,5450.00,fulfilled
+SO-50052,2024-05-11,C1139,Mandla Mahlangu,student-individual,Gauteng,Gauteng Hub,partner_referral,2960.00,fulfilled
+SO-50689,12-07-2026,C1007,Vukuzakhe Secondary,school_education ,Guateng,Gauteng Hub,partner_referral,71040.00,fulfilled
+SO-50197,2024-12-02,C1080,Tshepo Baloyi,student-individual,GP,Gauteng Hub,direct,R 4 300.00,fulfilled
+SO-50479,13-Nov-2025,C1185,Refilwe Dlamini,student_individual,Gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50536,2026-01-05,C1089,Lungile Mahlangu,Individual,GP,Gauteng Hub,partner_referral,"10,400.00",fulfilled
+SO-50708,15/08/2026,C1220,Katlego Radebe,student-individual,Gauteng,Gauteng Hub,direct,7400.00,fulfilled
+SO-50701,2026-08-21,C1044,Durban Tax Helpdesk,micro-business,gauteng,Gauteng Hub,partner_referral,"R3,900.00",fulfilled
+SO-50214,2025-01-08,C1254,Themba Zulu,student_individual,KwaZulu Natal ,KZN Hub,direct,7200.00,fulfilled
+SO-50532,13-01-2026,C1108,Nosipho Dlamini,Student / Individual,KwaZulu-Natal,KZN Hub,partner_referral,"5,450.00",fulfilled
+SO-50047,05-05-2024,C1279,Lerato Mthembu,student_individual,GP,Gauteng Hub,direct,"6,200.00",fulfilled
+SO-50756,24/10/2026,C1227,Thabo Mahlangu,Individual,Gauteng,Gauteng Hub,walk_in,R 3 100.00,cancelled
+SO-50781,10/10/2026,C1290,Jabulani Molefe,Individual,GAUTENG,Gauteng Hub,walk_in,10900.00,fulfilled
+SO-50628,2026-05-04,C1131,Bongani Shabangu,student-individual,kwazulu-natal,KZN Hub,direct,3900.00,fulfilled
+SO-50667,26/06/2026,C1016,Lenasia Muslim School,school-education,KwaZulu Natal ,KZN Hub,direct,"R52,000.00",fulfilled
+SO-50393,2025-08-04,C1171,Zanele Radebe,student_individual,Gauteng,Gauteng Hub,partner_referral,"R10,900.00",fulfilled
+SO-50225,2025-01-24,C1044,Durban Tax Helpdesk,Micro Business, Gauteng ,Gauteng Hub,direct,3900.00,fulfilled
+SO-50670,06-06-2026,C1027,Tomorrow Trust SA,NGO,GAUTENG,Gauteng Hub,direct,55692.77,fulfilled
+SO-50416,3-Aug-2025,C1030,Hope Rising NPC,ngo_community,Gauteng,Gauteng Hub,direct,"R84,079.52",fulfilled
+SO-50162,25/10/2024,C1018,Midrand Learning Centre,Schools,KwaZulu-Natal,KZN Hub,direct,"14,208.00",fulfilled
+SO-50595,2026-03-25,C1021,Siyakhula Community Trust,NGO / Community,KwaZulu Natal ,KZN Hub,direct,"R51,352.48",fulfilled
+SO-50751,2026-09-08,C1036,Bidvest Facilities,Corporate CSI,kwazulu-natal,KZN Hub,walk_in,"R70,100.00",fulfilled
+SO-50569,2026-02-03,C1002,Thembalihle Primary,Schools,KwaZulu-Natal,KZN Hub,direct,59690.00,fulfilled
+SO-50691,2026-07-04,C1026,Gift of the Givers Education,NGO / Community,Guateng,Gauteng Hub,direct,315726.00 ZAR,fulfilled
+SO-50715,2026-08-12,C1046,Zola Auto Spares,micro-business,gauteng,Gauteng Hub,direct,R 14 400.00,fulfilled
+SO-50232,01/01/2025,C1032,Transnet Supplier Dev,corporate_csi,KwaZulu-Natal,KZN Hub,direct,32700.00,fulfilled
+SO-50601,2026-04-20,C1048,Mamelodi Print Shop,SME,GAUTENG,Gauteng Hub,walk_in,"10,800.00",fulfilled
+SO-50634,22-05-2026,C1237,Dineo Molefe,student_individual,KwaZulu-Natal,KZN Hub,direct,6200.00,fulfilled
+SO-50767,2026-10-28,C1042,Nandi Hair & Beauty,Micro Business,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50681,20-07-2026,C1117,Nandi Nkosi,student_individual,GAUTENG,Gauteng Hub,direct,2960.00,fulfilled
+SO-50119,2024-08-04,C1022,Ubuntu Learning Network,ngo_community,KwaZulu-Natal,KZN Hub,direct,76880.55 ZAR,fulfilled
+SO-50507,2025-12-16,C1155,Precious Khumalo,student-individual,Gauteng,Gauteng Hub,direct,"R3,900.00",fulfilled
+SO-50271,2025-03-18,C1054,Thabo Dlamini,student_individual,Guateng,Gauteng Hub,partner_referral,"R10,400.00",fulfilled
+SO-50402,2025-08-07,C1064,Sibusiso Ndlovu,Individual,GAUTENG,Gauteng Hub,direct,R 2 960.00,fulfilled
+SO-50127,12/09/2024,C1147,Sipho Mabaso,Individual,GP,Gauteng Hub,partner_referral,1480.00 ZAR,fulfilled
+SO-50034,2024-04-23,,Vodalink SA,Corporate CSI,Gauteng,Gauteng Hub,partner_referral,41600.00 ZAR,fulfilled
+SO-50612,08/04/2026,C1163,Bongani Baloyi,Individual,KwaZulu-Natal,KZN Hub,direct,3900.00,fulfilled
+SO-50354,22-Jun-2025,C1120,Sibusiso Ndlovu,Individual,Gauteng,Gauteng Hub,direct,6200.00,fulfilled
+SO-50289,2025-03-16,C1005,Mandela Park Primary,school_education ,gauteng,Gauteng Hub,direct,"86,982.31",fulfilled
+SO-50614,12-Apr-2026,C1008,Umlazi Comprehensive,school-education,KZN,KZN Hub,partner_referral,R 115 455.00,fulfilled
+SO-50217,2025-01-29,C1082,Refilwe Radebe,Individual,KZ-N,KZN Hub,partner_referral,"3,900.00",fulfilled
+SO-50082,2024-07-02,C1260,Ayanda Sithole,Student / Individual,Gauteng,Gauteng Hub,direct,4300.00,fulfilled
+SO-50213,2025/01/06,C1208,Nosipho Mahlangu,student_individual,KZN,KZN Hub,direct,2960.00,fulfilled
+SO-50093,03-07-2024,C1006,Rosebank Girls High,school_education ,Gauteng,Gauteng Hub,walk_in,82992.00,cancelled
+SO-50303,23/04/2025,C1183,Nandi Mthembu,student_individual,KwaZulu-Natal,KZN Hub,direct,3100.00,fulfilled
+SO-50824,09-11-2026,C1032,Transnet Supplier Dev,corporate-csi,Kwazulu Natal,KZN Hub,direct,73500.00,fulfilled
+SO-50696,2026-08-18,C1050,Blue Sky Logistics CC,micro_business,KwaZulu-Natal,KZN Hub,walk_in,6200.00,fulfilled
+SO-50653,10/06/2026,C1051,Thuli's Bookkeeping,micro_business,Gauteng,Gauteng Hub,direct,R 22 200.00,fulfilled
+SO-50822,05/11/2026,C1040,Sipho's Internet Cafe,micro_business, Gauteng ,Gauteng Hub,direct,29600.00,fulfilled
+SO-50779,2026/10/14,C1173,Katlego Nkosi,Individual,Gauteng,Gauteng Hub,direct,R 1 480.00,fulfilled
+SO-50590,2026/03/06,C1033,Sasol CSI Office,corporate_csi,GAUTENG,Gauteng Hub,direct,R 57 468.00,fulfilled
+SO-50832,25-11-2026,C1013,Hillcrest Prep,school_education ,Gauteng,Gauteng Hub,direct,R 106 779.86,fulfilled
+SO-50012,2024-03-06,,Anele Zulu,student_individual,GP,Gauteng Hub,direct,1480.00,fulfilled
+SO-50421,2025-09-06,C1153,Palesa Baloyi,Student / Individual, Gauteng ,Gauteng Hub,direct,10400.00,fulfilled
+SO-50579,29/03/2026,C1050,Blue Sky Logistics CC,micro-business,kwazulu-natal,KZN Hub,direct,6200.00,fulfilled
+SO-50100,2024-08-11,C1044,Durban Tax Helpdesk,SME,GAUTENG,Gauteng Hub,direct,5200.00,fulfilled
+SO-50310,06/04/2025,C1033,Sasol CSI Office,corporate_csi,GAUTENG,Gauteng Hub,direct,146582.40,fulfilled
+SO-50732,2026-09-27,C1047,Pixel Studio Soweto,micro-business,KwaZulu-Natal,KZN Hub,direct,4300.00,fulfilled
+SO-50728,2026-09-28,C1062,Lungile Mokoena,student-individual,Gauteng,Gauteng Hub,direct,1480.00,fulfilled
+SO-50118,2024-08-02,C1035,Vodalink SA,Corporate CSI,Guateng,Gauteng Hub,direct,44707.09,fulfilled
+SO-50384,2025-07-12,C1043,Bongani Spaza Connect,micro_business,gauteng,Gauteng Hub,direct,"R15,600.00",fulfilled
+SO-50428,2025-09-06,C1049,Ethekwini Tutors,SME,Guateng,Gauteng Hub,partner_referral,"R8,600.00",fulfilled
+SO-50095,2024-07-17,C1013,Hillcrest Prep,Schools,Gauteng,Gauteng Hub,direct,107784.00,fulfilled
+SO-50388,2025-07-26,C1007,Vukuzakhe Secondary,school_education ,Gauteng,Gauteng Hub,direct,55090.40,fulfilled
+SO-50241,15-02-2025,C1281,Tshepo Zulu,student-individual,KZ-N,KZN Hub,partner_referral,3600.00,fulfilled
+SO-50798,2026-11-05,C1042,Nandi Hair & Beauty,micro-business,Guateng,Gauteng Hub,direct,16350.00,fulfilled
+SO-50092,2024/07/09,C1015,Alexandra Technical High,Schools, Gauteng ,Gauteng Hub,partner_referral,50762.00,fulfilled
+SO-50511,2025-12-01,C1045,Mbali Catering Services,micro_business,Kwazulu Natal,KZN Hub,direct,11700.00,fulfilled
+SO-50422,2025-09-03,C1226,Bongani Radebe,Student / Individual,Kwazulu Natal,KZN Hub,partner_referral,3900.00,fulfilled
+SO-50158,2024-10-14,C1285,Kagiso Mthembu,Student / Individual,KwaZulu-Natal,KZN Hub,partner_referral,10400.00,fulfilled
+SO-50473,2025-11-04,C1276,Bongani Mthembu,Student / Individual,gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50637,2026-05-26,C1111,Zanele Ndlovu,student-individual,gauteng,Gauteng Hub,partner_referral,5450.00,fulfilled
+SO-50064,2024-06-02,C1168,Dineo Shabangu,Individual,gauteng,Gauteng Hub,walk_in,5200.00,fulfilled
+SO-50344,2025-05-31,C1011,Soweto Science Academy,Schools,KZN,KZN Hub,direct,65199.78,fulfilled
+SO-50764,2026-10-15,C1042,Nandi Hair & Beauty,SME,Guateng,Gauteng Hub,direct,6450.00,fulfilled
+SO-50558,14-02-2026,C1099,Palesa Dlamini,student_individual,KwaZulu-Natal,KZN Hub,direct,2150.00,fulfilled
+SO-50030,13-Apr-2024,C1153,Palesa Baloyi,Individual, Gauteng ,Gauteng Hub,walk_in,3600.00,fulfilled
+SO-50723,2026-09-10,C1190,Dineo Sithole,Student / Individual,Gauteng,Gauteng Hub,direct,"R4,300.00",fulfilled
+SO-50480,16/11/2025,C1107,Thabo Sithole,student_individual,gauteng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50680,2026-07-23,C1094,Bongani Sithole,student-individual,Gauteng,Gauteng Hub,partner_referral,"R2,150.00",fulfilled
+SO-50542,2026-01-28,C1133,Katlego Baloyi,Individual,Guateng,Gauteng Hub,direct,2150.00,fulfilled
+SO-50739,30-09-2026,C1063,Sibusiso Ndlovu,Student / Individual,Gauteng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50204,2024/12/30,C1034,Standard Mutual Group,Corporate CSI,Gauteng,Gauteng Hub,direct,15500.00,fulfilled
+SO-50660,2026-06-30,C1040,Sipho's Internet Cafe,micro_business,Guateng,Gauteng Hub,partner_referral,10800.00,fulfilled
+SO-50004,2024-03-31,C1273,Sipho Dlamini,Student / Individual,KwaZulu-Natal,KZN Hub,direct,1480.00,fulfilled
+SO-50398,5-Aug-2025,C1047,Pixel Studio Soweto,Micro Business,KZ-N,KZN Hub,direct,8600.00,fulfilled
+SO-50776,2026-10-27,C1046,Zola Auto Spares,micro-business,Gauteng,Gauteng Hub,partner_referral,R 6 200.00,fulfilled
+SO-50683,2026-07-09,C1186,Precious Mthembu,Individual,Gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50411,2025-08-12,C1005,Mandela Park Primary,school_education ,GP,Gauteng Hub,direct,84864.00,fulfilled
+SO-50377,2025-07-11,C1048,Mamelodi Print Shop,Micro Business,Guateng,Gauteng Hub,walk_in,10900.00,fulfilled
+SO-50122,2024-09-13,C1151,Jabulani Molefe,student-individual,Gauteng,Gauteng Hub,direct,1480.00,returned
+SO-50404,2025-08-15,C1135,Dineo Zulu,Individual, Gauteng ,Gauteng Hub,direct,"R7,400.00",fulfilled
+SO-50245,28/02/2025,C1139,Mandla Mahlangu,student_individual,GAUTENG,Gauteng Hub,partner_referral,3100.00,fulfilled
+SO-50695,27-Jul-2026,C1038,Discovery Foundation,Corporate CSI,KwaZulu Natal ,KZN Hub,direct,"R75,730.53",fulfilled
+SO-50599,2026/04/11,C1045,Mbali Catering Services,micro_business,KwaZulu-Natal,KZN Hub,direct,20800.00,fulfilled
+SO-50520,18-12-2025,C1023,Khanya Youth Development,ngo_community,Guateng,Gauteng Hub,direct,82176.00,fulfilled
+SO-50534,2026-01-12,C1048,Mamelodi Print Shop,SME,GAUTENG,Gauteng Hub,direct,14800.00,fulfilled
+SO-50468,2025/10/19,C1029,Inanda Youth Collective,NGO / Community,Gauteng,Gauteng Hub,partner_referral,96580.00,fulfilled
+SO-50103,2024-08-01,C1081,Sibusiso Mahlangu,student_individual,GAUTENG,Gauteng Hub,direct,3900.00,fulfilled
+SO-50505,23-11-2025,C1017,KwaMashu Secondary,school_education ,GP,Gauteng Hub,direct,"97,035.18",fulfilled
+SO-50782,2026-10-30,C1045,Mbali Catering Services,SME,KwaZulu-Natal,KZN Hub,direct,,fulfilled
+SO-50778,2026-10-02,C1120,Sibusiso Ndlovu,Individual,Gauteng,Gauteng Hub,direct,10900.00,fulfilled
+SO-50332,22/05/2025,C1248,Zanele Baloyi,student_individual,gauteng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50754,04-09-2026,C1037,Alexander Forbes CSI,CSI,Gauteng,Gauteng Hub,direct,42547.67 ZAR,fulfilled
+SO-50339,24-05-2025,C1022,Ubuntu Learning Network,ngo_community,kwazulu-natal,KZN Hub,partner_referral,127000.60,fulfilled
+SO-50071,2024-06-06,C1267,Lerato Nkosi,student_individual,kwazulu-natal,KZN Hub,direct,10400.00,fulfilled
+SO-50061,2024/06/12,C1203,Nosipho Zulu,Individual,GP,Gauteng Hub,partner_referral,3100.00,fulfilled
+SO-50638,2026-05-07,C1270,Tshepo Mabaso,Individual,GP,Gauteng Hub,direct,R 3 100.00,fulfilled
+SO-50319,2025/05/06,C1040,Sipho's Internet Cafe,micro-business,GAUTENG,Gauteng Hub,direct,7800.00 ZAR,fulfilled
+SO-50111,19/08/2024,C1047,Pixel Studio Soweto,SME,Kwazulu Natal,KZN Hub,direct,"R3,600.00",fulfilled
+SO-50327,2025/05/13,C1214,Themba Sithole,student-individual,KZ-N,KZN Hub,partner_referral,,fulfilled
+SO-50293,2025/04/08,C1088,Zanele Mabaso,Student / Individual,gauteng,Gauteng Hub,direct,R 3 900.00,fulfilled
+SO-50575,29-03-2026,C1277,Lerato Mahlangu,student_individual,kwazulu-natal,KZN Hub,walk_in,4300.00,fulfilled
+SO-50826,25/11/2026,C1015,Alexandra Technical High,School Education,Guateng,Gauteng Hub,direct,197472.00,fulfilled
+SO-50299,2025/04/25,C1224,Dineo Mabaso,student-individual,GP,Gauteng Hub,partner_referral,5450.00,fulfilled
+SO-50544,2026-01-31,C1002,Thembalihle Primary,school-education,kwazulu-natal,KZN Hub,direct,127872.00 ZAR,fulfilled
+SO-50250,20-02-2025,C1221,Palesa Shabangu,student-individual, Gauteng ,Gauteng Hub,partner_referral,R 6 200.00,fulfilled
+SO-50786,12/10/2026,C1019,Reach For A Dream Trust,ngo_community,GAUTENG,Gauteng Hub,direct,"63,528.00",fulfilled
+SO-50409,2025-08-05,C1033,Sasol CSI Office,corporate-csi,Guateng,Gauteng Hub,partner_referral,36296.00 ZAR,fulfilled
+SO-50105,27/08/2024,C1136,Dineo Shabangu,Student / Individual,KZN,KZN Hub,direct,R 3 100.00,fulfilled
+SO-50060,27/06/2024,C1040,Sipho's Internet Cafe,SME,gauteng,Gauteng Hub,direct,7800.00,fulfilled
+SO-50405,2025-08-30,,Palesa Mabaso,student_individual,gauteng,Gauteng Hub,direct,6200.00,fulfilled
+SO-50573,2026-03-15,C1040,Sipho's Internet Cafe,micro-business,Guateng,Gauteng Hub,partner_referral,R 3 900.00,fulfilled
+SO-50574,9-Mar-2026,C1115,Tshepo Sithole,student-individual,Gauteng,Gauteng Hub,direct,3600.00,fulfilled
+SO-50773,12-Oct-2026,C1259,Refilwe Sithole,Student / Individual,Gauteng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50572,2026-02-28,C1015,Alexandra Technical High,Schools,gauteng,Gauteng Hub,direct,73804.90,fulfilled
+SO-50401,17-08-2025,C1164,Katlego Radebe,Individual,KwaZulu Natal ,KZN Hub,direct,10400.00,fulfilled
+SO-50090,2024-07-17,C1210,Lerato Baloyi,student_individual,KwaZulu-Natal,KZN Hub,partner_referral,2960.00,fulfilled
+SO-50485,2025/11/01,C1047,Pixel Studio Soweto,micro-business,KwaZulu Natal ,KZN Hub,partner_referral,10400.00,fulfilled
+SO-50656,27-06-2026,C1068,Lerato Shabangu,Student / Individual, Gauteng ,Gauteng Hub,direct,3900.00,fulfilled
+SO-50710,16-Aug-2026,C1040,Sipho's Internet Cafe,micro-business,Gauteng,Gauteng Hub,direct,6200.00,fulfilled
+SO-50515,2025-12-22,C1218,Thabo Ndlovu,student_individual,GAUTENG,Gauteng Hub,partner_referral,3600.00,fulfilled
+SO-50218,2025-01-21,C1048,Mamelodi Print Shop,Micro Business,Gauteng,Gauteng Hub,direct,"10,800.00",fulfilled
+SO-50168,29/11/2024,C1044,Durban Tax Helpdesk,micro_business,gauteng,Gauteng Hub,walk_in,5920.00,fulfilled
+SO-50766,2026-10-25,C1247,Sibusiso Khumalo,Student / Individual,KZN,KZN Hub,walk_in,3900.00,fulfilled
+SO-50231,2025-01-31,C1016,Lenasia Muslim School,School Education,KZ-N,KZN Hub,direct,36400.00,fulfilled
+SO-50203,2024-12-31,C1265,Anele Sithole,Student / Individual,KwaZulu-Natal,KZN Hub,direct,"5,450.00",fulfilled
+SO-50336,2025-05-03,C1059,Kagiso Radebe,Individual,kwazulu-natal,KZN Hub,direct,4300.00,fulfilled
+SO-50578,2026-03-17,C1043,Bongani Spaza Connect,micro_business,gauteng,Gauteng Hub,direct,9300.00,returned
+SO-50556,2026/02/12,C1122,Nandi Radebe,student_individual,KZ-N,KZN Hub,direct,5200.00,fulfilled
+SO-50607,2026-04-25,C1265,Anele Sithole,Individual,KwaZulu-Natal,KZN Hub,direct,"R3,900.00",fulfilled
+SO-50555,2026-02-21,C1128,Nandi Zulu,Individual,Kwazulu Natal,KZN Hub,direct,7200.00,fulfilled
+SO-50096,2024-07-30,C1030,Hope Rising NPC,NGO,Gauteng,Gauteng Hub,walk_in,242580.00,fulfilled
+SO-50051,2024-05-28,C1201,Refilwe Dlamini,Student / Individual,GAUTENG,Gauteng Hub,direct,7800.00,fulfilled
+SO-50466,2025-10-29,C1016,Lenasia Muslim School,School Education,Kwazulu Natal,KZN Hub,walk_in,139572.00,fulfilled
+SO-50609,11/04/2026,C1055,Themba Mahlangu,Individual,KwaZulu-Natal,KZN Hub,partner_referral,2960.00,fulfilled
+SO-50413,31-Aug-2025,C1013,Hillcrest Prep,school_education , Gauteng ,Gauteng Hub,direct,32400.00,fulfilled
+SO-50202,2024-12-16,C1285,Kagiso Mthembu,Student / Individual,Kwazulu Natal,KZN Hub,partner_referral,3900.00,fulfilled
+SO-50533,2026-01-25,C1116,Lungile Radebe,Student / Individual,KZN,KZN Hub,walk_in,5200.00,fulfilled
+SO-50713,22-08-2026,C1043,Bongani Spaza Connect,micro-business,GAUTENG,Gauteng Hub,direct,3100.00,fulfilled
+SO-50086,2024-07-18,C1212,Lungile Ndlovu,student_individual,kwazulu-natal,KZN Hub,direct,R 10 900.00,fulfilled
+SO-50070,2024-06-02,C1071,Lerato Mabaso,Student / Individual,KZ-N,KZN Hub,direct,2150.00,fulfilled
+SO-50062,2024-06-30,C1042,Nandi Hair & Beauty,SME,Gauteng,Gauteng Hub,walk_in,21800.00,fulfilled
+SO-50724,22/09/2026,C1272,Katlego Baloyi,Individual,KZN,KZN Hub,partner_referral,4300.00,fulfilled
+SO-50396,2025-08-25,C1136,Dineo Shabangu,student-individual,KwaZulu Natal ,KZN Hub,partner_referral,5450.00,fulfilled
+SO-50260,2025-02-03,C1006,Rosebank Girls High,school-education,Gauteng,Gauteng Hub,walk_in,38361.60,fulfilled
+SO-50693,12-Jul-2026,C1004,St Augustine College,Schools,KZN,KZN Hub,direct,34690.24,fulfilled
+SO-50476,2025-11-09,C1289,Anele Nkosi,Individual,KwaZulu-Natal,KZN Hub,direct,4300.00,fulfilled
+SO-50594,2026-03-16,C1037,Alexander Forbes CSI,Corporate CSI,Gauteng,Gauteng Hub,direct,R 100 399.33,fulfilled
+SO-50780,2026-10-22,C1081,Sibusiso Mahlangu,student-individual,GAUTENG,Gauteng Hub,direct,1480.00,fulfilled
+SO-50527,2026-01-24,C1049,Ethekwini Tutors,SME,Gauteng,Gauteng Hub,direct,7400.00,returned
+SO-50635,2026/05/16,C1134,Anele Zulu,Student / Individual,Gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50633,2026-05-04,C1141,Nomsa Baloyi,Student / Individual,GP,Gauteng Hub,direct,"3,900.00",fulfilled
+SO-50159,22/10/2024,C1041,QuickPrint Braamfontein,micro-business,Gauteng,Gauteng Hub,direct,"R8,600.00",fulfilled
+SO-50358,2025-06-06,C1127,Kagiso Baloyi,student_individual,Gauteng,Gauteng Hub,direct,3900.00,fulfilled
+SO-50727,2026/09/17,C1261,Lerato Khumalo,Individual,gauteng,Gauteng Hub,direct,3100.00,fulfilled
+SO-50603,2026/04/24,C1045,Mbali Catering Services,SME,KwaZulu Natal ,KZN Hub,partner_referral,10900.00,fulfilled
+SO-50692,2026-07-04,C1005,Mandela Park Primary,school-education,GAUTENG,Gauteng Hub,direct,"R35,010.05",fulfilled
+SO-50827,2026-11-15,C1025,Masakhane Skills Hub,ngo_community,KwaZulu Natal ,KZN Hub,direct,201791.40,fulfilled
+SO-50709,2026-08-13,C1238,Lerato Nkosi,Student / Individual,gauteng,Gauteng Hub,direct,2960.00,fulfilled
+SO-50777,2026-10-24,C1095,Mandla Radebe,Individual,Gauteng,Gauteng Hub,partner_referral,2150.00,fulfilled
+SO-50120,2024-09-27,C1271,Ayanda Mokoena,student_individual,Gauteng,Gauteng Hub,direct,7200.00,fulfilled
+SO-50587,4-Mar-2026,C1133,Katlego Baloyi,student-individual,GAUTENG,Gauteng Hub,direct,2150.00,fulfilled
+SO-50625,2026-05-17,C1051,Thuli's Bookkeeping,Micro Business,Guateng,Gauteng Hub,direct,3600.00,fulfilled
+SO-50311,06/04/2025,C1011,Soweto Science Academy,School Education,KZ-N,KZN Hub,direct,49920.00,fulfilled
+SO-50330,16-May-2025,C1123,Sipho Nkosi,student-individual,KZN,KZN Hub,partner_referral,6200.00,fulfilled
+SO-50429,14/09/2025,C1067,Themba Nkosi,Student / Individual,GP,Gauteng Hub,walk_in,"R5,200.00",fulfilled
+SO-50372,2025-07-09,C1047,Pixel Studio Soweto,Micro Business,Kwazulu Natal,KZN Hub,partner_referral,3900.00 ZAR,fulfilled
+SO-50010,16-Mar-2024,C1262,Palesa Shabangu,Individual,GP,Gauteng Hub,direct,5450.00 ZAR,fulfilled
+SO-50128,2024-09-16,C1237,Dineo Molefe,student_individual,KwaZulu-Natal,KZN Hub,direct,3600.00,fulfilled
+SO-50199,15/12/2024,C1051,Thuli's Bookkeeping,Micro Business,gauteng,Gauteng Hub,walk_in,14400.00,fulfilled
+SO-50455,2025/10/17,C1177,Sipho Zulu,Student / Individual,kwazulu-natal,KZN Hub,direct,3100.00 ZAR,fulfilled
+SO-50410,2025-08-12,C1012,Tembisa West Primary,school-education,GAUTENG,Gauteng Hub,direct,"69,590.00",fulfilled
+SO-50539,2026-01-22,C1050,Blue Sky Logistics CC,micro_business,KZ-N,KZN Hub,partner_referral,10400.00 ZAR,fulfilled
+SO-50497,2025-11-23,C1002,Thembalihle Primary,school_education ,KwaZulu-Natal,KZN Hub,walk_in,153384.00,fulfilled
+SO-50730,2026/09/24,C1048,Mamelodi Print Shop,SME,Guateng,Gauteng Hub,walk_in,R 7 400.00,fulfilled
+SO-50234,2025/01/03,C1022,Ubuntu Learning Network,ngo-community,Kwazulu Natal,KZN Hub,direct,31200.00,fulfilled
+SO-50078,2024-06-12,C1029,Inanda Youth Collective,NGO / Community,GAUTENG,Gauteng Hub,partner_referral,141840.00,fulfilled
+SO-50811,03/11/2026,C1046,Zola Auto Spares,SME,GP,Gauteng Hub,partner_referral,3100.00,fulfilled
+SO-50496,2025-11-28,C1049,Ethekwini Tutors,micro-business,Gauteng,Gauteng Hub,partner_referral,6200.00,fulfilled
+SO-50314,2025-04-17,C1010,Chatsworth Secondary,School Education,KwaZulu-Natal,KZN Hub,direct,"R100,452.41",fulfilled
+SO-50089,2024-07-28,C1055,Themba Mahlangu,Student / Individual,Kwazulu Natal,KZN Hub,partner_referral,R 5 450.00,fulfilled
+SO-50714,2026-08-03,C1059,Kagiso Radebe,Student / Individual,Kwazulu Natal,KZN Hub,partner_referral,14800.00,fulfilled
+SO-50392,07/08/2025,C1202,Themba Khumalo,Individual,kwazulu-natal,KZN Hub,direct,R 7 800.00,fulfilled
+SO-50676,2026-07-22,C1044,Durban Tax Helpdesk,micro_business,Gauteng,Gauteng Hub,direct,R 12 400.00,fulfilled
+SO-50519,2025-12-29,C1036,Bidvest Facilities,CSI,KZN,KZN Hub,direct,139632.00,fulfilled
+SO-50652,2026-05-14,C1010,Chatsworth Secondary,school_education ,KZN,KZN Hub,direct,65369.94,fulfilled
+SO-50076,17-06-2024,C1013,Hillcrest Prep,School Education,Guateng,Gauteng Hub,direct,92480.00,fulfilled
+SO-50196,2024-12-17,C1046,ZOLA AUTO SPARES,micro-business,gauteng,Gauteng Hub,direct,15600.00,fulfilled
+SO-50792,07/10/2026,C1034,Standard Mutual Group,Corporate CSI,Gauteng,Gauteng Hub,direct,32396.23,fulfilled
+SO-50415,2025-08-19,C1012,Tembisa West Primary,School Education,GAUTENG,Gauteng Hub,direct,53607.89,fulfilled
+SO-50426,4-Sep-2025,C1062,Lungile Mokoena,Student / Individual,Gauteng,Gauteng Hub,direct,10900.00,fulfilled
+SO-50770,2026-10-23,C1182,Sipho Khumalo,student-individual,KwaZulu Natal ,KZN Hub,partner_referral,"7,800.00",fulfilled
+SO-50436,2025-09-09,C1019,Reach For A Dream Trust,NGO / Community,Gauteng,Gauteng Hub,walk_in,259464.00,fulfilled
+SO-50706,2026-08-07,C1064,Sibusiso Ndlovu,Student / Individual,Gauteng,Gauteng Hub,direct,2150.00,fulfilled
+SO-50268,2025-03-14,C1291,Nandi Shabangu,Individual,KwaZulu Natal ,KZN Hub,direct,1480.00,fulfilled
+SO-50702,2026-08-15,C1168,Dineo Shabangu,student_individual,Gauteng,Gauteng Hub,direct,,fulfilled
+SO-50115,2024-08-01,C1012,Tembisa West Primary,school-education,Gauteng,Gauteng Hub,direct,73863.00,fulfilled
+SO-50420,15-Sep-2025,C1047,Pixel Studio Soweto,SME,KwaZulu Natal ,KZN Hub,walk_in,21800.00,fulfilled
+SO-50808,2026-11-07,C1082,Refilwe Radebe,Individual,Kwazulu Natal,KZN Hub,partner_referral,5200.00,fulfilled
+SO-50278,2025-03-05,C1083,Lungile Radebe,student-individual,KwaZulu Natal ,KZN Hub,direct,3600.00,fulfilled
+SO-50561,2026-02-05,C1041,QuickPrint Braamfontein,SME,Gauteng,Gauteng Hub,partner_referral,21800.00 ZAR,fulfilled
+SO-50664,2026-06-01,C1033,Sasol CSI Office,corporate_csi,Gauteng,Gauteng Hub,partner_referral,106080.00,fulfilled
+SO-50163,2024-10-13,C1006,Rosebank Girls High,school_education,gauteng,Gauteng Hub,direct,11840.00,fulfilled
+SO-50464,2025-10-27,C1030,Hope Rising NPC,ngo-community,GAUTENG,Gauteng Hub,direct,84326.40,returned
+SO-50249,2025-02-11,C1046,Zola Auto Spares,micro_business,Gauteng,Gauteng Hub,direct,15600.00,fulfilled
+SO-50361,2025-06-22,C1044,Durban Tax Helpdesk,micro_business,GP,Gauteng Hub,direct,6200.00,fulfilled
+SO-50317,2025-05-23,C1073,Lerato Baloyi,student-individual, Gauteng ,Gauteng Hub,direct,5450.00,fulfilled
+SO-50583,2026-03-28,C1041,QuickPrint Braamfontein,Micro Business,gauteng,Gauteng Hub,walk_in,16350.00,fulfilled
+SO-50338,14/05/2025,C1048,Mamelodi Print Shop,Micro Business, Gauteng ,Gauteng Hub,direct,9300.00,fulfilled
+SO-50272,2025-03-22,C1290,Jabulani Molefe,Student / Individual,Gauteng,Gauteng Hub,direct,3100.00,cancelled
+SO-50488,2025-11-04,C1096,Katlego Dlamini,Student / Individual,Kwazulu Natal,KZN Hub,direct,4300.00,fulfilled
+SO-50195,2024-12-26,C1042,Nandi Hair & Beauty,micro_business,Gauteng,Gauteng Hub,direct,15600.00,fulfilled
+SO-50246,2025-02-10,C1146,Kagiso Mabaso,student_individual,KwaZulu-Natal,KZN Hub,walk_in,"R3,100.00",fulfilled
+SO-50036,26-Apr-2024,C1011,Soweto Science Academy,Schools,KZ-N,KZN Hub,partner_referral,195340.00,fulfilled
+SO-50823,2026-11-28,C1037,Alexander Forbes CSI,CSI,GP,Gauteng Hub,direct,92296.00,fulfilled
+SO-50322,2025-05-29,C1208,Nosipho Mahlangu,student_individual,KZN,KZN Hub,walk_in,1480.00,fulfilled
+SO-50529,2026/01/23,C1112,Mandla Zulu,student-individual,GP,Gauteng Hub,direct,3900.00,fulfilled
+SO-50546,23/01/2026,C1006,Rosebank Girls High,Schools,Guateng,Gauteng Hub,partner_referral,21600.00,fulfilled
+SO-50296,2025-04-12,C1048,Mamelodi Print Shop,Micro Business,Gauteng,Gauteng Hub,direct,10400.00,fulfilled
+SO-50087,16/07/2024,C1049,Ethekwini Tutors,micro_business,GAUTENG,Gauteng Hub,walk_in,3900.00,fulfilled
