@@ -1,0 +1,35 @@
+# Build artifacts — reproducible from source, never committed
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+target/
+dbt_packages/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.key
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# data/raw/ is deliberately NOT ignored.
+#
+# Those nine extracts are the project's frozen Bronze layer. Committing them is
+# what makes "the raw data was never modified" provable rather than claimed —
+# git is the audit trail. They are ~1.6 MB in total.
+#
+# data/staging/ and data/quarantine/ ARE ignored below: both are outputs of the
+# pipeline and must be reproducible by re-running it. If they are not, something
+# was edited by hand that should not have been.
+# ---------------------------------------------------------------------------
+data/staging/
+data/quarantine/
