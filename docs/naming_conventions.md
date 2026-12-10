@@ -43,7 +43,8 @@ table it became, which matters when tracing a number back.
 | --- | --- | --- |
 | Money | `_zar` suffix, numeric type | `order_total_zar`, `unit_cost_zar` |
 | Dates and timestamps | `_at` suffix, `DATE` or `TIMESTAMP` type | `order_at`, `dwh_loaded_at` |
-| Booleans | `has_` prefix, real `BOOLEAN` type | `has_warranty`, `has_signed_po` |
+| Booleans — state | `is_` prefix, real `BOOLEAN` type | `is_diverted`, `is_under_warranty` |
+| Booleans — possession | `has_` prefix, real `BOOLEAN` type | `has_signed_po` |
 | Other measures | Unit as suffix | `mass_kg`, `labour_hours`, `turnaround_days` |
 | Natural keys | `_id` suffix, as the source names them | `customer_id`, `invoice_id` |
 | Surrogate keys | `_key` suffix | `customer_key`, `date_key` |
@@ -107,12 +108,12 @@ names exactly as the files deliver them.
 | `invoices_payments` | `invoice_date` | `invoice_at` |
 | `invoices_payments` | `payment_date` | `payment_at` |
 | `repair_jobs` | `job_date` | `job_at` |
-| `repair_jobs` | `under_warranty` | `has_warranty` |
+| `repair_jobs` | `under_warranty` | `is_under_warranty` |
 | `device_intake` | `intake_date` | `intake_at` |
-| `device_intake` | `diverted_from_landfill` | `has_diversion` |
+| `device_intake` | `diverted_from_landfill` | `is_diverted` |
 | `trainees` | `start_date` | `started_at` |
 | `trainees` | `end_date` | `ended_at` |
-| `trainees` | `placed_within_6m` | `has_placement_within_6m` |
+| `trainees` | `placed_within_6m` | `is_placed_within_6m` |
 | `wc_pipeline` | `first_contact_date` | `first_contact_at` |
 | `wc_pipeline` | `expected_close_date` | `expected_close_at` |
 | `wc_pipeline` | `signed_po` | `has_signed_po` |
@@ -122,12 +123,24 @@ Every other column keeps its source name.
 
 ---
 
-## 7. Open point
+## 7. Choosing between `is_` and `has_`
 
-`has_` reads naturally for possession — `has_signed_po`, `has_warranty` — and
-awkwardly for state. `has_diversion` and `has_placement_within_6m` are the two
-that suffer; `is_diverted` and `is_placed_within_6m` read better.
+The two prefixes are split by what the column actually asserts.
 
-Resolving this means either accepting the awkwardness for the sake of one rule,
-or splitting it: `is_` for state, `has_` for possession. Either is defensible.
-Decide before the staging models are written.
+**`is_` describes a state or condition the row is in.** The job *is* under
+warranty. The device *is* diverted. The trainee *is* placed. These read as
+properties of the thing itself.
+
+**`has_` describes possession of a separate object.** The lead *has* a signed
+purchase order — the PO is a thing that exists apart from the lead.
+
+The test, when a column is ambiguous: can you name the thing being possessed? If
+yes, `has_`. If the column is describing what the row *is* rather than what it
+*holds*, `is_`.
+
+| Source column | Target | Why |
+| --- | --- | --- |
+| `under_warranty` | `is_under_warranty` | A state of the job |
+| `diverted_from_landfill` | `is_diverted` | A state of the device |
+| `placed_within_6m` | `is_placed_within_6m` | A state of the trainee |
+| `signed_po` | `has_signed_po` | The lead possesses a document |
